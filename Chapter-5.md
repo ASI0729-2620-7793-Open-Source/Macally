@@ -1858,6 +1858,8 @@ No se acordó una matriz de líderes y colaboradores para este Sprint. La secci�
 
 *Sprint Backlog 4 en Trello:* [tablero Sprint 4 - Nubi](https://trello.com/b/TUOR3HzK/sprint-4-nubi), con las listas To-Do, In-Process, To-Review, To-Fix y Done.
 
+<p align="center"><img src="images/Chapter-V/sprint-4/trello.jpg" alt="Tablero del Sprint 4 el 28/11/2026: 17 tarjetas en Done y T-82 en To-Review." width="800"><br><sub>Tablero del Sprint 4 el 28/11/2026: 17 tarjetas en Done y T-82 en To-Review.</sub></p>
+
 | Tarea | Origen | Título | Horas est. | Responsable asignado | Commit | Estado al 28/11 |
 |---|---|---|---|---|---|---|
 | T-78 | Problema 1 | Colores de estímulos menos saturados | 4 | Payano Puchuri, Joan Fabricio | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
@@ -1961,6 +1963,14 @@ Commits sin merges del Sprint 4 por repositorio, obtenidos del historial de Git 
 | landing-page | 1 | +8 / −4 |
 
 El Sprint no muestra una colaboración equilibrada: los problemas asignados a Diaz Yurivilca, Sofia, Payano Puchuri, Joan Fabricio, Ruiz Villegas, Yngrid Nahir y Diaz Caruzo, Edgard Daniel se implementaron sin commits suyos. Queda pendiente que cada responsable revise y valide su corrección.
+
+GitHub Insights de cada producto, consultado el 28/11/2026 (rama principal, últimos tres meses, sin merges). Las cifras acumulan todos los Sprints; GitHub suma en `LeonardoLopez138` los commits hechos con el nombre `Deiko-138`.
+
+<p align="center"><img src="images/Chapter-V/sprint-4/insights-backend.jpg" alt="Web Services: LeonardoLopez138 54 commits, u20241a195-cmd 32, nahiryn8 23 y Dan-trax 19 entre los visibles." width="800"><br><sub>Web Services: LeonardoLopez138 54 commits, u20241a195-cmd 32, nahiryn8 23 y Dan-trax 19 entre los visibles.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/insights-frontend.jpg" alt="Frontend Web Application: LeonardoLopez138 65 commits, u20241a195-cmd 17, nahiryn8 16 y joanfpp2-ai 10 entre los visibles." width="800"><br><sub>Frontend Web Application: LeonardoLopez138 65 commits, u20241a195-cmd 17, nahiryn8 16 y joanfpp2-ai 10 entre los visibles.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/insights-landing.jpg" alt="Landing Page: LeonardoLopez138 17 commits, nahiryn8 3, u20241a195-cmd 1 y joanfpp2-ai 1." width="800"><br><sub>Landing Page: LeonardoLopez138 17 commits, nahiryn8 3, u20241a195-cmd 1 y joanfpp2-ai 1.</sub></p>
 
 ## 5.3. Validation Interviews
 
