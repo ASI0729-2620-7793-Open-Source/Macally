@@ -1,22 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="398" height="369" viewBox="0 0 398 369" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#10292d">
-<rect width="398" height="369" fill="#f7faf9"/>
-<text x="199.0" y="30" text-anchor="middle" font-size="17" font-weight="700">Rutina Visual · Aggregate RoutineStep</text>
-<rect x="34.0" y="62" width="330" height="277" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
-<rect x="34.0" y="62" width="330" height="38" rx="6" fill="#ace6dd" stroke="#00373e" stroke-width="1.4"/>
-<text x="199.0" y="77" text-anchor="middle" font-size="11" fill="#33565c">«Aggregate Root»</text>
-<text x="199.0" y="93" text-anchor="middle" font-size="14" font-weight="700">RoutineStep</text>
-<text x="44.0" y="117">- id: Long</text>
-<text x="44.0" y="134">- profileId: Long</text>
-<text x="44.0" y="151">- title: String</text>
-<text x="44.0" y="168">- icon: String</text>
-<text x="44.0" y="185">- scheduledTime: LocalTime</text>
-<text x="44.0" y="202">- position: int</text>
-<text x="44.0" y="219">- lastCompletedOn: LocalDate</text>
-<line x1="34.0" y1="227" x2="364.0" y2="227" stroke="#00373e"/>
-<text x="44.0" y="244">+ create(…): RoutineStep</text>
-<text x="44.0" y="261">+ rename(…): void</text>
-<text x="44.0" y="278">+ completeOn(…): void</text>
-<text x="44.0" y="295">+ undoCompletion(…): void</text>
-<text x="44.0" y="312">+ isCompletedOn(…): boolean</text>
-<text x="44.0" y="329">+ moveTo(…): void</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="369" viewBox="0 0 760 369" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#10292d">
+<rect width="760" height="369" fill="#f7faf9"/>
+<text x="380.0" y="30" text-anchor="middle" font-size="17" font-weight="700">Rutina Visual · Aggregate RoutineStep</text>
+<rect x="215.0" y="62" width="330" height="277" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="215.0" y="62" width="330" height="38" rx="6" fill="#ace6dd" stroke="#00373e" stroke-width="1.4"/>
+<text x="380.0" y="77" text-anchor="middle" font-size="11" fill="#33565c">«Aggregate Root»</text>
+<text x="380.0" y="93" text-anchor="middle" font-size="14" font-weight="700">RoutineStep</text>
+<text x="225.0" y="117">- id: Long</text>
+<text x="225.0" y="134">- profileId: Long</text>
+<text x="225.0" y="151">- title: String</text>
+<text x="225.0" y="168">- icon: String</text>
+<text x="225.0" y="185">- scheduledTime: LocalTime</text>
+<text x="225.0" y="202">- position: int</text>
+<text x="225.0" y="219">- lastCompletedOn: LocalDate</text>
+<line x1="215.0" y1="227" x2="545.0" y2="227" stroke="#00373e"/>
+<text x="225.0" y="244">+ create(…): RoutineStep</text>
+<text x="225.0" y="261">+ rename(…): void</text>
+<text x="225.0" y="278">+ completeOn(…): void</text>
+<text x="225.0" y="295">+ undoCompletion(…): void</text>
+<text x="225.0" y="312">+ isCompletedOn(…): boolean</text>
+<text x="225.0" y="329">+ moveTo(…): void</text>
 </svg>

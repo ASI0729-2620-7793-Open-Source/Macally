@@ -1,29 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="398" height="559" viewBox="0 0 398 559" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#10292d">
-<rect width="398" height="559" fill="#f7faf9"/>
-<text x="199.0" y="30" text-anchor="middle" font-size="17" font-weight="700">Autorregulación · Aggregate CalmingResource</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="559" viewBox="0 0 760 559" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#10292d">
+<rect width="760" height="559" fill="#f7faf9"/>
+<text x="380.0" y="30" text-anchor="middle" font-size="17" font-weight="700">Autorregulación · Aggregate CalmingResource</text>
 <text x="34" y="399" font-size="13" font-weight="700">Enumeraciones (referenciadas por el tipo de cada atributo)</text>
-<rect x="34.0" y="62" width="330" height="243" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
-<rect x="34.0" y="62" width="330" height="38" rx="6" fill="#ace6dd" stroke="#00373e" stroke-width="1.4"/>
-<text x="199.0" y="77" text-anchor="middle" font-size="11" fill="#33565c">«Aggregate Root»</text>
-<text x="199.0" y="93" text-anchor="middle" font-size="14" font-weight="700">CalmingResource</text>
-<text x="44.0" y="117">- id: Long</text>
-<text x="44.0" y="134">- code: String</text>
-<text x="44.0" y="151">- name: String</text>
-<text x="44.0" y="168">- type: ResourceType</text>
-<text x="44.0" y="185">- mediaUrl: String</text>
-<text x="44.0" y="202">- maxIntensity: int</text>
-<text x="44.0" y="219">- availableOffline: boolean</text>
-<text x="44.0" y="236">- active: boolean</text>
-<line x1="34.0" y1="244" x2="364.0" y2="244" stroke="#00373e"/>
-<text x="44.0" y="261">+ isSuitableFor(…): boolean</text>
-<text x="44.0" y="278">+ clampIntensity(…): int</text>
-<text x="44.0" y="295">+ defaultIntensity(): int</text>
-<rect x="34.0" y="415" width="330" height="114" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
-<rect x="34.0" y="415" width="330" height="38" rx="6" fill="#f9e6d0" stroke="#00373e" stroke-width="1.4"/>
-<text x="199.0" y="430" text-anchor="middle" font-size="11" fill="#33565c">«enumeration»</text>
-<text x="199.0" y="446" text-anchor="middle" font-size="14" font-weight="700">ResourceType</text>
-<text x="44.0" y="470">VISUAL</text>
-<text x="44.0" y="487">AUDITORY</text>
-<text x="44.0" y="504">GUIDED_BREATHING</text>
-<text x="44.0" y="521">DRAWING_CANVAS</text>
+<rect x="215.0" y="62" width="330" height="243" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="215.0" y="62" width="330" height="38" rx="6" fill="#ace6dd" stroke="#00373e" stroke-width="1.4"/>
+<text x="380.0" y="77" text-anchor="middle" font-size="11" fill="#33565c">«Aggregate Root»</text>
+<text x="380.0" y="93" text-anchor="middle" font-size="14" font-weight="700">CalmingResource</text>
+<text x="225.0" y="117">- id: Long</text>
+<text x="225.0" y="134">- code: String</text>
+<text x="225.0" y="151">- name: String</text>
+<text x="225.0" y="168">- type: ResourceType</text>
+<text x="225.0" y="185">- mediaUrl: String</text>
+<text x="225.0" y="202">- maxIntensity: int</text>
+<text x="225.0" y="219">- availableOffline: boolean</text>
+<text x="225.0" y="236">- active: boolean</text>
+<line x1="215.0" y1="244" x2="545.0" y2="244" stroke="#00373e"/>
+<text x="225.0" y="261">+ isSuitableFor(…): boolean</text>
+<text x="225.0" y="278">+ clampIntensity(…): int</text>
+<text x="225.0" y="295">+ defaultIntensity(): int</text>
+<rect x="215.0" y="415" width="330" height="114" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="215.0" y="415" width="330" height="38" rx="6" fill="#f9e6d0" stroke="#00373e" stroke-width="1.4"/>
+<text x="380.0" y="430" text-anchor="middle" font-size="11" fill="#33565c">«enumeration»</text>
+<text x="380.0" y="446" text-anchor="middle" font-size="14" font-weight="700">ResourceType</text>
+<text x="225.0" y="470">VISUAL</text>
+<text x="225.0" y="487">AUDITORY</text>
+<text x="225.0" y="504">GUIDED_BREATHING</text>
+<text x="225.0" y="521">DRAWING_CANVAS</text>
 </svg>
