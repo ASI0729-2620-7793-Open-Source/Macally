@@ -1119,7 +1119,7 @@ De las 27 tareas del Sprint Backlog 3, 24 están en Done, 1 en In-Process (T-04)
 | T-74 | US-25, US-26 | Diaz Caruzo | 8 | [3797890](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/3797890) (autor: Lopez) | Captura de Red de Apoyo; sin prueba registrada de notificación | Done |
 | T-75 | US-28, US-29 | Diaz Caruzo | 6 | [3797890](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/3797890) (autor: Lopez) | Captura de Red de Apoyo; sin prueba registrada de cancelación | Done |
 | T-04 | LS-02 E2 | Lopez | 4 | [bd2291e](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/bd2291e) (15/11), integrado el 27/11 | Publicado el 27/11/2026: los botones enlazan a `/registro` e `/ingresar` | Done (27/11, tras el cierre) |
-| T-76 | Tarea general | Diaz Yurivilca | 5 | [874ea6c](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/874ea6c) (27/11, commit de Lopez) | Testimonios publicados el 27/11/2026; falta revisar contraste, foco y textos alternativos | In-Process (tras el cierre) |
+| T-76 | Tarea general | Diaz Yurivilca | 5 | [874ea6c](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/874ea6c) (27/11, commit de Lopez) | Testimonios publicados el 27/11/2026; revisión de contraste y foco publicada el 28/11/2026 (commit 0cb89a0 de Lopez); textos alternativos ya presentes | Done (28/11, tras el cierre) |
 | T-77 | Tarea general | Diaz Caruzo | 5 | [591a2e5](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/591a2e5) (15/11, commit de Lopez), integrado el 27/11 | Publicado el 27/11/2026: etiquetas SEO, `robots.txt` y `sitemap.xml` | Done (27/11, tras el cierre) |
 | T-52 | Tarea general | Diaz Caruzo | 4 | [Etiquetas del backend](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/tags) | `v1.0.0` a `v1.2.0` en `main`; el Landing Page no tiene release | Done |
 
@@ -1135,7 +1135,7 @@ De las 27 tareas del Sprint Backlog 3, 24 están en Done, 1 en In-Process (T-04)
 
 **Pendientes al cierre:** T-04, T-76, T-77 y el escenario E2 de TS-05. Las tareas T-70 a T-72, T-74 y T-75 conservan a su responsable asignado, pero su commit es de otro integrante.
 
-**Actualización del 28/11/2026** (posterior al cierre; las cifras del cierre y el tablero de Trello no cambian): T-04 y T-77, implementadas el 15/11, se integraron y publicaron el 27/11 con el [Pull Request #1 del Landing Page](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/pull/1). De T-76 se publicaron los testimonios el 27/11; falta la revisión de contraste, foco y textos alternativos.
+**Actualización del 28/11/2026** (posterior al cierre; las cifras del cierre y el tablero de Trello no cambian): T-04 y T-77, implementadas el 15/11, se integraron y publicaron el 27/11 con el [Pull Request #1 del Landing Page](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/pull/1). De T-76 se publicaron los testimonios el 27/11 y la revisión de contraste y foco el 28/11 ([0cb89a0](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/0cb89a0)). El escenario E2 de TS-05 se completó en el Sprint 4 (sección 5.2.4).
 
 #### 5.2.3.4. Development Evidence for Sprint Review
 
@@ -1816,11 +1816,151 @@ Commits sin merges de **todas las ramas** publicadas, consultados el 26/11/2026.
 | Nubi---Frontend | Merges locales y Pull Requests | 3 de Dan-trax: [#1](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/pull/1) integrado, [#2](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/pull/2) cerrado sin integrar y [#3](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/pull/3) integrado |
 | Nubi.Platform.Backend | Ramas `feature/*`, `release/*` y merges locales | 0 |
 
-**Diferencias entre métricas.** Esta tabla cuenta todas las ramas; las tablas por Sprint y GitHub Insights cuentan solo la rama indicada. Por ejemplo, los 8 commits de Edgard en el informe durante el S3 están en `feature/chapter-3`, que no se integró en `develop`; por eso la tabla de `develop` muestra 0. El número de commits no mide por sí solo el aporte técnico.
+**Diferencias entre métricas.** Esta tabla cuenta todas las ramas; las tablas por Sprint y GitHub Insights cuentan solo la rama indicada. Por ejemplo, los 8 commits de Edgard en el informe durante el S3 están en `feature/chapter-3`, que no se había integrado en `develop`; por eso la tabla de `develop` muestra 0. La rama se integró el 28/11/2026: se conservó el texto vigente del Capítulo III y se adoptó su versión del Impact Mapping. El número de commits no mide por sí solo el aporte técnico.
 
 **Pull Requests del 27/11/2026** (posteriores al Sprint 3, abiertos por LeonardoLopez138 e integrados ese día): [Pull Request #1 del backend](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/pull/1), [Pull Request #1 del Landing Page](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/pull/1) y [Pull Request #4 del Frontend](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/pull/4). No forman parte de las cifras anteriores. El 28/11/2026 se integraron además las ramas `feature/english-api-docs` y `feature/english-seo-tags`, sin Pull Request.
 
 **Lo que no se acredita:** equilibrio en el Landing Page (Edgard no registra commits y durante los Sprints no hubo Pull Requests) ni participación de cuatro integrantes en la Frontend Web Application durante el S3.
+
+### 5.2.4. Sprint 4
+
+El Sprint 4 atiende los problemas de usabilidad y los hallazgos de la inspección registrados en la sección 5.3.3, completa la autenticación pendiente de TS-05, integra un servicio externo y cierra la tarea T-76. Lo registrado en esta sección corresponde al trabajo realizado el 28/11/2026.
+
+#### 5.2.4.1. Sprint Planning 4
+
+| Campo | Detalle |
+|---|---|
+| Sprint # | Sprint 4 |
+| **Sprint Planning Background** | |
+| Date | No se registró una reunión de Sprint Planning 4; el tablero se creó el 28/11/2026 |
+| Prepared By | Lopez Torres, Leonardo Gabriel |
+| Attendees (to planning meeting) | No registrado |
+| Sprint 3 Review Summary | 24 de 27 tareas en Done al cierre; quedaron pendientes T-04, T-76, T-77 y el escenario E2 de TS-05 (sección 5.2.3.3) |
+| Sprint 3 Retrospective Summary | La Frontend Web Application quedó concentrada en un integrante y en los últimos días del Sprint (sección 5.2.3.8) |
+| **Sprint Goal & User Stories** | |
+| Sprint 4 Goal | *Our focus is on removing the usability problems found in the validation interviews and protecting the Web Services. We believe it delivers a safer and clearer experience to caregivers and autistic users. This will be confirmed when the fixes are published and revalidated with users.* La revalidación está pendiente. |
+| Sprint 4 Velocity | No se estimaron Story Points; 18 tarjetas con 84 horas estimadas al crear el tablero |
+| Sum of Story Points | No estimado |
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+No se acordó una matriz de líderes y colaboradores para este Sprint. La sección 5.3.3 asigna un responsable a cada problema de usabilidad; la autoría real de los cambios es la que muestran los commits (secciones 5.2.4.4 y 5.2.4.8).
+
+| Integrante | Responsabilidad asignada | Commits propios en el Sprint |
+|---|---|---|
+| Lopez Torres, Leonardo Gabriel | Problemas 3, 4, 5, 8 y 9 | Todos los commits del 28/11/2026 |
+| Diaz Yurivilca, Sofia | Problemas 7 y 10 | Sin commits |
+| Payano Puchuri, Joan Fabricio | Problemas 1 y 2 | Sin commits |
+| Ruiz Villegas, Yngrid Nahir | Problema 6 | Sin commits |
+| Diaz Caruzo, Edgard Daniel | Problema 11 | Sin commits en este Sprint; su rama `feature/chapter-3` del informe se integró el 28/11/2026 |
+
+#### 5.2.4.3. Sprint Backlog 4
+
+*Sprint Backlog 4 en Trello:* [tablero Sprint 4 - Nubi](https://trello.com/b/TUOR3HzK/sprint-4-nubi), con las listas To-Do, In-Process, To-Review, To-Fix y Done.
+
+| Tarea | Origen | Título | Horas est. | Responsable asignado | Commit | Estado al 28/11 |
+|---|---|---|---|---|---|---|
+| T-78 | Problema 1 | Colores de estímulos menos saturados | 4 | Payano Puchuri, Joan Fabricio | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
+| T-79 | Problema 2 | Burbujas y globo de respiración más grandes | 4 | Payano Puchuri, Joan Fabricio | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
+| T-80 | Problema 3 | Explicar las respuestas «Entendí» y «No entendí» | 4 | Lopez Torres, Leonardo Gabriel | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
+| T-81 | Problema 4 | PIN de adulto para salir del Modo niño | 5 | Lopez Torres, Leonardo Gabriel | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
+| T-82 | Problema 5 | Editar la rutina sin salir de ella | 4 | Lopez Torres, Leonardo Gabriel | — | To-Review: no se reprodujo |
+| T-83 | Problema 6 | Aclarar qué significa archivar un perfil | 4 | Ruiz Villegas, Yngrid Nahir | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
+| T-84 | Problema 7 | Explicar el Modo SOS y la Red de Apoyo | 4 | Diaz Yurivilca, Sofia | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
+| T-85 | Problema 8 | Accesos directos a contactos y orientación en Inicio | 4 | Lopez Torres, Leonardo Gabriel | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
+| T-86 | Problema 9 | Objetivo y alcance de Nubi visibles | 4 | Lopez Torres, Leonardo Gabriel | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
+| T-87 | Problema 10 | Aviso de primer uso del botón SOS | 4 | Diaz Yurivilca, Sofia | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
+| T-88 | Problema 11 | Alcance profesional explicado e invitación de terapeuta | 5 | Diaz Caruzo, Edgard Daniel | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
+| T-89 | Hallazgo B-1 | Aviso de carga mientras despierta el backend | 4 | Sin asignar | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
+| T-90 | Hallazgo B-2 | Aceptar la invitación de cuidador | 5 | Sin asignar | [7486be7](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/7486be7), [5d8ab8c](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/5d8ab8c) | Done |
+| T-91 | Hallazgo B-3 | Compartir reportes por WhatsApp y correo | 4 | Sin asignar | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
+| T-92 | Hallazgo B-4 | Sección de ayuda | 4 | Sin asignar | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
+| T-93 | TS-05 E2 | Autenticación por token y errores `problem+json` | 8 | Sin asignar | [5d8ab8c](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/5d8ab8c), [7486be7](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/7486be7) | Done |
+| T-94 | Servicio externo | Pictogramas de ARASAAC | 8 | Sin asignar | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
+| T-95 | T-76 (Sprint 3) | Contraste y foco del Landing Page | 5 | Sin asignar | [0cb89a0](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/0cb89a0) | Done |
+
+De las 18 tareas, 17 están implementadas y publicadas. T-82 queda en revisión: en la versión publicada, editar y guardar un paso mantiene a la persona en la pantalla de rutina y el código no contiene una navegación al perfil; se debe contrastar con quien reportó el problema.
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+| Repositorio | Branch | Commit | Mensaje | Integrado en | Fecha |
+|---|---|---|---|---|---|
+| Nubi---Frontend | `feature/sprint-4-usability` | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | feat: apply sprint 4 usability fixes, help section and ARASAAC pictogram search | `main` ([ba5512f](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/ba5512f)) | 28/11/2026 |
+| Nubi---Frontend | `feature/sprint-4-usability` | [7486be7](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/7486be7) | feat(iam): send the access token and let invited caregivers accept their invitation | `main` ([ba5512f](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/ba5512f)) | 28/11/2026 |
+| Nubi.Platform.Backend | `feature/token-auth` | [5d8ab8c](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/5d8ab8c) | feat(security): require access tokens, return problem details and list pending invitations | `main` ([41bf60e](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/41bf60e)) | 28/11/2026 |
+| landing-page | `feature/accessibility-contrast` | [0cb89a0](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/0cb89a0) | fix(a11y): raise focus indicator and green text contrast | `master` ([d38307e](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/d38307e)) | 28/11/2026 |
+
+**Pruebas.** Los Web Services se verificaron con 151 pruebas automáticas sin fallos ([registro del 28/11/2026](evidence/backend-test-log-2026-11-28.txt)); cuatro son nuevas y cubren el rechazo sin token, la firma del token, la entrega del token al registrarse y los errores `404` con cuerpo. La clase `CommunicationBoardApiTest` se ejecuta sin los filtros de seguridad. La Frontend Web Application compila para producción; el proyecto no tiene pruebas automáticas de interfaz, por lo que los cambios se comprobaron manualmente en local.
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+Capturas tomadas el 28/11/2026 al ejecutar en local la versión publicada, con la cuenta y los datos de demostración. El video de navegación del Sprint 4 está pendiente.
+
+<p align="center"><img src="images/Chapter-V/sprint-4/inicio-aviso-sos.jpg" alt="Inicio con el aviso de primer uso del botón SOS (T-87) y el menú «Help» (T-92)." width="800"><br><sub>Inicio con el aviso de primer uso del botón SOS (T-87) y el menú «Help» (T-92).</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/inicio-accesos.jpg" alt="Accesos directos a contactos de confianza y orientación, y objetivo de Nubi (T-85, T-86)." width="800"><br><sub>Accesos directos a contactos de confianza y orientación, y objetivo de Nubi (T-85, T-86).</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/ayuda.jpg" alt="Sección de ayuda con el Modo SOS, la Red de Apoyo y el alcance profesional (T-84, T-88, T-92)." width="800"><br><sub>Sección de ayuda con el Modo SOS, la Red de Apoyo y el alcance profesional (T-84, T-88, T-92).</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/modo-nino-pin.jpg" alt="PIN de adulto para salir del Modo niño (T-81)." width="800"><br><sub>PIN de adulto para salir del Modo niño (T-81).</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/burbujas.jpg" alt="Estímulo de burbujas con colores atenuados y burbujas más grandes (T-78, T-79)." width="800"><br><sub>Estímulo de burbujas con colores atenuados y burbujas más grandes (T-78, T-79).</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/pictogramas-arasaac.jpg" alt="Búsqueda de pictogramas en ARASAAC con su atribución (T-94)." width="800"><br><sub>Búsqueda de pictogramas en ARASAAC con su atribución (T-94).</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/compartir-reporte.jpg" alt="Reporte con las opciones de WhatsApp, correo y copia (T-91)." width="800"><br><sub>Reporte con las opciones de WhatsApp, correo y copia (T-91).</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/invitacion.jpg" alt="Invitación pendiente que la cuenta invitada puede aceptar (T-90)." width="800"><br><sub>Invitación pendiente que la cuenta invitada puede aceptar (T-90).</sub></p>
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+El [Swagger UI publicado](https://nubi-platform-backend.onrender.com/swagger-ui/index.html) documenta 93 operaciones en 69 rutas y 16 etiquetas, y declara el esquema de seguridad `bearer` (consultado el 28/11/2026).
+
+| Endpoint | Verbo | Cambio | Respuestas |
+|---|---|---|---|
+| `/api/v1/authentication/sign-in` y `/sign-up` | `POST` | Devuelven además `token` (vigencia de siete días). | `200` / `201` |
+| `/api/v1/**` (salvo las dos anteriores y las consultas de `calming-resources` y `action-guides`) | todos | Exigen `Authorization: Bearer <token>`; la cuenta se obtiene del token. | `401` `problem+json`, código `auth.token.invalid` |
+| `/api/v1/profiles/invitations` | `GET` | Nuevo: invitaciones pendientes para el correo de la cuenta. | `200`, `401` |
+| `/api/v1/profiles/{profileId}/caregivers/{caregiverId}` | `PATCH` | Solo acepta la cuenta del correo invitado. | `200`, `409` |
+| `/api/v1/profiles/{profileId}/recommendations` | `GET` | Un perfil inexistente ya no devuelve una lista vacía. | `200`, `404` |
+| Consultas por identificador | `GET`, `PATCH` | Los recursos inexistentes responden con cuerpo `problem+json`. | `404` |
+
+**Servicio externo.** El formulario de nuevo pictograma consulta el API público de ARASAAC (`GET https://api.arasaac.org/v1/pictograms/{idioma}/search/{palabra}`) y guarda la dirección de la imagen elegida. Solo se envía la palabra buscada y la pantalla muestra la atribución: pictogramas de Sergio Palao, ARASAAC, Gobierno de Aragón, licencia CC BY-NC-SA.
+
+<p align="center"><img src="images/Chapter-V/sprint-4/swagger-produccion.jpg" alt="Swagger UI publicado con autorización por token" width="800"><br><sub>Swagger UI publicado, con el botón de autorización.</sub></p>
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+| Producto | Plataforma | Versión publicada | URL |
+|---|---|---|---|
+| Frontend Web Application | Firebase Hosting | `main` [ba5512f](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/ba5512f) | https://nubi-frontend-7793.web.app |
+| RESTful Web Services | Render | `main` [41bf60e](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/41bf60e) | https://nubi-platform-backend.onrender.com |
+| Landing Page | GitHub Pages | `master` [d38307e](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/d38307e) | https://asi0729-2620-7793-open-source.github.io/landing-page/ |
+
+Solicitudes de solo lectura sin token, el 28/11/2026 a las 07:13:
+
+| Ruta | Código | Tipo de contenido |
+|---|---|---|
+| `/api/v1/support-network/recommendations?profileId=1` | `401` | `application/problem+json` |
+| `/api/v1/sos-sessions/999999` | `401` | `application/problem+json` |
+| `/api/v1/profiles` | `401` | `application/problem+json` |
+| `/api/v1/calming-resources` | `200` | `application/json` |
+| `/api/v1/action-guides/active` | `200` | `application/json` |
+| `/v3/api-docs` y `/swagger-ui/index.html` | `200` | `application/json` y `text/html` |
+
+**Limitaciones.** La base de datos del despliegue sigue en memoria (H2). El servicio no tiene definida la variable `NUBI_TOKEN_SECRET` en este registro, por lo que un reinicio invalida los tokens y la aplicación vuelve a pedir el ingreso. La autorización por propietario no se revisó en todos los recursos. El PIN del Modo niño se guarda solo en el dispositivo.
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+Commits sin merges del Sprint 4 por repositorio, obtenidos del historial de Git el 28/11/2026. Todos corresponden a la cuenta `Deiko-138` (Lopez Torres, Leonardo Gabriel).
+
+| Repositorio | Commits | Líneas |
+|---|---|---|
+| Nubi---Frontend | 2 | +570 / −47 |
+| Nubi.Platform.Backend | 1 | +435 / −30 |
+| landing-page | 1 | +8 / −4 |
+
+El Sprint no muestra una colaboración equilibrada: los problemas asignados a Diaz Yurivilca, Sofia, Payano Puchuri, Joan Fabricio, Ruiz Villegas, Yngrid Nahir y Diaz Caruzo, Edgard Daniel se implementaron sin commits suyos. Queda pendiente que cada responsable revise y valide su corrección.
 
 ## 5.3. Validation Interviews
 
@@ -2814,6 +2954,30 @@ Los cuatro problemas se contrastaron con el código de la versión 1.2.0 de la W
 | B-3 | Vigente con una precisión | El botón «Compartir» registra el destinatario y confirma con qué persona se compartió; el mensaje «Copiado. Pégalo en WhatsApp o en un correo.» corresponde al botón «Copiar». En el backend no se encontró una biblioteca de envío de correo o mensajería. |
 | B-4 | Confirmado | Las rutas de la aplicación y el menú lateral no incluyen una sección de ayuda. |
 
+
+##### Estado de las correcciones (28/11/2026)
+
+Las tablas anteriores describen lo observado antes del Sprint 4. Estado posterior (detalle en la sección [5.2.4](#524-sprint-4)):
+
+| Problema | Tarea | Estado |
+|---|---|---|
+| Problema 1 | T-78 | Corregido y publicado; falta revalidar |
+| Problema 2 | T-79 | Corregido y publicado; falta revalidar |
+| Problema 3 | T-80 | Corregido y publicado; falta revalidar |
+| Problema 4 | T-81 | Corregido y publicado; falta revalidar |
+| Problema 5 | T-82 | No reproducido; falta contrastar con quien lo reportó |
+| Problema 6 | T-83 | Corregido y publicado; falta revalidar |
+| Problema 7 | T-84 | Corregido y publicado; falta revalidar |
+| Problema 8 | T-85 | Corregido y publicado; falta revalidar |
+| Problema 9 | T-86 | Corregido y publicado; falta revalidar |
+| Problema 10 | T-87 | Corregido y publicado; falta revalidar |
+| Problema 11 | T-88 | Corregido y publicado; falta revalidar |
+| Hallazgo B-1 | T-89 | Corregido y publicado; falta revalidar |
+| Hallazgo B-2 | T-90 | Corregido y publicado; falta revalidar |
+| Hallazgo B-3 | T-91 | Corregido y publicado; falta revalidar |
+| Hallazgo B-4 | T-92 | Corregido y publicado; falta revalidar |
+
+No se repitieron las sesiones con las personas entrevistadas.
 
 ## 5.4. Video About-the-Product
 

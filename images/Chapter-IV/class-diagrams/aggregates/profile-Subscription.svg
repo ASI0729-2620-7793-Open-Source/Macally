@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="762" height="781" viewBox="0 0 762 781" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#10292d">
+<rect width="762" height="781" fill="#f7faf9"/>
+<text x="381.0" y="30" text-anchor="middle" font-size="17" font-weight="700">Perfil y Personalización · Aggregate Subscription</text>
+<text x="34" y="638" font-size="13" font-weight="700">Enumeraciones (referenciadas por el tipo de cada atributo)</text>
+<path d="M381.0,373 C381.0,428 381.0,398 381.0,453" fill="none" stroke="#2a8f8a" stroke-width="1.4"/>
+<text x="388.0" y="447" font-size="11">1</text>
+<rect x="216.0" y="62" width="330" height="311" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="216.0" y="62" width="330" height="38" rx="6" fill="#ace6dd" stroke="#00373e" stroke-width="1.4"/>
+<text x="381.0" y="77" text-anchor="middle" font-size="11" fill="#33565c">«Aggregate Root»</text>
+<text x="381.0" y="93" text-anchor="middle" font-size="14" font-weight="700">Subscription</text>
+<text x="226.0" y="117">- id: Long</text>
+<text x="226.0" y="134">- accountId: Long</text>
+<text x="226.0" y="151">- plan: PlanType</text>
+<text x="226.0" y="168">- status: SubscriptionStatus</text>
+<text x="226.0" y="185">- limits: PlanLimits</text>
+<text x="226.0" y="202">- startedAt: Instant</text>
+<text x="226.0" y="219">- endsAt: Instant</text>
+<text x="226.0" y="236">- createdAt: Instant</text>
+<text x="226.0" y="253">- updatedAt: Instant</text>
+<line x1="216.0" y1="261" x2="546.0" y2="261" stroke="#00373e"/>
+<text x="226.0" y="278">+ freemium(…): Subscription</text>
+<text x="226.0" y="295">+ changePlan(…): Subscription</text>
+<text x="226.0" y="312">+ cancel(): Subscription</text>
+<text x="226.0" y="329">+ allowsAnotherProfile(…): boolean</text>
+<text x="226.0" y="346">+ allowsAnotherCaregiver(…): boolean</text>
+<text x="226.0" y="363">+ allowsProfileCount(…): boolean</text>
+<rect x="216.0" y="453" width="330" height="141" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="216.0" y="453" width="330" height="38" rx="6" fill="#ebfaf6" stroke="#00373e" stroke-width="1.4"/>
+<text x="381.0" y="468" text-anchor="middle" font-size="11" fill="#33565c">«Value Object»</text>
+<text x="381.0" y="484" text-anchor="middle" font-size="14" font-weight="700">PlanLimits</text>
+<text x="226.0" y="508">- maxProfiles: int</text>
+<text x="226.0" y="525">- maxCaregiversPerProfile: int</text>
+<line x1="216.0" y1="533" x2="546.0" y2="533" stroke="#00373e"/>
+<text x="226.0" y="550">+ of(…): PlanLimits</text>
+<text x="226.0" y="567">+ allowsAnotherProfile(…): boolean</text>
+<text x="226.0" y="584">+ allowsAnotherCaregiver(…): boolean</text>
+<rect x="34.0" y="654" width="330" height="97" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="34.0" y="654" width="330" height="38" rx="6" fill="#f9e6d0" stroke="#00373e" stroke-width="1.4"/>
+<text x="199.0" y="669" text-anchor="middle" font-size="11" fill="#33565c">«enumeration»</text>
+<text x="199.0" y="685" text-anchor="middle" font-size="14" font-weight="700">PlanType</text>
+<text x="44.0" y="709">FREEMIUM</text>
+<text x="44.0" y="726">FAMILY_PREMIUM</text>
+<text x="44.0" y="743">INSTITUTIONAL</text>
+<rect x="398.0" y="654" width="330" height="97" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="398.0" y="654" width="330" height="38" rx="6" fill="#f9e6d0" stroke="#00373e" stroke-width="1.4"/>
+<text x="563.0" y="669" text-anchor="middle" font-size="11" fill="#33565c">«enumeration»</text>
+<text x="563.0" y="685" text-anchor="middle" font-size="14" font-weight="700">SubscriptionStatus</text>
+<text x="408.0" y="709">ACTIVE</text>
+<text x="408.0" y="726">CANCELLED</text>
+<text x="408.0" y="743">EXPIRED</text>
+</svg>

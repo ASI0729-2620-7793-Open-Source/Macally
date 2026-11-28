@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1490" height="1350" viewBox="0 0 1490 1350" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#10292d">
+<rect width="1490" height="1350" fill="#f7faf9"/>
+<text x="745.0" y="30" text-anchor="middle" font-size="17" font-weight="700">Perfil y Personalización · Aggregate NeurodivergentProfile</text>
+<text x="34" y="1063" font-size="13" font-weight="700">Enumeraciones (referenciadas por el tipo de cada atributo)</text>
+<path d="M745.0,679 C745.0,734 199.0,704 199.0,759" fill="none" stroke="#2a8f8a" stroke-width="1.4"/>
+<text x="206.0" y="753" font-size="11">1</text>
+<path d="M745.0,679 C745.0,734 563.0,704 563.0,759" fill="none" stroke="#2a8f8a" stroke-width="1.4"/>
+<text x="570.0" y="753" font-size="11">1</text>
+<path d="M745.0,679 C745.0,734 927.0,704 927.0,759" fill="none" stroke="#2a8f8a" stroke-width="1.4"/>
+<text x="934.0" y="753" font-size="11">0..*</text>
+<path d="M745.0,679 C745.0,734 1291.0,704 1291.0,759" fill="none" stroke="#2a8f8a" stroke-width="1.4"/>
+<text x="1298.0" y="753" font-size="11">0..*</text>
+<rect x="580.0" y="62" width="330" height="617" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="580.0" y="62" width="330" height="38" rx="6" fill="#ace6dd" stroke="#00373e" stroke-width="1.4"/>
+<text x="745.0" y="77" text-anchor="middle" font-size="11" fill="#33565c">«Aggregate Root»</text>
+<text x="745.0" y="93" text-anchor="middle" font-size="14" font-weight="700">NeurodivergentProfile</text>
+<text x="590.0" y="117">- id: Long</text>
+<text x="590.0" y="134">- firstName: String</text>
+<text x="590.0" y="151">- lastName: String</text>
+<text x="590.0" y="168">- nickname: String</text>
+<text x="590.0" y="185">- age: int</text>
+<text x="590.0" y="202">- gender: Gender</text>
+<text x="590.0" y="219">- photoUrl: String</text>
+<text x="590.0" y="236">- communicativeNeed: CommunicativeNeed</text>
+<text x="590.0" y="253">- active: boolean</text>
+<text x="590.0" y="270">- sensoryProfile: SensoryProfile</text>
+<text x="590.0" y="287">- diagnosis: DeclaredDiagnosis</text>
+<text x="590.0" y="304">- caregivers: List&lt;ProfileCaregiver&gt;</text>
+<text x="590.0" y="321">- trustedContacts: List&lt;TrustedContact&gt;</text>
+<text x="590.0" y="338">- createdAt: Instant</text>
+<text x="590.0" y="355">- updatedAt: Instant</text>
+<line x1="580.0" y1="363" x2="910.0" y2="363" stroke="#00373e"/>
+<text x="590.0" y="380">+ create(…): NeurodivergentProfile</text>
+<text x="590.0" y="397">+ updateGeneral(…): NeurodivergentProfile</text>
+<text x="590.0" y="414">+ registerSensitivities(…): NeurodivergentP…</text>
+<text x="590.0" y="431">+ declareDiagnosis(…): NeurodivergentProfile</text>
+<text x="590.0" y="448">+ changePhoto(…): NeurodivergentProfile</text>
+<text x="590.0" y="465">+ inviteCaregiver(…): NeurodivergentProfile</text>
+<text x="590.0" y="482">+ acceptCaregiver(…): NeurodivergentProfile</text>
+<text x="590.0" y="499">+ revokeCaregiver(…): NeurodivergentProfile</text>
+<text x="590.0" y="516">+ linkTrustedContact(…): NeurodivergentProf…</text>
+<text x="590.0" y="533">+ reorderTrustedContacts(…): Neurodivergent…</text>
+<text x="590.0" y="550">+ removeTrustedContact(…): NeurodivergentPr…</text>
+<text x="590.0" y="567">+ archive(): NeurodivergentProfile</text>
+<text x="590.0" y="584">+ fullName(): String</text>
+<text x="590.0" y="601">+ displayName(): String</text>
+<text x="590.0" y="618">+ caregiversInUse(): int</text>
+<text x="590.0" y="635">+ isActiveCaregiver(…): boolean</text>
+<text x="590.0" y="652">+ isPrimaryCaregiver(…): boolean</text>
+<text x="590.0" y="669">+ findCaregiver(…): ProfileCaregiver</text>
+<rect x="34.0" y="759" width="330" height="175" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="34.0" y="759" width="330" height="38" rx="6" fill="#ebfaf6" stroke="#00373e" stroke-width="1.4"/>
+<text x="199.0" y="774" text-anchor="middle" font-size="11" fill="#33565c">«Value Object»</text>
+<text x="199.0" y="790" text-anchor="middle" font-size="14" font-weight="700">SensoryProfile</text>
+<text x="44.0" y="814">- auditory: SensitivityLevel</text>
+<text x="44.0" y="831">- visual: SensitivityLevel</text>
+<text x="44.0" y="848">- tactile: SensitivityLevel</text>
+<text x="44.0" y="865">- lowStimulationEnabled: boolean</text>
+<text x="44.0" y="882">- prioritizeVisuals: boolean</text>
+<text x="44.0" y="899">- confirmAudio: boolean</text>
+<line x1="34.0" y1="907" x2="364.0" y2="907" stroke="#00373e"/>
+<text x="44.0" y="924">+ withDefaultValues(): SensoryProfile</text>
+<rect x="398.0" y="759" width="330" height="175" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="398.0" y="759" width="330" height="38" rx="6" fill="#ebfaf6" stroke="#00373e" stroke-width="1.4"/>
+<text x="563.0" y="774" text-anchor="middle" font-size="11" fill="#33565c">«Value Object»</text>
+<text x="563.0" y="790" text-anchor="middle" font-size="14" font-weight="700">DeclaredDiagnosis</text>
+<text x="408.0" y="814">- condition: ConditionType</text>
+<text x="408.0" y="831">- customDescription: String</text>
+<text x="408.0" y="848">- diagnosedBy: String</text>
+<text x="408.0" y="865">- diagnosisDate: LocalDate</text>
+<text x="408.0" y="882">- professionalNotes: String</text>
+<line x1="398.0" y1="890" x2="728.0" y2="890" stroke="#00373e"/>
+<text x="408.0" y="907">+ autism(): DeclaredDiagnosis</text>
+<text x="408.0" y="924">+ displayCondition(): String</text>
+<rect x="762.0" y="759" width="330" height="260" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="762.0" y="759" width="330" height="38" rx="6" fill="#ebfaf6" stroke="#00373e" stroke-width="1.4"/>
+<text x="927.0" y="774" text-anchor="middle" font-size="11" fill="#33565c">«Entity»</text>
+<text x="927.0" y="790" text-anchor="middle" font-size="14" font-weight="700">ProfileCaregiver</text>
+<text x="772.0" y="814">- id: Long</text>
+<text x="772.0" y="831">- accountId: Long</text>
+<text x="772.0" y="848">- invitedEmail: String</text>
+<text x="772.0" y="865">- role: CaregiverRole</text>
+<text x="772.0" y="882">- status: InvitationStatus</text>
+<text x="772.0" y="899">- invitedAt: Instant</text>
+<text x="772.0" y="916">- acceptedAt: Instant</text>
+<line x1="762.0" y1="924" x2="1092.0" y2="924" stroke="#00373e"/>
+<text x="772.0" y="941">+ invited(…): ProfileCaregiver</text>
+<text x="772.0" y="958">+ primary(…): ProfileCaregiver</text>
+<text x="772.0" y="975">+ withId(…): ProfileCaregiver</text>
+<text x="772.0" y="992">+ accept(…): ProfileCaregiver</text>
+<text x="772.0" y="1009">+ revoke(): ProfileCaregiver</text>
+<rect x="1126.0" y="759" width="330" height="209" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="1126.0" y="759" width="330" height="38" rx="6" fill="#ebfaf6" stroke="#00373e" stroke-width="1.4"/>
+<text x="1291.0" y="774" text-anchor="middle" font-size="11" fill="#33565c">«Entity»</text>
+<text x="1291.0" y="790" text-anchor="middle" font-size="14" font-weight="700">TrustedContact</text>
+<text x="1136.0" y="814">- id: Long</text>
+<text x="1136.0" y="831">- fullName: String</text>
+<text x="1136.0" y="848">- phone: String</text>
+<text x="1136.0" y="865">- email: String</text>
+<text x="1136.0" y="882">- relationship: String</text>
+<text x="1136.0" y="899">- priorityOrder: int</text>
+<line x1="1126.0" y1="907" x2="1456.0" y2="907" stroke="#00373e"/>
+<text x="1136.0" y="924">+ withPriorityOrder(…): TrustedContact</text>
+<text x="1136.0" y="941">+ withId(…): TrustedContact</text>
+<text x="1136.0" y="958">+ hasHigherPriorityThan(…): boolean</text>
+<rect x="34.0" y="1079" width="330" height="114" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="34.0" y="1079" width="330" height="38" rx="6" fill="#f9e6d0" stroke="#00373e" stroke-width="1.4"/>
+<text x="199.0" y="1094" text-anchor="middle" font-size="11" fill="#33565c">«enumeration»</text>
+<text x="199.0" y="1110" text-anchor="middle" font-size="14" font-weight="700">Gender</text>
+<text x="44.0" y="1134">FEMALE</text>
+<text x="44.0" y="1151">MALE</text>
+<text x="44.0" y="1168">NON_BINARY</text>
+<text x="44.0" y="1185">PREFER_NOT_TO_SAY</text>
+<rect x="398.0" y="1079" width="330" height="97" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="398.0" y="1079" width="330" height="38" rx="6" fill="#f9e6d0" stroke="#00373e" stroke-width="1.4"/>
+<text x="563.0" y="1094" text-anchor="middle" font-size="11" fill="#33565c">«enumeration»</text>
+<text x="563.0" y="1110" text-anchor="middle" font-size="14" font-weight="700">CommunicativeNeed</text>
+<text x="408.0" y="1134">PICTOGRAMS</text>
+<text x="408.0" y="1151">TEXT</text>
+<text x="408.0" y="1168">VOICE</text>
+<rect x="762.0" y="1079" width="330" height="114" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="762.0" y="1079" width="330" height="38" rx="6" fill="#f9e6d0" stroke="#00373e" stroke-width="1.4"/>
+<text x="927.0" y="1094" text-anchor="middle" font-size="11" fill="#33565c">«enumeration»</text>
+<text x="927.0" y="1110" text-anchor="middle" font-size="14" font-weight="700">SensitivityLevel</text>
+<text x="772.0" y="1134">LOW</text>
+<text x="772.0" y="1151">MEDIUM</text>
+<text x="772.0" y="1168">HIGH</text>
+<text x="772.0" y="1185">VERY_HIGH</text>
+<rect x="1126.0" y="1079" width="330" height="114" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="1126.0" y="1079" width="330" height="38" rx="6" fill="#f9e6d0" stroke="#00373e" stroke-width="1.4"/>
+<text x="1291.0" y="1094" text-anchor="middle" font-size="11" fill="#33565c">«enumeration»</text>
+<text x="1291.0" y="1110" text-anchor="middle" font-size="14" font-weight="700">ConditionType</text>
+<text x="1136.0" y="1134">ASD</text>
+<text x="1136.0" y="1151">ADHD</text>
+<text x="1136.0" y="1168">OCD</text>
+<text x="1136.0" y="1185">OTHER</text>
+<rect x="398.0" y="1223" width="330" height="97" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="398.0" y="1223" width="330" height="38" rx="6" fill="#f9e6d0" stroke="#00373e" stroke-width="1.4"/>
+<text x="563.0" y="1238" text-anchor="middle" font-size="11" fill="#33565c">«enumeration»</text>
+<text x="563.0" y="1254" text-anchor="middle" font-size="14" font-weight="700">CaregiverRole</text>
+<text x="408.0" y="1278">PRIMARY</text>
+<text x="408.0" y="1295">CAREGIVER</text>
+<text x="408.0" y="1312">THERAPIST</text>
+<rect x="762.0" y="1223" width="330" height="97" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="762.0" y="1223" width="330" height="38" rx="6" fill="#f9e6d0" stroke="#00373e" stroke-width="1.4"/>
+<text x="927.0" y="1238" text-anchor="middle" font-size="11" fill="#33565c">«enumeration»</text>
+<text x="927.0" y="1254" text-anchor="middle" font-size="14" font-weight="700">InvitationStatus</text>
+<text x="772.0" y="1278">PENDING</text>
+<text x="772.0" y="1295">ACTIVE</text>
+<text x="772.0" y="1312">REVOKED</text>
+</svg>

@@ -1482,6 +1482,100 @@ Este diagrama muestra cómo se implementan en código las dos formas de integrac
 | `PictogramSelectedEvent` | Comunicación Asistida | Red de Apoyo y Seguimiento | Avisa al cuidador de la necesidad expresada. |
 | `UnderstandingNotConfirmedEvent` | Comunicación Asistida | Red de Apoyo y Seguimiento | Envía una solicitud de ayuda. |
 
+#### Diagramas de clases por Aggregate (implementación)
+
+Los diagramas anteriores corresponden al diseño. Los 15 siguientes dividen el modelo por Aggregate y se generaron a partir del código publicado de los Web Services (commit [41bf60e](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/41bf60e)), por lo que muestran lo implementado: incluyen IAM y Rutina Visual y no las clases del diseño que aún no existen en el código. Cada uno muestra los atributos y métodos públicos del Aggregate Root, las clases de su dominio y sus enumeraciones.
+
+##### Perfil y Personalización: NeurodivergentProfile
+
+<p align="center">
+  <a href="images/Chapter-IV/class-diagrams/aggregates/profile-NeurodivergentProfile.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/profile-NeurodivergentProfile.svg" alt="Diagrama de clases del Aggregate NeurodivergentProfile" width="100%"></a><br><sub>Aggregate NeurodivergentProfile (Perfil y Personalización).</sub>
+</p>
+
+##### Perfil y Personalización: Subscription
+
+<p align="center">
+  <a href="images/Chapter-IV/class-diagrams/aggregates/profile-Subscription.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/profile-Subscription.svg" alt="Diagrama de clases del Aggregate Subscription" width="100%"></a><br><sub>Aggregate Subscription (Perfil y Personalización).</sub>
+</p>
+
+##### Acceso (IAM): UserAccount
+
+<p align="center">
+  <a href="images/Chapter-IV/class-diagrams/aggregates/iam-UserAccount.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/iam-UserAccount.svg" alt="Diagrama de clases del Aggregate UserAccount" width="100%"></a><br><sub>Aggregate UserAccount (Acceso (IAM)).</sub>
+</p>
+
+##### Gestión de Crisis: ActionGuide
+
+<p align="center">
+  <a href="images/Chapter-IV/class-diagrams/aggregates/crisismanagement-ActionGuide.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/crisismanagement-ActionGuide.svg" alt="Diagrama de clases del Aggregate ActionGuide" width="100%"></a><br><sub>Aggregate ActionGuide (Gestión de Crisis).</sub>
+</p>
+
+##### Gestión de Crisis: Recommendation
+
+<p align="center">
+  <a href="images/Chapter-IV/class-diagrams/aggregates/crisismanagement-Recommendation.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/crisismanagement-Recommendation.svg" alt="Diagrama de clases del Aggregate Recommendation" width="100%"></a><br><sub>Aggregate Recommendation (Gestión de Crisis).</sub>
+</p>
+
+##### Gestión de Crisis: SosSession
+
+<p align="center">
+  <a href="images/Chapter-IV/class-diagrams/aggregates/crisismanagement-SosSession.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/crisismanagement-SosSession.svg" alt="Diagrama de clases del Aggregate SosSession" width="100%"></a><br><sub>Aggregate SosSession (Gestión de Crisis).</sub>
+</p>
+
+##### Autorregulación: CalmSession
+
+<p align="center">
+  <a href="images/Chapter-IV/class-diagrams/aggregates/selfregulation-CalmSession.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/selfregulation-CalmSession.svg" alt="Diagrama de clases del Aggregate CalmSession" width="100%"></a><br><sub>Aggregate CalmSession (Autorregulación).</sub>
+</p>
+
+##### Autorregulación: CalmingResource
+
+<p align="center">
+  <a href="images/Chapter-IV/class-diagrams/aggregates/selfregulation-CalmingResource.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/selfregulation-CalmingResource.svg" alt="Diagrama de clases del Aggregate CalmingResource" width="100%"></a><br><sub>Aggregate CalmingResource (Autorregulación).</sub>
+</p>
+
+##### Comunicación Asistida: CommunicationBoard
+
+<p align="center">
+  <a href="images/Chapter-IV/class-diagrams/aggregates/assistivecomunication-CommunicationBoard.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/assistivecomunication-CommunicationBoard.svg" alt="Diagrama de clases del Aggregate CommunicationBoard" width="100%"></a><br><sub>Aggregate CommunicationBoard (Comunicación Asistida).</sub>
+</p>
+
+##### Comunicación Asistida: Pictogram
+
+<p align="center">
+  <a href="images/Chapter-IV/class-diagrams/aggregates/assistivecomunication-Pictogram.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/assistivecomunication-Pictogram.svg" alt="Diagrama de clases del Aggregate Pictogram" width="100%"></a><br><sub>Aggregate Pictogram (Comunicación Asistida).</sub>
+</p>
+
+##### Red de Apoyo y Seguimiento: EpisodeRecord
+
+<p align="center">
+  <a href="images/Chapter-IV/class-diagrams/aggregates/supportnetwork-EpisodeRecord.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/supportnetwork-EpisodeRecord.svg" alt="Diagrama de clases del Aggregate EpisodeRecord" width="100%"></a><br><sub>Aggregate EpisodeRecord (Red de Apoyo y Seguimiento).</sub>
+</p>
+
+##### Red de Apoyo y Seguimiento: EpisodeReport
+
+<p align="center">
+  <a href="images/Chapter-IV/class-diagrams/aggregates/supportnetwork-EpisodeReport.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/supportnetwork-EpisodeReport.svg" alt="Diagrama de clases del Aggregate EpisodeReport" width="100%"></a><br><sub>Aggregate EpisodeReport (Red de Apoyo y Seguimiento).</sub>
+</p>
+
+##### Red de Apoyo y Seguimiento: HelpRequest
+
+<p align="center">
+  <a href="images/Chapter-IV/class-diagrams/aggregates/supportnetwork-HelpRequest.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/supportnetwork-HelpRequest.svg" alt="Diagrama de clases del Aggregate HelpRequest" width="100%"></a><br><sub>Aggregate HelpRequest (Red de Apoyo y Seguimiento).</sub>
+</p>
+
+##### Red de Apoyo y Seguimiento: Recommendation
+
+<p align="center">
+  <a href="images/Chapter-IV/class-diagrams/aggregates/supportnetwork-Recommendation.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/supportnetwork-Recommendation.svg" alt="Diagrama de clases del Aggregate Recommendation" width="100%"></a><br><sub>Aggregate Recommendation (Red de Apoyo y Seguimiento).</sub>
+</p>
+
+##### Rutina Visual: RoutineStep
+
+<p align="center">
+  <a href="images/Chapter-IV/class-diagrams/aggregates/visualroutine-RoutineStep.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/visualroutine-RoutineStep.svg" alt="Diagrama de clases del Aggregate RoutineStep" width="100%"></a><br><sub>Aggregate RoutineStep (Rutina Visual).</sub>
+</p>
+
 ## 4.8. Database Design.
 
 En esta sección se presenta el diseño de la base de datos relacional de NUBI, implementada en PostgreSQL y mapeada desde el API mediante Spring Data JPA. Las decisiones principales son las siguientes:
