@@ -1856,7 +1856,7 @@ No se acordó una matriz de líderes y colaboradores para este Sprint. La secci�
 
 #### 5.2.4.3. Sprint Backlog 4
 
-*Sprint Backlog 4 en Trello:* [tablero Sprint 4 - Nubi](https://trello.com/b/TUOR3HzK/sprint-4-nubi), con las listas To-Do, In-Process, To-Review, To-Fix y Done.
+*Sprint Backlog 4 en Trello:* [tablero Sprint 4 - Nubi](https://trello.com/invite/b/6b0aa57e390b290ace30bca3/ATTIb1db4fc8b6244d3aa90b230aaf1623f22A933843/sprint-4-nubi), con las listas To-Do, In-Process, To-Review, To-Fix y Done.
 
 <p align="center"><img src="images/Chapter-V/sprint-4/trello.jpg" alt="Tablero del Sprint 4 el 28/11/2026: 17 tarjetas en Done y T-82 en To-Review." width="800"><br><sub>Tablero del Sprint 4 el 28/11/2026: 17 tarjetas en Done y T-82 en To-Review.</sub></p>
 
