@@ -97,7 +97,7 @@ Una vez realizada la corrección, los cambios de la rama `hotfix/*` son integrad
 | Macally (informe) | `main` | `develop` | El 26/11/2026 se integró en `feature/av2-teacher-feedback` el cambio de `main` que `develop` no tenía (`8369d34`); falta llevar esa rama a `develop` y publicar la versión en `main`. |
 | Nubi---Frontend | `main` | `develop` | Versiones `v1.0.0` a `v1.2.0`. |
 | Nubi.Platform.Backend | `main` | `develop` | Conserva una rama `master` sin uso (último commit: 04/11/2026). |
-| landing-page | `master` | `develop` | Excepción a la convención. `develop` quedó sin actualizar desde el 19/09/2026. Pendiente renombrar `master` a `main` y reconfigurar GitHub Pages. |
+| landing-page | `master` | `develop` | Excepción a la convención. `develop` quedó sin actualizar desde el 19/09/2026. El Team Leader decidió el 28/11/2026 conservar `master` en este repositorio, que publica GitHub Pages. |
 
 La convención del equipo es `main`. Las menciones a `master` en este informe se refieren únicamente al repositorio del Landing Page, a la rama sin uso del backend o a registros históricos de Sprints anteriores.
 
@@ -1824,7 +1824,7 @@ Commits sin merges de **todas las ramas** publicadas, consultados el 26/11/2026.
 
 ### 5.2.4. Sprint 4
 
-El Sprint 4 atiende los problemas de usabilidad y los hallazgos de la inspección registrados en la sección 5.3.3, completa la autenticación pendiente de TS-05, integra un servicio externo y cierra la tarea T-76. Lo registrado en esta sección corresponde al trabajo realizado el 28/11/2026.
+El Sprint 4 atiende los problemas de usabilidad y los hallazgos de la inspección registrados en la sección 5.3.3, completa la autenticación pendiente de TS-05, integra un servicio externo y cierra la tarea T-76. Incorpora además los permisos por perfil en el API (T-96) y lo que pidieron dos participantes de la validación: más ejercicios, el registro de su efectividad y una galería de dibujos (T-97 a T-99). Lo registrado en esta sección corresponde al trabajo realizado el 28/11/2026.
 
 #### 5.2.4.1. Sprint Planning 4
 
@@ -1839,7 +1839,7 @@ El Sprint 4 atiende los problemas de usabilidad y los hallazgos de la inspecció
 | Sprint 3 Retrospective Summary | La Frontend Web Application quedó concentrada en un integrante y en los últimos días del Sprint (sección 5.2.3.8) |
 | **Sprint Goal & User Stories** | |
 | Sprint 4 Goal | *Our focus is on removing the usability problems found in the validation interviews and protecting the Web Services. We believe it delivers a safer and clearer experience to caregivers and autistic users. This will be confirmed when the fixes are published and revalidated with users.* La revalidación está pendiente. |
-| Sprint 4 Velocity | No se estimaron Story Points; 18 tarjetas con 84 horas estimadas al crear el tablero |
+| Sprint 4 Velocity | No se estimaron Story Points; 22 tarjetas con 106 horas estimadas en el tablero |
 | Sum of Story Points | No estimado |
 
 #### 5.2.4.2. Aspect Leaders and Collaborators
@@ -1858,7 +1858,7 @@ No se acordó una matriz de líderes y colaboradores para este Sprint. La secci�
 
 *Sprint Backlog 4 en Trello:* [tablero Sprint 4 - Nubi](https://trello.com/invite/b/6b0aa57e390b290ace30bca3/ATTIb1db4fc8b6244d3aa90b230aaf1623f22A933843/sprint-4-nubi), con las listas To-Do, In-Process, To-Review, To-Fix y Done.
 
-<p align="center"><img src="images/Chapter-V/sprint-4/trello.jpg" alt="Tablero del Sprint 4 el 28/11/2026: 17 tarjetas en Done y T-82 en To-Review." width="800"><br><sub>Tablero del Sprint 4 el 28/11/2026: 17 tarjetas en Done y T-82 en To-Review.</sub></p>
+<p align="center"><img src="images/Chapter-V/sprint-4/trello.jpg" alt="Tablero del Sprint 4 el 28/11/2026: 21 tarjetas en Done y T-82 en To-Review." width="800"><br><sub>Tablero del Sprint 4 el 28/11/2026: 21 tarjetas en Done y T-82 en To-Review.</sub></p>
 
 | Tarea | Origen | Título | Horas est. | Responsable asignado | Commit | Estado al 28/11 |
 |---|---|---|---|---|---|---|
@@ -1880,8 +1880,12 @@ No se acordó una matriz de líderes y colaboradores para este Sprint. La secci�
 | T-93 | TS-05 E2 | Autenticación por token y errores `problem+json` | 8 | Sin asignar | [5d8ab8c](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/5d8ab8c), [7486be7](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/7486be7) | Done |
 | T-94 | Servicio externo | Pictogramas de ARASAAC | 8 | Sin asignar | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
 | T-95 | T-76 (Sprint 3) | Contraste y foco del Landing Page | 5 | Sin asignar | [0cb89a0](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/0cb89a0) | Done |
+| T-96 | Revisión técnica | Permisos por perfil en el API | 6 | Lopez Torres, Leonardo Gabriel | [79b0b49](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/79b0b49) | Done |
+| T-97 | Pedido de Diana | Más ejercicios de calma | 6 | Lopez Torres, Leonardo Gabriel | [79b0b49](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/79b0b49), [5777054](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/5777054) | Done |
+| T-98 | Pedido de Diana | Registrar si cada momento de calma ayudó | 4 | Lopez Torres, Leonardo Gabriel | [79b0b49](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/79b0b49), [5777054](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/5777054) | Done |
+| T-99 | Pedido de Owen | Galería de dibujos en el perfil | 6 | Lopez Torres, Leonardo Gabriel | [79b0b49](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/79b0b49), [5777054](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/5777054) | Done |
 
-De las 18 tareas, 17 están implementadas y publicadas. T-82 queda en revisión: en la versión publicada, editar y guardar un paso mantiene a la persona en la pantalla de rutina y el código no contiene una navegación al perfil; se debe contrastar con quien reportó el problema.
+De las 22 tareas, 21 están implementadas y publicadas. T-82 queda en revisión: en la versión publicada, editar y guardar un paso mantiene a la persona en la pantalla de rutina y el código no contiene una navegación al perfil; se debe contrastar con quien reportó el problema.
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
@@ -1891,8 +1895,10 @@ De las 18 tareas, 17 están implementadas y publicadas. T-82 queda en revisión:
 | Nubi---Frontend | `feature/sprint-4-usability` | [7486be7](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/7486be7) | feat(iam): send the access token and let invited caregivers accept their invitation | `main` ([ba5512f](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/ba5512f)) | 28/11/2026 |
 | Nubi.Platform.Backend | `feature/token-auth` | [5d8ab8c](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/5d8ab8c) | feat(security): require access tokens, return problem details and list pending invitations | `main` ([41bf60e](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/41bf60e)) | 28/11/2026 |
 | landing-page | `feature/accessibility-contrast` | [0cb89a0](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/0cb89a0) | fix(a11y): raise focus indicator and green text contrast | `master` ([d38307e](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/d38307e)) | 28/11/2026 |
+| Nubi.Platform.Backend | `feature/authorization-and-wellbeing` | [79b0b49](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/79b0b49) | feat: check profile access, add calm exercises, session effectiveness and a drawing gallery | `main` ([7a89e88](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/7a89e88)) | 28/11/2026 |
+| Nubi---Frontend | `feature/calm-exercises-gallery` | [5777054](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/5777054) | feat: add calm exercises, session effectiveness and the drawing gallery | `main` ([158f234](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/158f234)) | 28/11/2026 |
 
-**Pruebas.** Los Web Services se verificaron con 151 pruebas automáticas sin fallos ([registro del 28/11/2026](evidence/backend-test-log-2026-11-28.txt)); cuatro son nuevas y cubren el rechazo sin token, la firma del token, la entrega del token al registrarse y los errores `404` con cuerpo. La clase `CommunicationBoardApiTest` se ejecuta sin los filtros de seguridad. La Frontend Web Application compila para producción; el proyecto no tiene pruebas automáticas de interfaz, por lo que los cambios se comprobaron manualmente en local.
+**Pruebas.** Los Web Services se verificaron con 155 pruebas automáticas sin fallos ([registro del 28/11/2026](evidence/backend-test-log-2026-11-28.txt)); ocho son nuevas y cubren el rechazo sin token, la firma y la entrega del token, los errores `404` con cuerpo, el acceso solo a los perfiles propios, la valoración de una sesión y la galería de dibujos. La clase `CommunicationBoardApiTest` se ejecuta sin los filtros de seguridad. La Frontend Web Application compila para producción; el proyecto no tiene pruebas automáticas de interfaz, por lo que los cambios se comprobaron manualmente en local.
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
@@ -1914,9 +1920,21 @@ Capturas tomadas el 28/11/2026 al ejecutar en local la versión publicada, con l
 
 <p align="center"><img src="images/Chapter-V/sprint-4/invitacion.jpg" alt="Invitación pendiente que la cuenta invitada puede aceptar (T-90)." width="800"><br><sub>Invitación pendiente que la cuenta invitada puede aceptar (T-90).</sub></p>
 
+Las capturas siguientes corresponden a las tareas T-97 a T-99 (commit 158f234 del Frontend, en local).
+
+<p align="center"><img src="images/Chapter-V/sprint-4/cinco-sentidos.jpg" alt="Ejercicio «Los cinco sentidos», uno de los tres nuevos (T-97)." width="800"><br><sub>Ejercicio «Los cinco sentidos», uno de los tres nuevos (T-97).</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/te-ayudo.jpg" alt="Pregunta de efectividad al terminar un momento de calma (T-98)." width="800"><br><sub>Pregunta de efectividad al terminar un momento de calma (T-98).</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/progreso-efectividad.jpg" alt="Progreso: cuánto ayudó cada recurso (T-98)." width="800"><br><sub>Progreso: cuánto ayudó cada recurso (T-98).</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/guardar-dibujo.jpg" alt="Dibujo guardado desde el lienzo tranquilo (T-99)." width="800"><br><sub>Dibujo guardado desde el lienzo tranquilo (T-99).</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/galeria.jpg" alt="Galería de dibujos en el perfil, con descarga y borrado (T-99)." width="800"><br><sub>Galería de dibujos en el perfil, con descarga y borrado (T-99).</sub></p>
+
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
-El [Swagger UI publicado](https://nubi-platform-backend.onrender.com/swagger-ui/index.html) documenta 93 operaciones en 69 rutas y 16 etiquetas, y declara el esquema de seguridad `bearer` (consultado el 28/11/2026).
+El [Swagger UI publicado](https://nubi-platform-backend.onrender.com/swagger-ui/index.html) documenta 97 operaciones en 72 rutas y 17 etiquetas, y declara el esquema de seguridad `bearer` (consultado el 28/11/2026).
 
 | Endpoint | Verbo | Cambio | Respuestas |
 |---|---|---|---|
@@ -1926,6 +1944,11 @@ El [Swagger UI publicado](https://nubi-platform-backend.onrender.com/swagger-ui/
 | `/api/v1/profiles/{profileId}/caregivers/{caregiverId}` | `PATCH` | Solo acepta la cuenta del correo invitado. | `200`, `409` |
 | `/api/v1/profiles/{profileId}/recommendations` | `GET` | Un perfil inexistente ya no devuelve una lista vacía. | `200`, `404` |
 | Consultas por identificador | `GET`, `PATCH` | Los recursos inexistentes responden con cuerpo `problem+json`. | `404` |
+| Rutas de un perfil y de sus recursos | todos | La cuenta del token debe acompañar al perfil: cuidador principal o persona invitada que aceptó. | `403` `problem+json`, código `profile.access.denied` |
+| `/api/v1/calming-resources` | `GET` | El catálogo tiene once recursos; con `profileId` exige token. | `200`, `401`, `403` |
+| `/api/v1/calm-sessions/{calmSessionId}/effectiveness` | `PUT` | Nuevo: registra `HELPED`, `SOMEWHAT` o `NOT_HELPED` en una sesión terminada. | `200`, `404`, `409` |
+| `/api/v1/profiles/{profileId}/drawings` | `GET`, `POST` | Nuevo: galería de dibujos (imagen PNG o JPEG, hasta 24 por perfil). | `200`, `201`, `400`, `409` |
+| `/api/v1/profiles/{profileId}/drawings/{drawingId}` | `DELETE` | Nuevo: borra un dibujo del perfil. | `204`, `404` |
 
 **Servicio externo.** El formulario de nuevo pictograma consulta el API público de ARASAAC (`GET https://api.arasaac.org/v1/pictograms/{idioma}/search/{palabra}`) y guarda la dirección de la imagen elegida. Solo se envía la palabra buscada y la pantalla muestra la atribución: pictogramas de Sergio Palao, ARASAAC, Gobierno de Aragón, licencia CC BY-NC-SA. Según sus [condiciones de uso](https://arasaac.org/terms-of-use) (consultadas el 28/11/2026), la licencia excluye el uso en productos con fines comerciales: antes de comercializar Nubi con planes de pago hace falta una autorización o reemplazar este servicio.
 
@@ -1935,8 +1958,8 @@ El [Swagger UI publicado](https://nubi-platform-backend.onrender.com/swagger-ui/
 
 | Producto | Plataforma | Versión publicada | URL |
 |---|---|---|---|
-| Frontend Web Application | Firebase Hosting | `main` [ba5512f](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/ba5512f) | https://nubi-frontend-7793.web.app |
-| RESTful Web Services | Render | `main` [41bf60e](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/41bf60e) | https://nubi-platform-backend.onrender.com |
+| Frontend Web Application | Firebase Hosting | `main` [158f234](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/158f234) | https://nubi-frontend-7793.web.app |
+| RESTful Web Services | Render | `main` [7a89e88](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/7a89e88) | https://nubi-platform-backend.onrender.com |
 | Landing Page | GitHub Pages | `master` [d38307e](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/d38307e) | https://asi0729-2620-7793-open-source.github.io/landing-page/ |
 
 Solicitudes de solo lectura sin token, el 28/11/2026 a las 07:13:
@@ -1950,7 +1973,9 @@ Solicitudes de solo lectura sin token, el 28/11/2026 a las 07:13:
 | `/api/v1/action-guides/active` | `200` | `application/json` |
 | `/v3/api-docs` y `/swagger-ui/index.html` | `200` | `application/json` y `text/html` |
 
-**Limitaciones.** La base de datos del despliegue sigue en memoria (H2). El servicio no tiene definida la variable `NUBI_TOKEN_SECRET` en este registro, por lo que un reinicio invalida los tokens y la aplicación vuelve a pedir el ingreso. La autorización por propietario no se revisó en todos los recursos. El PIN del Modo niño se guarda solo en el dispositivo.
+Tras el último despliegue, el 28/11/2026 a las 17:16: `/api/v1/profiles/1/drawings` y `/api/v1/calming-resources?profileId=1` respondieron `401` sin token; el catálogo respondió `200` con once recursos; el contrato OpenAPI publicó 97 operaciones.
+
+**Limitaciones.** La base de datos del despliegue sigue en memoria (H2). El servicio no tiene definida la variable `NUBI_TOKEN_SECRET` en este registro, por lo que un reinicio invalida los tokens y la aplicación vuelve a pedir el ingreso. La API comprueba que la cuenta acompañe al perfil, pero no distingue permisos entre cuidador y terapeuta. El PIN del Modo niño se guarda solo en el dispositivo.
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
@@ -1958,8 +1983,8 @@ Commits sin merges del Sprint 4 por repositorio, obtenidos del historial de Git 
 
 | Repositorio | Commits | Líneas |
 |---|---|---|
-| Nubi---Frontend | 2 | +570 / −47 |
-| Nubi.Platform.Backend | 1 | +435 / −30 |
+| Nubi---Frontend | 3 | +976 / −67 |
+| Nubi.Platform.Backend | 2 | +1061 / −38 |
 | landing-page | 1 | +8 / −4 |
 
 El Sprint no muestra una colaboración equilibrada: los problemas asignados a Diaz Yurivilca, Sofia, Payano Puchuri, Joan Fabricio, Ruiz Villegas, Yngrid Nahir y Diaz Caruzo, Edgard Daniel se implementaron sin commits suyos. Queda pendiente que cada responsable revise y valide su corrección.
@@ -2523,8 +2548,8 @@ Relaciona participante → tarea → hipótesis → hallazgo → decisión → r
 | Participante (grabación) | Flujos | Hipótesis y criterio | Hallazgo | Decisión de diseño propuesta | Estado al 28/11/2026 |
 |---|---|---|---|---|---|
 | Sebastián Suárez, 17 ([video](https://sl1nk.com/afwspd9)) | UF-1, UF-2 | H2: 70 % usa un recurso. H3: 80 % comunica una necesidad | Colores fluorescentes; burbuja y globo pequeños; duda con «entendí / no entendí»; acceso fácil al área de adultos | Bajar la saturación, agrandar los estímulos, explicar la respuesta del cuidador y proteger el área de adultos | Implementada (T-78 a T-81). Revalidación pendiente |
-| Diana López, 15 ([video](https://sl1nk.com/8hkzzhv)) | UF-1, UF-2 | H2 y H3 | Completa ambos flujos; pide más ejercicios y medir su efectividad | Ampliar el catálogo y registrar la efectividad | Sin implementar |
-| Owen Aguirre, 17 ([consolidado, 48:43](https://l1nq.com/j0ayo4q)) | UF-1 | H2 | Completa el flujo; pide guardar sus dibujos e imágenes | Evaluar una galería de dibujos en el perfil | Sin implementar |
+| Diana López, 15 ([video](https://sl1nk.com/8hkzzhv)) | UF-1, UF-2 | H2 y H3 | Completa ambos flujos; pide más ejercicios y medir su efectividad | Ampliar el catálogo y registrar la efectividad | Implementada (T-97 y T-98): tres ejercicios nuevos y registro de si cada momento de calma ayudó. Revalidación pendiente |
+| Owen Aguirre, 17 ([consolidado, 48:43](https://l1nq.com/j0ayo4q)) | UF-1 | H2 | Completa el flujo; pide guardar sus dibujos e imágenes | Evaluar una galería de dibujos en el perfil | Implementada (T-99): galería de dibujos en el perfil. Revalidación pendiente |
 | Johan Friabusmante, 20, familiar ([video](https://l1nq.com/9b4k53f)) | UF-3 a UF-7 | H1: 80 % completa la guía. H4: 80 % considera útiles las recomendaciones. H5: 80 % envía ayuda y 70 % valora el reporte | Completa la guía; sugiere respaldo de un profesional | Mostrar el respaldo profesional de las guías | En parte: se explica el alcance y cómo invitar a quien hace la terapia (T-88); las guías no cuentan con un respaldo profesional acreditado. Revalidación pendiente |
 | Lizeth Villanueva, 25, familiar ([video](https://l1nq.com/ufha8sm)) | UF-3 a UF-6 | H1, H4, H5 | No tiene claro el nivel de acompañamiento; pide accesos rápidos a un especialista | Aclarar el alcance en el Landing Page y reducir pasos de navegación | En parte: alcance visible y accesos directos en la Web Application (T-85, T-86); el Landing Page no cambió. Revalidación pendiente |
 | Carmen Romero, 47, madre ([consolidado, 1:20:42](https://l1nq.com/j0ayo4q)) | UF-3 a UF-7 | H1, H4, H5 | Necesitó que le mostraran el Modo SOS; pide contactos a mano para el niño | Hacer más visible el botón SOS y mostrar contactos durante la crisis | Implementada en la Web Application: aviso de primer uso del botón SOS (T-87) y contactos desde Inicio (T-85); la guía SOS permite llamar a los dos primeros contactos. Revalidación pendiente |

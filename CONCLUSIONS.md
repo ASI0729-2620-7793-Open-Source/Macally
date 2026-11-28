@@ -20,7 +20,7 @@ Esta sección presenta las conclusiones al 28/11/2026, con el avance de la entre
 - **Modo SOS frente al Problem Statement.** El Modo SOS se activa con un solo toque (FA1) y guía al cuidador paso a paso, priorizando los pasos según las sensibilidades del perfil. Cada sesión registra su estado (finalizada o finalizada anticipadamente) y su duración. Con estos datos ya es posible medir dos criterios de éxito del Problem Statement: el porcentaje de activaciones que termina con la guía completada (meta de 80 %) y la reducción de la duración de los episodios (meta de 25 % tras cuatro semanas de uso).
 - **Diferencia entre la hipótesis y la implementación.** La hipótesis H1 plantea guías de máximo tres pasos, pero la guía implementada tiene seis. Queda por validar con usuarios si la cantidad de pasos afecta el porcentaje de cuidadores que completan la guía.
 - **Limitación frente a los assumptions.** El assumption UOA6 (uso sin conexión a internet) no está cubierto: la Frontend Web Application depende de la API y no funciona sin conexión.
-- **Sprint 4 (28/11/2026).** Se publicaron las correcciones de diez de los once problemas de usabilidad y de los cuatro hallazgos de la inspección, la autenticación por token, la integración con ARASAAC y la revisión de contraste del Landing Page (sección 5.2.4). El problema 5 no se reprodujo. Falta revalidar con las personas entrevistadas, publicar el video de navegación y que cada responsable revise su corrección, porque todos los commits son de un integrante.
+- **Sprint 4 (28/11/2026).** Se publicaron las correcciones de diez de los once problemas de usabilidad y de los cuatro hallazgos de la inspección, la autenticación por token, la integración con ARASAAC y la revisión de contraste del Landing Page (sección 5.2.4). También se publicaron los permisos por perfil en el API, tres ejercicios de calma, el registro de su efectividad y la galería de dibujos. El problema 5 no se reprodujo. Falta revalidar con las personas entrevistadas, publicar el video de navegación y que cada responsable revise su corrección, porque todos los commits son de un integrante.
 
 **Recomendaciones**
 
@@ -60,12 +60,12 @@ Estado de los ocho hallazgos del AV1 al 28/11/2026. «Cerrado» indica que la co
 |---|---|---|---|---|
 | H-01 Trazabilidad estratégica | El Impact Mapping cubría un subconjunto de historias | [Matriz de las 58 historias](Chapter-3.md#321-matriz-de-trazabilidad-estratégica) y gráfico del [Impact Mapping](Chapter-3.md#32-impact-mapping) actualizado el 28/11/2026 | Cerrado | Agregar US-46 a US-48 al gráfico y revisar el entregable de múltiples perfiles |
 | H-02 «Para» operativo | Sin justificar su aporte al objetivo | Columna «Contribución» de la misma matriz | Cerrado | — |
-| H-03 Criterios de aceptación | Profundidad a mantener | Las 58 historias tienen al menos dos Scenarios ([3.1](Chapter-3.md#31-user-stories)); matriz de cierre del Sprint 3; TS-05 E2 cubierto con token ([5.2.4](Chapter-5.md#524-sprint-4)) | Parcial | Revisar restricciones y autorización por propietario |
+| H-03 Criterios de aceptación | Profundidad a mantener | Las 58 historias tienen al menos dos Scenarios ([3.1](Chapter-3.md#31-user-stories)); TS-05 E2 cubierto con token y permisos por perfil comprobados en el API ([5.2.4](Chapter-5.md#524-sprint-4)) | Cerrado | — |
 | H-04 Diagramas de clases densos | Diagramas reducidos | [Un diagrama por Aggregate](Chapter-4.md#diagramas-de-clases-por-aggregate-implementación), generado desde el código | Cerrado | — |
 | H-05 Colaboración en Landing Page | Concentrada en un integrante | [Conciliación por repositorio](Chapter-5.md#5238-team-collaboration-insights-during-sprint): cuatro integrantes con commits acumulados | Abierto | Aporte de Edgard y reparto del trabajo en el Sprint |
-| H-06 `main` / `master` | Uso ambiguo | [Convención real por repositorio](Chapter-5.md#512-source-code-management) | Parcial | Renombrar `master` en el Landing Page |
-| H-07 Mensajes de commit | Errores de redacción | [Reglas de redacción](Chapter-5.md#512-source-code-management) | Parcial | Demostrar su cumplimiento en nuevos commits |
-| H-08 Densidad documental | Capturas y diagramas pequeños | [Índice de evidencias](README.md#índice-de-evidencias) y diagramas ampliables | Parcial | Ampliar capturas densas y verificar el documento exportado |
+| H-06 `main` / `master` | Uso ambiguo | [Convención real por repositorio](Chapter-5.md#512-source-code-management): `main` en todos los repositorios y `master` solo en el Landing Page, por decisión del Team Leader | Cerrado | — |
+| H-07 Mensajes de commit | Errores de redacción | [Reglas de redacción](Chapter-5.md#512-source-code-management); los 32 commits sin merges del 26 al 28/11 en los cuatro repositorios siguen Conventional Commits | Cerrado | — |
+| H-08 Densidad documental | Capturas y diagramas pequeños | [Un diagrama por Aggregate](Chapter-4.md#diagramas-de-clases-por-aggregate-implementación), [índice de evidencias](README.md#índice-de-evidencias) y revisión del documento exportado | Parcial | El diagrama de base de datos y varios de diseño siguen densos en una página |
 
 ## About the Team
 
