@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1126" height="747" viewBox="0 0 1126 747" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#10292d">
+<rect width="1126" height="747" fill="#f7faf9"/>
+<text x="563.0" y="30" text-anchor="middle" font-size="17" font-weight="700">Gestión de Crisis · Aggregate Recommendation</text>
+<text x="34" y="604" font-size="13" font-weight="700">Enumeraciones (referenciadas por el tipo de cada atributo)</text>
+<path d="M563.0,322 C563.0,377 199.0,347 199.0,402" fill="none" stroke="#2a8f8a" stroke-width="1.4"/>
+<text x="206.0" y="396" font-size="11">1</text>
+<path d="M563.0,322 C563.0,377 563.0,347 563.0,402" fill="none" stroke="#2a8f8a" stroke-width="1.4"/>
+<text x="570.0" y="396" font-size="11">0..*</text>
+<rect x="398.0" y="62" width="330" height="260" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="398.0" y="62" width="330" height="38" rx="6" fill="#ace6dd" stroke="#00373e" stroke-width="1.4"/>
+<text x="563.0" y="77" text-anchor="middle" font-size="11" fill="#33565c">«Aggregate Root»</text>
+<text x="563.0" y="93" text-anchor="middle" font-size="14" font-weight="700">Recommendation</text>
+<text x="408.0" y="117">- id: Long</text>
+<text x="408.0" y="134">- profileId: ProfileId</text>
+<text x="408.0" y="151">- topic: RecommendationTopic</text>
+<text x="408.0" y="168">- title: String</text>
+<text x="408.0" y="185">- content: String</text>
+<text x="408.0" y="202">- version: int</text>
+<text x="408.0" y="219">- outdated: boolean</text>
+<text x="408.0" y="236">- generatedAt: Instant</text>
+<text x="408.0" y="253">- preferences: List&lt;RecommendationPreferenc…</text>
+<line x1="398.0" y1="261" x2="728.0" y2="261" stroke="#00373e"/>
+<text x="408.0" y="278">+ markAsOutdated(): void</text>
+<text x="408.0" y="295">+ replaceWith(…): Recommendation</text>
+<text x="408.0" y="312">+ ratePreference(…): RecommendationPreferen…</text>
+<rect x="34.0" y="402" width="330" height="63" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="34.0" y="402" width="330" height="38" rx="6" fill="#ebfaf6" stroke="#00373e" stroke-width="1.4"/>
+<text x="199.0" y="417" text-anchor="middle" font-size="11" fill="#33565c">«Value Object»</text>
+<text x="199.0" y="433" text-anchor="middle" font-size="14" font-weight="700">ProfileId</text>
+<text x="44.0" y="457">- value: Long</text>
+<rect x="398.0" y="402" width="330" height="158" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="398.0" y="402" width="330" height="38" rx="6" fill="#ebfaf6" stroke="#00373e" stroke-width="1.4"/>
+<text x="563.0" y="417" text-anchor="middle" font-size="11" fill="#33565c">«Entity»</text>
+<text x="563.0" y="433" text-anchor="middle" font-size="14" font-weight="700">RecommendationPreference</text>
+<text x="408.0" y="457">- id: Long</text>
+<text x="408.0" y="474">- accountId: AccountId</text>
+<text x="408.0" y="491">- usefulnessRating: Integer</text>
+<text x="408.0" y="508">- favorite: boolean</text>
+<line x1="398.0" y1="516" x2="728.0" y2="516" stroke="#00373e"/>
+<text x="408.0" y="533">+ updateRating(…): void</text>
+<text x="408.0" y="550">+ markFavorite(…): void</text>
+<rect x="762.0" y="402" width="330" height="63" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="762.0" y="402" width="330" height="38" rx="6" fill="#ebfaf6" stroke="#00373e" stroke-width="1.4"/>
+<text x="927.0" y="417" text-anchor="middle" font-size="11" fill="#33565c">«Value Object»</text>
+<text x="927.0" y="433" text-anchor="middle" font-size="14" font-weight="700">AccountId</text>
+<text x="772.0" y="457">- value: Long</text>
+<rect x="398.0" y="620" width="330" height="97" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="398.0" y="620" width="330" height="38" rx="6" fill="#f9e6d0" stroke="#00373e" stroke-width="1.4"/>
+<text x="563.0" y="635" text-anchor="middle" font-size="11" fill="#33565c">«enumeration»</text>
+<text x="563.0" y="651" text-anchor="middle" font-size="14" font-weight="700">RecommendationTopic</text>
+<text x="408.0" y="675">SENSORY</text>
+<text x="408.0" y="692">COMMUNICATIONAL</text>
+<text x="408.0" y="709">BEHAVIORAL</text>
+</svg>

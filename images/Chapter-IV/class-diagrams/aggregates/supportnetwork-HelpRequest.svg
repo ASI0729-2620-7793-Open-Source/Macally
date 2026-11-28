@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="398" height="318" viewBox="0 0 398 318" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#10292d">
+<rect width="398" height="318" fill="#f7faf9"/>
+<text x="199.0" y="30" text-anchor="middle" font-size="17" font-weight="700">Red de Apoyo y Seguimiento · Aggregate HelpRequest</text>
+<rect x="34.0" y="62" width="330" height="226" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="34.0" y="62" width="330" height="38" rx="6" fill="#ace6dd" stroke="#00373e" stroke-width="1.4"/>
+<text x="199.0" y="77" text-anchor="middle" font-size="11" fill="#33565c">«Aggregate Root»</text>
+<text x="199.0" y="93" text-anchor="middle" font-size="14" font-weight="700">HelpRequest</text>
+<text x="44.0" y="117">- id: Long</text>
+<text x="44.0" y="134">- profileId: Long</text>
+<text x="44.0" y="151">- message: String</text>
+<text x="44.0" y="168">- status: String</text>
+<text x="44.0" y="185">- createdAt: LocalDateTime</text>
+<text x="44.0" y="202">- confirmedAt: LocalDateTime</text>
+<text x="44.0" y="219">- cancelledAt: LocalDateTime</text>
+<line x1="34.0" y1="227" x2="364.0" y2="227" stroke="#00373e"/>
+<text x="44.0" y="244">+ create(…): HelpRequest</text>
+<text x="44.0" y="261">+ confirm(…): void</text>
+<text x="44.0" y="278">+ cancel(…): void</text>
+</svg>

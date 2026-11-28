@@ -20,6 +20,7 @@ Esta sección presenta las conclusiones a la fecha de la entrega AV2. Las entrev
 - **Modo SOS frente al Problem Statement.** El Modo SOS se activa con un solo toque (FA1) y guía al cuidador paso a paso, priorizando los pasos según las sensibilidades del perfil. Cada sesión registra su estado (finalizada o finalizada anticipadamente) y su duración. Con estos datos ya es posible medir dos criterios de éxito del Problem Statement: el porcentaje de activaciones que termina con la guía completada (meta de 80 %) y la reducción de la duración de los episodios (meta de 25 % tras cuatro semanas de uso).
 - **Diferencia entre la hipótesis y la implementación.** La hipótesis H1 plantea guías de máximo tres pasos, pero la guía implementada tiene seis. Queda por validar con usuarios si la cantidad de pasos afecta el porcentaje de cuidadores que completan la guía.
 - **Limitación frente a los assumptions.** El assumption UOA6 (uso sin conexión a internet) no está cubierto: la Frontend Web Application depende de la API y no funciona sin conexión.
+- **Sprint 4 (28/11/2026).** Se publicaron las correcciones de diez de los once problemas de usabilidad y de los cuatro hallazgos de la inspección, la autenticación por token, la integración con ARASAAC y la revisión de contraste del Landing Page (sección 5.2.4). El problema 5 no se reprodujo. Falta revalidar con las personas entrevistadas, publicar el video de navegación y que cada responsable revise su corrección, porque todos los commits son de un integrante.
 
 **Recomendaciones**
 
@@ -31,10 +32,10 @@ Esta sección presenta las conclusiones a la fecha de la entrega AV2. Las entrev
 6. Reemplazar la base H2 en memoria del despliegue por una base MySQL persistente, y registrar en el Capítulo IV los contextos de IAM y Rutina Visual que se agregaron al backend.
 7. Validar con usuarios el flujo de registro, inicio de sesión y suscripción (US-46 a US-48), y ajustar el plan Premium según la disposición de pago de los cuidadores.
 8. Implementar las historias de seguimiento y recomendaciones de Red de Apoyo y Seguimiento (US-30 a US-45), que no forman parte del compromiso del Sprint 2.
-9. Reemplazar los testimonios de ejemplo del Landing Page por testimonios reales obtenidos en las entrevistas de validación.
+9. Reemplazar los testimonios de ejemplo del Landing Page por testimonios reales obtenidos en las entrevistas de validación. (Atendida el 27/11/2026.)
 10. Unificar el modelo de recomendaciones de Gestión de Crisis y de Red de Apoyo y Seguimiento, que hoy exponen rutas y modelos distintos.
 11. Integrar cada rama `feature/*` en `develop` al completar cada User Story y distribuir los commits a lo largo del Sprint, para evitar la concentración de commits en el último día que se repitió en los Sprint 2 y 3.
-12. Reemplazar el envío del identificador de cuenta en la cabecera `X-Account-Id` por un token firmado que emita el inicio de sesión de la cuenta (US-46 y US-47) antes de publicar la versión de producción.
+12. Reemplazar el envío del identificador de cuenta en la cabecera `X-Account-Id` por un token firmado que emita el inicio de sesión de la cuenta (US-46 y US-47) antes de publicar la versión de producción. (Atendida el 28/11/2026, sección 5.2.4.)
 
 ## Contraste con las hipótesis de Lean UX
 
@@ -56,10 +57,10 @@ Estado de los ocho hallazgos del AV1 al 28/11/2026. «Cerrado» indica que la co
 
 | Hallazgo | Antes (AV1) | Después (evidencia) | Estado | Pendiente |
 |---|---|---|---|---|
-| H-01 Trazabilidad estratégica | El Impact Mapping cubría un subconjunto de historias | [Matriz de las 58 historias](Chapter-3.md#321-matriz-de-trazabilidad-estratégica) | Cerrado | Actualizar el gráfico del Impact Mapping |
+| H-01 Trazabilidad estratégica | El Impact Mapping cubría un subconjunto de historias | [Matriz de las 58 historias](Chapter-3.md#321-matriz-de-trazabilidad-estratégica) y gráfico del [Impact Mapping](Chapter-3.md#32-impact-mapping) actualizado el 28/11/2026 | Cerrado | Agregar US-46 a US-48 al gráfico y revisar el entregable de múltiples perfiles |
 | H-02 «Para» operativo | Sin justificar su aporte al objetivo | Columna «Contribución» de la misma matriz | Cerrado | — |
-| H-03 Criterios de aceptación | Profundidad a mantener | Las 58 historias tienen al menos dos Scenarios ([3.1](Chapter-3.md#31-user-stories)); matriz de cierre del Sprint 3 | Parcial | Revisar restricciones y autorización; TS-05 E2 parcial ([Pull Request #1 del backend](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/pull/1), publicado en Render el 28/11/2026) |
-| H-04 Diagramas de clases densos | Diagramas reducidos | [Diagramas](Chapter-4.md#471-class-diagrams) ampliables a resolución completa | Parcial | Dividir por Aggregate |
+| H-03 Criterios de aceptación | Profundidad a mantener | Las 58 historias tienen al menos dos Scenarios ([3.1](Chapter-3.md#31-user-stories)); matriz de cierre del Sprint 3; TS-05 E2 cubierto con token ([5.2.4](Chapter-5.md#524-sprint-4)) | Parcial | Revisar restricciones y autorización por propietario |
+| H-04 Diagramas de clases densos | Diagramas reducidos | [Un diagrama por Aggregate](Chapter-4.md#diagramas-de-clases-por-aggregate-implementación), generado desde el código | Cerrado | — |
 | H-05 Colaboración en Landing Page | Concentrada en un integrante | [Conciliación por repositorio](Chapter-5.md#5238-team-collaboration-insights-during-sprint): cuatro integrantes con commits acumulados | Abierto | Aporte de Edgard y reparto del trabajo en el Sprint |
 | H-06 `main` / `master` | Uso ambiguo | [Convención real por repositorio](Chapter-5.md#512-source-code-management) | Parcial | Renombrar `master` en el Landing Page |
 | H-07 Mensajes de commit | Errores de redacción | [Reglas de redacción](Chapter-5.md#512-source-code-management) | Parcial | Demostrar su cumplimiento en nuevos commits |
@@ -116,7 +117,7 @@ En esta versión no se observan las escenas de trabajo ni la retrospectiva del g
 |---|---|---|
 | La Frontend Web Application quedó en una persona y en dos días | Asignar cada tarea al inicio y que su responsable haga el commit | Pendiente |
 | Ramas con commits concentrados en un día | Revisar el avance a mitad del Sprint e integrar cada rama al terminarla | Pendiente |
-| Tareas del Landing Page sin cerrar (T-04, T-76, T-77) | Integrar por Pull Request y desplegar antes del cierre | [Pull Request #1 del Landing Page](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/pull/1) integrado y publicado el 27/11/2026: T-04 y T-77 cerradas; de T-76 falta la revisión de accesibilidad |
+| Tareas del Landing Page sin cerrar (T-04, T-76, T-77) | Integrar por Pull Request y desplegar antes del cierre | [Pull Request #1 del Landing Page](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/pull/1) integrado y publicado el 27/11/2026: T-04 y T-77 cerradas; T-76 cerrada el 28/11/2026 |
 | Datos en memoria en el despliegue | Usar una base MySQL persistente | Pendiente |
 
 - **Qué mejorar:** la comunicación dentro del equipo. La Frontend Web Application quedó en una sola persona y en dos días, varias ramas concentraron sus commits en un solo día y las tareas del Landing Page quedaron sin cerrar. Para el siguiente Sprint el equipo acuerda al inicio quién hace cada tarea, revisa el avance a mitad del Sprint e integra cada rama al terminarla.
