@@ -1927,7 +1927,7 @@ El [Swagger UI publicado](https://nubi-platform-backend.onrender.com/swagger-ui/
 | `/api/v1/profiles/{profileId}/recommendations` | `GET` | Un perfil inexistente ya no devuelve una lista vacía. | `200`, `404` |
 | Consultas por identificador | `GET`, `PATCH` | Los recursos inexistentes responden con cuerpo `problem+json`. | `404` |
 
-**Servicio externo.** El formulario de nuevo pictograma consulta el API público de ARASAAC (`GET https://api.arasaac.org/v1/pictograms/{idioma}/search/{palabra}`) y guarda la dirección de la imagen elegida. Solo se envía la palabra buscada y la pantalla muestra la atribución: pictogramas de Sergio Palao, ARASAAC, Gobierno de Aragón, licencia CC BY-NC-SA.
+**Servicio externo.** El formulario de nuevo pictograma consulta el API público de ARASAAC (`GET https://api.arasaac.org/v1/pictograms/{idioma}/search/{palabra}`) y guarda la dirección de la imagen elegida. Solo se envía la palabra buscada y la pantalla muestra la atribución: pictogramas de Sergio Palao, ARASAAC, Gobierno de Aragón, licencia CC BY-NC-SA. Según sus [condiciones de uso](https://arasaac.org/terms-of-use) (consultadas el 28/11/2026), la licencia excluye el uso en productos con fines comerciales: antes de comercializar Nubi con planes de pago hace falta una autorización o reemplazar este servicio.
 
 <p align="center"><img src="images/Chapter-V/sprint-4/swagger-produccion.jpg" alt="Swagger UI publicado con autorización por token" width="800"><br><sub>Swagger UI publicado, con el botón de autorización.</sub></p>
 
@@ -2518,16 +2518,16 @@ La tabla resume cuántos participantes de cada segmento completaron cada flujo, 
 
 #### Matriz de trazabilidad de la validación
 
-Relaciona participante → tarea → hipótesis → hallazgo → decisión → revalidación para las **seis entrevistas de validación del AV2**, distintas de las seis de needfinding de la sección 2.2. Los criterios son los de pruebas de uso del Lean UX Canvas (sección 1.2.2.4); los criterios de negocio se miden con datos de uso. Las decisiones son **propuestas, sin implementar**.
+Relaciona participante → tarea → hipótesis → hallazgo → decisión → revalidación para las **seis entrevistas de validación del AV2**, distintas de las seis de needfinding de la sección 2.2. Los criterios son los de pruebas de uso del Lean UX Canvas (sección 1.2.2.4); los criterios de negocio se miden con datos de uso. La última columna indica lo implementado en el Sprint 4 (28/11/2026, sección [5.2.4](#524-sprint-4)); ninguna decisión se ha revalidado con las personas entrevistadas.
 
-| Participante (grabación) | Flujos | Hipótesis y criterio | Hallazgo | Decisión de diseño propuesta | Revalidación |
+| Participante (grabación) | Flujos | Hipótesis y criterio | Hallazgo | Decisión de diseño propuesta | Estado al 28/11/2026 |
 |---|---|---|---|---|---|
-| Sebastián Suárez, 17 ([video](https://sl1nk.com/afwspd9)) | UF-1, UF-2 | H2: 70 % usa un recurso. H3: 80 % comunica una necesidad | Colores fluorescentes; burbuja y globo pequeños; duda con «entendí / no entendí»; acceso fácil al área de adultos | Bajar la saturación, agrandar los estímulos, explicar la respuesta del cuidador y proteger el área de adultos | Pendiente |
-| Diana López, 15 ([video](https://sl1nk.com/8hkzzhv)) | UF-1, UF-2 | H2 y H3 | Completa ambos flujos; pide más ejercicios y medir su efectividad | Ampliar el catálogo y registrar la efectividad | Pendiente |
-| Owen Aguirre, 17 ([consolidado, 48:43](https://l1nq.com/j0ayo4q)) | UF-1 | H2 | Completa el flujo; pide guardar sus dibujos e imágenes | Evaluar una galería de dibujos en el perfil | Pendiente |
-| Johan Friabusmante, 20, familiar ([video](https://l1nq.com/9b4k53f)) | UF-3 a UF-7 | H1: 80 % completa la guía. H4: 80 % considera útiles las recomendaciones. H5: 80 % envía ayuda y 70 % valora el reporte | Completa la guía; sugiere respaldo de un profesional | Mostrar el respaldo profesional de las guías | Pendiente |
-| Lizeth Villanueva, 25, familiar ([video](https://l1nq.com/ufha8sm)) | UF-3 a UF-6 | H1, H4, H5 | No tiene claro el nivel de acompañamiento; pide accesos rápidos a un especialista | Aclarar el alcance en el Landing Page y reducir pasos de navegación | Pendiente |
-| Carmen Romero, 47, madre ([consolidado, 1:20:42](https://l1nq.com/j0ayo4q)) | UF-3 a UF-7 | H1, H4, H5 | Necesitó que le mostraran el Modo SOS; pide contactos a mano para el niño | Hacer más visible el botón SOS y mostrar contactos durante la crisis | Pendiente |
+| Sebastián Suárez, 17 ([video](https://sl1nk.com/afwspd9)) | UF-1, UF-2 | H2: 70 % usa un recurso. H3: 80 % comunica una necesidad | Colores fluorescentes; burbuja y globo pequeños; duda con «entendí / no entendí»; acceso fácil al área de adultos | Bajar la saturación, agrandar los estímulos, explicar la respuesta del cuidador y proteger el área de adultos | Implementada (T-78 a T-81). Revalidación pendiente |
+| Diana López, 15 ([video](https://sl1nk.com/8hkzzhv)) | UF-1, UF-2 | H2 y H3 | Completa ambos flujos; pide más ejercicios y medir su efectividad | Ampliar el catálogo y registrar la efectividad | Sin implementar |
+| Owen Aguirre, 17 ([consolidado, 48:43](https://l1nq.com/j0ayo4q)) | UF-1 | H2 | Completa el flujo; pide guardar sus dibujos e imágenes | Evaluar una galería de dibujos en el perfil | Sin implementar |
+| Johan Friabusmante, 20, familiar ([video](https://l1nq.com/9b4k53f)) | UF-3 a UF-7 | H1: 80 % completa la guía. H4: 80 % considera útiles las recomendaciones. H5: 80 % envía ayuda y 70 % valora el reporte | Completa la guía; sugiere respaldo de un profesional | Mostrar el respaldo profesional de las guías | En parte: se explica el alcance y cómo invitar a quien hace la terapia (T-88); las guías no cuentan con un respaldo profesional acreditado. Revalidación pendiente |
+| Lizeth Villanueva, 25, familiar ([video](https://l1nq.com/ufha8sm)) | UF-3 a UF-6 | H1, H4, H5 | No tiene claro el nivel de acompañamiento; pide accesos rápidos a un especialista | Aclarar el alcance en el Landing Page y reducir pasos de navegación | En parte: alcance visible y accesos directos en la Web Application (T-85, T-86); el Landing Page no cambió. Revalidación pendiente |
+| Carmen Romero, 47, madre ([consolidado, 1:20:42](https://l1nq.com/j0ayo4q)) | UF-3 a UF-7 | H1, H4, H5 | Necesitó que le mostraran el Modo SOS; pide contactos a mano para el niño | Hacer más visible el botón SOS y mostrar contactos durante la crisis | Implementada en la Web Application: aviso de primer uso del botón SOS (T-87) y contactos desde Inicio (T-85); la guía SOS permite llamar a los dos primeros contactos. Revalidación pendiente |
 
 | Hipótesis | Medido con las entrevistas | Estado frente al criterio |
 |---|---|---|
