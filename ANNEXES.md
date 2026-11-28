@@ -13,6 +13,10 @@
 | AV2 | upc-pre-202620-1asi0729-7793-macally-about-the-team-sprint-3 | https://sl1nk.com/penfp1q |
 | AV2 | About-the-Product en YouTube | https://www.youtube.com/watch?v=utaBaLFhlOQ |
 | AV2 | About-the-Team incrustado en el Landing Page | https://asi0729-2620-7793-open-source.github.io/landing-page/ |
+| TB2 | upc-pre-202620-1asi0729-7793-macally-expo-tb2 | No entregado |
+| TB2 (Sprint 4) | upc-pre-202620-1asi0729-7793-macally-product-navigation-sprint-4 | No entregado |
+| TB2 | upc-pre-202620-1asi0729-7793-macally-about-the-product-sprint-4 | No entregado |
+| TB2 | upc-pre-202620-1asi0729-7793-macally-about-the-team-sprint-4 | No entregado |
 
 <div style="page-break-before: always;"></div>
 
@@ -40,3 +44,5 @@
 | Contrato de la API de Perfil y Personalización | Repositorio de los Web Services (rama `develop`) | `docs/api-perfil-personalizacion.md` |
 | Sprint Backlog 3 | Trello | https://trello.com/b/HCIZ8lA6/sprint-3-nubi |
 | Video About-the-Product | Microsoft Stream | https://sl1nk.com/mu0ny5n |
+| Sprint Backlog 4 | Trello | https://trello.com/b/TUOR3HzK/sprint-4-nubi |
+| Servicio externo de pictogramas (condiciones de uso) | ARASAAC | https://arasaac.org/terms-of-use |
