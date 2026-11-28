@@ -1484,7 +1484,7 @@ Este diagrama muestra cómo se implementan en código las dos formas de integrac
 
 #### Diagramas de clases por Aggregate (implementación)
 
-Los diagramas anteriores corresponden al diseño. Los 15 siguientes dividen el modelo por Aggregate y se generaron a partir del código publicado de los Web Services (commit [41bf60e](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/41bf60e)), por lo que muestran lo implementado: incluyen IAM y Rutina Visual y no las clases del diseño que aún no existen en el código. Cada uno muestra los atributos y métodos públicos del Aggregate Root, las clases de su dominio y sus enumeraciones.
+Los diagramas anteriores corresponden al diseño. Los 15 siguientes dividen el modelo por Aggregate y se generaron a partir del código publicado de los Web Services (commit [7a89e88](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/7a89e88)), por lo que muestran lo implementado: incluyen IAM y Rutina Visual y no las clases del diseño que aún no existen en el código. Cada uno muestra los atributos y métodos públicos del Aggregate Root, las clases de su dominio y sus enumeraciones.
 
 ##### Perfil y Personalización: NeurodivergentProfile
 
