@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="762" height="883" viewBox="0 0 762 883" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#10292d">
+<rect width="762" height="883" fill="#f7faf9"/>
+<text x="381.0" y="30" text-anchor="middle" font-size="17" font-weight="700">Gestión de Crisis · Aggregate ActionGuide</text>
+<text x="34" y="672" font-size="13" font-weight="700">Enumeraciones (referenciadas por el tipo de cada atributo)</text>
+<path d="M381.0,288 C381.0,343 199.0,313 199.0,368" fill="none" stroke="#2a8f8a" stroke-width="1.4"/>
+<text x="206.0" y="362" font-size="11">0..*</text>
+<rect x="216.0" y="62" width="330" height="226" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="216.0" y="62" width="330" height="38" rx="6" fill="#ace6dd" stroke="#00373e" stroke-width="1.4"/>
+<text x="381.0" y="77" text-anchor="middle" font-size="11" fill="#33565c">«Aggregate Root»</text>
+<text x="381.0" y="93" text-anchor="middle" font-size="14" font-weight="700">ActionGuide</text>
+<text x="226.0" y="117">- id: Long</text>
+<text x="226.0" y="134">- name: String</text>
+<text x="226.0" y="151">- description: String</text>
+<text x="226.0" y="168">- version: int</text>
+<text x="226.0" y="185">- active: boolean</text>
+<text x="226.0" y="202">- steps: List&lt;ContainmentStep&gt;</text>
+<line x1="216.0" y1="210" x2="546.0" y2="210" stroke="#00373e"/>
+<text x="226.0" y="227">+ totalSteps(): int</text>
+<text x="226.0" y="244">+ orderedStepsFor(…): List&lt;ContainmentStep&gt;</text>
+<text x="226.0" y="261">+ getStep(…): ContainmentStep</text>
+<text x="226.0" y="278">+ findStepById(…): Optional&lt;ContainmentStep&gt;</text>
+<rect x="34.0" y="368" width="330" height="260" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="34.0" y="368" width="330" height="38" rx="6" fill="#ebfaf6" stroke="#00373e" stroke-width="1.4"/>
+<text x="199.0" y="383" text-anchor="middle" font-size="11" fill="#33565c">«Entity»</text>
+<text x="199.0" y="399" text-anchor="middle" font-size="14" font-weight="700">ContainmentStep</text>
+<text x="44.0" y="423">- id: Long</text>
+<text x="44.0" y="440">- stepOrder: int</text>
+<text x="44.0" y="457">- code: String</text>
+<text x="44.0" y="474">- title: String</text>
+<text x="44.0" y="491">- description: String</text>
+<text x="44.0" y="508">- mediaUrl: String</text>
+<text x="44.0" y="525">- mandatory: boolean</text>
+<text x="44.0" y="542">- relatedTrigger: SensoryTrigger</text>
+<text x="44.0" y="559">- alternativeTechniques: List&lt;AlternativeTe…</text>
+<line x1="34.0" y1="567" x2="364.0" y2="567" stroke="#00373e"/>
+<text x="44.0" y="584">+ isRelatedTo(…): boolean</text>
+<text x="44.0" y="601">+ hasAlternativeTechniques(): boolean</text>
+<text x="44.0" y="618">+ findAlternativeTechnique(): Optional&lt;Alte…</text>
+<rect x="398.0" y="368" width="330" height="114" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="398.0" y="368" width="330" height="38" rx="6" fill="#ebfaf6" stroke="#00373e" stroke-width="1.4"/>
+<text x="563.0" y="383" text-anchor="middle" font-size="11" fill="#33565c">«Entity»</text>
+<text x="563.0" y="399" text-anchor="middle" font-size="14" font-weight="700">AlternativeTechnique</text>
+<text x="408.0" y="423">- id: Long</text>
+<text x="408.0" y="440">- code: String</text>
+<text x="408.0" y="457">- title: String</text>
+<text x="408.0" y="474">- description: String</text>
+<rect x="216.0" y="688" width="330" height="165" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="216.0" y="688" width="330" height="38" rx="6" fill="#f9e6d0" stroke="#00373e" stroke-width="1.4"/>
+<text x="381.0" y="703" text-anchor="middle" font-size="11" fill="#33565c">«enumeration»</text>
+<text x="381.0" y="719" text-anchor="middle" font-size="14" font-weight="700">SensoryTrigger</text>
+<text x="226.0" y="743">AUDITORY</text>
+<text x="226.0" y="760">VISUAL</text>
+<text x="226.0" y="777">TACTILE</text>
+<text x="226.0" y="794">ROUTINE_CHANGE</text>
+<text x="226.0" y="811">CROWD</text>
+<text x="226.0" y="828">OTHER</text>
+<text x="226.0" y="845">NONE</text>
+</svg>

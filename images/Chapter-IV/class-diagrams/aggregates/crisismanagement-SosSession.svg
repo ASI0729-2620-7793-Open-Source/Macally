@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1490" height="941" viewBox="0 0 1490 941" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#10292d">
+<rect width="1490" height="941" fill="#f7faf9"/>
+<text x="745.0" y="30" text-anchor="middle" font-size="17" font-weight="700">Gestión de Crisis · Aggregate SosSession</text>
+<text x="34" y="730" font-size="13" font-weight="700">Enumeraciones (referenciadas por el tipo de cada atributo)</text>
+<path d="M745.0,492 C745.0,547 381.0,517 381.0,572" fill="none" stroke="#2a8f8a" stroke-width="1.4"/>
+<text x="388.0" y="566" font-size="11">1</text>
+<path d="M745.0,492 C745.0,547 745.0,517 745.0,572" fill="none" stroke="#2a8f8a" stroke-width="1.4"/>
+<text x="752.0" y="566" font-size="11">1</text>
+<path d="M745.0,492 C745.0,547 1109.0,517 1109.0,572" fill="none" stroke="#2a8f8a" stroke-width="1.4"/>
+<text x="1116.0" y="566" font-size="11">0..*</text>
+<rect x="580.0" y="62" width="330" height="430" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="580.0" y="62" width="330" height="38" rx="6" fill="#ace6dd" stroke="#00373e" stroke-width="1.4"/>
+<text x="745.0" y="77" text-anchor="middle" font-size="11" fill="#33565c">«Aggregate Root»</text>
+<text x="745.0" y="93" text-anchor="middle" font-size="14" font-weight="700">SosSession</text>
+<text x="590.0" y="117">- id: Long</text>
+<text x="590.0" y="134">- profileId: ProfileId</text>
+<text x="590.0" y="151">- caregiverAccountId: AccountId</text>
+<text x="590.0" y="168">- guideId: Long</text>
+<text x="590.0" y="185">- status: SosSessionStatus</text>
+<text x="590.0" y="202">- currentStepOrder: int</text>
+<text x="590.0" y="219">- totalSteps: int</text>
+<text x="590.0" y="236">- initialIntensity: EmotionalIntensityLevel</text>
+<text x="590.0" y="253">- finalIntensity: EmotionalIntensityLevel</text>
+<text x="590.0" y="270">- trigger: SensoryTrigger</text>
+<text x="590.0" y="287">- observedState: ObservedState</text>
+<text x="590.0" y="304">- startedAt: Instant</text>
+<text x="590.0" y="321">- finishedAt: Instant</text>
+<text x="590.0" y="338">- completedSteps: List&lt;CompletedStep&gt;</text>
+<line x1="580.0" y1="346" x2="910.0" y2="346" stroke="#00373e"/>
+<text x="590.0" y="363">+ start(…): SosSession</text>
+<text x="590.0" y="380">+ hasHandled(…): boolean</text>
+<text x="590.0" y="397">+ allStepsHandled(): boolean</text>
+<text x="590.0" y="414">+ completeStep(…): void</text>
+<text x="590.0" y="431">+ skipStep(…): void</text>
+<text x="590.0" y="448">+ finish(…): void</text>
+<text x="590.0" y="465">+ finishEarly(…): void</text>
+<text x="590.0" y="482">+ durationInMinutes(): int</text>
+<rect x="216.0" y="572" width="330" height="63" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="216.0" y="572" width="330" height="38" rx="6" fill="#ebfaf6" stroke="#00373e" stroke-width="1.4"/>
+<text x="381.0" y="587" text-anchor="middle" font-size="11" fill="#33565c">«Value Object»</text>
+<text x="381.0" y="603" text-anchor="middle" font-size="14" font-weight="700">ProfileId</text>
+<text x="226.0" y="627">- value: Long</text>
+<rect x="580.0" y="572" width="330" height="63" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="580.0" y="572" width="330" height="38" rx="6" fill="#ebfaf6" stroke="#00373e" stroke-width="1.4"/>
+<text x="745.0" y="587" text-anchor="middle" font-size="11" fill="#33565c">«Value Object»</text>
+<text x="745.0" y="603" text-anchor="middle" font-size="14" font-weight="700">AccountId</text>
+<text x="590.0" y="627">- value: Long</text>
+<rect x="944.0" y="572" width="330" height="114" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="944.0" y="572" width="330" height="38" rx="6" fill="#ebfaf6" stroke="#00373e" stroke-width="1.4"/>
+<text x="1109.0" y="587" text-anchor="middle" font-size="11" fill="#33565c">«Entity»</text>
+<text x="1109.0" y="603" text-anchor="middle" font-size="14" font-weight="700">CompletedStep</text>
+<text x="954.0" y="627">- id: Long</text>
+<text x="954.0" y="644">- stepId: Long</text>
+<text x="954.0" y="661">- skipped: boolean</text>
+<text x="954.0" y="678">- completedAt: Instant</text>
+<rect x="34.0" y="746" width="330" height="97" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="34.0" y="746" width="330" height="38" rx="6" fill="#f9e6d0" stroke="#00373e" stroke-width="1.4"/>
+<text x="199.0" y="761" text-anchor="middle" font-size="11" fill="#33565c">«enumeration»</text>
+<text x="199.0" y="777" text-anchor="middle" font-size="14" font-weight="700">SosSessionStatus</text>
+<text x="44.0" y="801">IN_PROGRESS</text>
+<text x="44.0" y="818">FINISHED</text>
+<text x="44.0" y="835">FINISHED_EARLY</text>
+<rect x="398.0" y="746" width="330" height="114" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="398.0" y="746" width="330" height="38" rx="6" fill="#f9e6d0" stroke="#00373e" stroke-width="1.4"/>
+<text x="563.0" y="761" text-anchor="middle" font-size="11" fill="#33565c">«enumeration»</text>
+<text x="563.0" y="777" text-anchor="middle" font-size="14" font-weight="700">EmotionalIntensityLevel</text>
+<text x="408.0" y="801">CALM</text>
+<text x="408.0" y="818">RESTLESS</text>
+<text x="408.0" y="835">ALTERED</text>
+<text x="408.0" y="852">CRISIS</text>
+<rect x="762.0" y="746" width="330" height="165" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="762.0" y="746" width="330" height="38" rx="6" fill="#f9e6d0" stroke="#00373e" stroke-width="1.4"/>
+<text x="927.0" y="761" text-anchor="middle" font-size="11" fill="#33565c">«enumeration»</text>
+<text x="927.0" y="777" text-anchor="middle" font-size="14" font-weight="700">SensoryTrigger</text>
+<text x="772.0" y="801">AUDITORY</text>
+<text x="772.0" y="818">VISUAL</text>
+<text x="772.0" y="835">TACTILE</text>
+<text x="772.0" y="852">ROUTINE_CHANGE</text>
+<text x="772.0" y="869">CROWD</text>
+<text x="772.0" y="886">OTHER</text>
+<text x="772.0" y="903">NONE</text>
+<rect x="1126.0" y="746" width="330" height="114" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="1126.0" y="746" width="330" height="38" rx="6" fill="#f9e6d0" stroke="#00373e" stroke-width="1.4"/>
+<text x="1291.0" y="761" text-anchor="middle" font-size="11" fill="#33565c">«enumeration»</text>
+<text x="1291.0" y="777" text-anchor="middle" font-size="14" font-weight="700">ObservedState</text>
+<text x="1136.0" y="801">CALM</text>
+<text x="1136.0" y="818">TIRED</text>
+<text x="1136.0" y="835">SENSITIVE</text>
+<text x="1136.0" y="852">IRRITABLE</text>
+</svg>

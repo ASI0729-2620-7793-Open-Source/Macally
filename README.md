@@ -88,6 +88,7 @@
 | AV2-10  | 28/11/2026 | Lopez Torres, Leonardo Gabriel | Enlace del video de exposición de la entrega AV1 en el Anexo A. |
 | AV2-11  | 28/11/2026 | Lopez Torres, Leonardo Gabriel | Estado posterior al cierre de las tareas T-04, T-76 y T-77 con sus commits y fecha de publicación. |
 | AV2-12  | 28/11/2026 | Lopez Torres, Leonardo Gabriel | Enlaces actualizados de las entrevistas de validación individuales (5.3.2). |
+| TB2-1   | 28/11/2026 | Lopez Torres, Leonardo Gabriel | Sprint 4 (5.2.4) con las correcciones de usabilidad, autenticación por token, servicio externo ARASAAC y evidencia de despliegue; estado de las correcciones (5.3.3); diagramas de clases por Aggregate (4.7.1); Impact Mapping actualizado; conclusiones y cierre de observaciones. |
 
 </div>
 
@@ -171,7 +172,7 @@ El detalle de la colaboración en los Web Services, en la Frontend Web Applicati
 | LeonardoLopez138 | Lopez Torres, Leonardo Gabriel | 8 | +837 / −372 | Alineación del Capítulo II y evidencia del Sprint 3 |
 | joanfpp2-ai | Payano Puchuri, Joan Fabricio | 7 | +31 / −31 | Alineación del Capítulo IV |
 | nahiryn8 | Ruiz Villegas, Yngrid Nahir | 1 | +20 / −26 | Herramientas y URL de despliegue del Capítulo V |
-| Dan-trax | Diaz Caruzo, Edgard Daniel | 0 | — | Sus 8 commits quedaron en `feature/chapter-3`, sin integrar |
+| Dan-trax | Diaz Caruzo, Edgard Daniel | 0 | — | Sus 8 commits quedaron en `feature/chapter-3`, sin integrar al cierre (integrados el 28/11/2026) |
 | **Total** | | **28** | | |
 
 Además, Ruiz Villegas, Yngrid Nahir registró el 14 de noviembre en `main` la evaluación heurística por inspección (integrada en `develop` el 26/11/2026). Entre el 26 y el 28 de noviembre las correcciones posteriores a la retroalimentación del docente las registró Lopez Torres, Leonardo Gabriel.
@@ -190,12 +191,13 @@ Además, Ruiz Villegas, Yngrid Nahir registró el 14 de noviembre en `main` la e
 | Qué se busca | Dónde está | Estado |
 |---|---|---|
 | Business Goal → Historia → «para» | [3.2.1](Chapter-3.md#321-matriz-de-trazabilidad-estratégica) | Completo |
-| Historia – tarea – criterio – evidencia – estado (Sprint 3) | [5.2.3.3](Chapter-5.md#5233-sprint-backlog-3) | 24 de 27 en Done al cierre; T-04 y T-77 publicadas el 27/11 |
+| Historia – tarea – criterio – evidencia – estado (Sprint 3) | [5.2.3.3](Chapter-5.md#5233-sprint-backlog-3) | 24 de 27 en Done al cierre; T-04 y T-77 publicadas el 27/11 y T-76 el 28/11 |
+| Sprint 4: tareas, commits, ejecución y despliegue | [5.2.4](Chapter-5.md#524-sprint-4) | 17 de 18 en Done; video pendiente |
 | Respuestas HTTP y prueba del Landing Page | [5.2.3.7](Chapter-5.md#5237-software-deployment-evidence-for-sprint-review) | Con defectos registrados |
 | Commits y Pull Requests por integrante | [5.2.3.8](Chapter-5.md#5238-team-collaboration-insights-during-sprint) | Conciliado |
 | Entrevistas de validación | [5.3.2](Chapter-5.md#532-registro-de-entrevistas) | Revalidación pendiente |
 | Pruebas, persistencia en local y publicación | [5.2.3.7](Chapter-5.md#5237-software-deployment-evidence-for-sprint-review) | Productos publicados el 27 y 28/11/2026 |
-| Hallazgos AV1 | [Cierre de observaciones](CONCLUSIONS.md#cierre-de-observaciones-av1) | 2 cerrados, 5 parciales, 1 abierto |
+| Hallazgos AV1 | [Cierre de observaciones](CONCLUSIONS.md#cierre-de-observaciones-av1) | 3 cerrados, 4 parciales, 1 abierto |
 | Videos | [Anexo A](ANNEXES.md#anexo-a-videos-de-exposiciones) | Con pendientes |
 
 ---
@@ -304,6 +306,15 @@ Además, Ruiz Villegas, Yngrid Nahir registró el 14 de noviembre en `main` la e
             - [5.2.3.6. Services Documentation Evidence for Sprint Review](Chapter-5.md#5236-services-documentation-evidence-for-sprint-review)
             - [5.2.3.7. Software Deployment Evidence for Sprint Review](Chapter-5.md#5237-software-deployment-evidence-for-sprint-review)
             - [5.2.3.8. Team Collaboration Insights during Sprint](Chapter-5.md#5238-team-collaboration-insights-during-sprint)
+        - [5.2.4. Sprint 4](Chapter-5.md#524-sprint-4)
+            - [5.2.4.1. Sprint Planning 4](Chapter-5.md#5241-sprint-planning-4)
+            - [5.2.4.2. Aspect Leaders and Collaborators](Chapter-5.md#5242-aspect-leaders-and-collaborators)
+            - [5.2.4.3. Sprint Backlog 4](Chapter-5.md#5243-sprint-backlog-4)
+            - [5.2.4.4. Development Evidence for Sprint Review](Chapter-5.md#5244-development-evidence-for-sprint-review)
+            - [5.2.4.5. Execution Evidence for Sprint Review](Chapter-5.md#5245-execution-evidence-for-sprint-review)
+            - [5.2.4.6. Services Documentation Evidence for Sprint Review](Chapter-5.md#5246-services-documentation-evidence-for-sprint-review)
+            - [5.2.4.7. Software Deployment Evidence for Sprint Review](Chapter-5.md#5247-software-deployment-evidence-for-sprint-review)
+            - [5.2.4.8. Team Collaboration Insights during Sprint](Chapter-5.md#5248-team-collaboration-insights-during-sprint)
     - [5.3. Validation Interviews](Chapter-5.md#53-validation-interviews)
         - [5.3.1. Diseño de Entrevistas](Chapter-5.md#531-diseño-de-entrevistas)
         - [5.3.2. Registro de Entrevistas](Chapter-5.md#532-registro-de-entrevistas)
