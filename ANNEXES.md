@@ -44,5 +44,5 @@
 | Contrato de la API de Perfil y Personalización | Repositorio de los Web Services (rama `develop`) | `docs/api-perfil-personalizacion.md` |
 | Sprint Backlog 3 | Trello | https://trello.com/b/HCIZ8lA6/sprint-3-nubi |
 | Video About-the-Product | Microsoft Stream | https://sl1nk.com/mu0ny5n |
-| Sprint Backlog 4 | Trello | https://trello.com/b/TUOR3HzK/sprint-4-nubi |
+| Sprint Backlog 4 | Trello | https://trello.com/invite/b/6b0aa57e390b290ace30bca3/ATTIb1db4fc8b6244d3aa90b230aaf1623f22A933843/sprint-4-nubi |
 | Servicio externo de pictogramas (condiciones de uso) | ARASAAC | https://arasaac.org/terms-of-use |

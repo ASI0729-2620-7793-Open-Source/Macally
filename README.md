@@ -90,6 +90,7 @@
 | AV2-12  | 28/11/2026 | Lopez Torres, Leonardo Gabriel | Enlaces actualizados de las entrevistas de validación individuales (5.3.2). |
 | TB2-1   | 28/11/2026 | Lopez Torres, Leonardo Gabriel | Sprint 4 (5.2.4) con las correcciones de usabilidad, autenticación por token, servicio externo ARASAAC y evidencia de despliegue; estado de las correcciones (5.3.3); diagramas de clases por Aggregate (4.7.1); Impact Mapping actualizado; conclusiones y cierre de observaciones. |
 | TB2-2   | 28/11/2026 | Lopez Torres, Leonardo Gabriel | Estado de las decisiones de la validación (5.3.2), anexos del Sprint 4, bibliografía sin duplicados y con ARASAAC, conclusiones actualizadas y nota sobre la licencia del servicio externo. |
+| TB2-3   | 28/11/2026 | Lopez Torres, Leonardo Gabriel | Enlace de invitación al tablero de Trello del Sprint 4. |
 
 </div>
 
