@@ -1,21 +1,22 @@
-Ejecucion del 28/11/2026: ./mvnw -B test (JDK 25), codigo del commit 5d8ab8c.
-Total: 151 pruebas, 0 fallos.
+Ejecucion del 28/11/2026: ./mvnw -B test (JDK 25), codigo del commit 79b0b49.
+Total: 155 pruebas, 0 fallos.
 
-ApplicationTests: pruebas 1, fallos 0, tiempo 0.347 s
-assistivecomunication.domain.CommunicationBoardTest: pruebas 10, fallos 0, tiempo 0.033 s
-assistivecomunication.interfaces.CommunicationBoardApiTest: pruebas 7, fallos 0, tiempo 2.582 s
-crisismanagement.domain.model.aggregates.ActionGuideTests: pruebas 9, fallos 0, tiempo 0.008 s
-crisismanagement.domain.model.aggregates.RecommendationTests: pruebas 9, fallos 0, tiempo 0.004 s
-crisismanagement.domain.model.aggregates.SosSessionTests: pruebas 14, fallos 0, tiempo 0.004 s
-crisismanagement.interfaces.rest.CrisisManagementApiTests: pruebas 11, fallos 0, tiempo 0.474 s
-iam.interfaces.rest.AuthenticationApiTests: pruebas 2, fallos 0, tiempo 0.165 s
-profile.domain.model.NeurodivergentProfileTest: pruebas 23, fallos 0, tiempo 0.007 s
-profile.domain.model.SubscriptionTest: pruebas 6, fallos 0, tiempo 0.002 s
-profile.infrastructure.web.ProfileApiTest: pruebas 28, fallos 0, tiempo 0.224 s
-selfregulation.domain.model.aggregates.CalmSessionTests: pruebas 9, fallos 0, tiempo 0.003 s
-selfregulation.domain.model.valueobjects.CalmTimerTests: pruebas 5, fallos 0, tiempo 0.001 s
-selfregulation.interfaces.rest.SelfRegulationApiTests: pruebas 4, fallos 0, tiempo 0.645 s
-shared.infrastructure.security.AccessTokenApiTests: pruebas 4, fallos 0, tiempo 0.452 s
-supportnetwork.interfaces.rest.SupportNetworkApiTests: pruebas 2, fallos 0, tiempo 0.011 s
+ApplicationTests: pruebas 1, fallos 0, tiempo 0.39 s
+assistivecomunication.domain.CommunicationBoardTest: pruebas 10, fallos 0, tiempo 0.041 s
+assistivecomunication.interfaces.CommunicationBoardApiTest: pruebas 7, fallos 0, tiempo 4.281 s
+crisismanagement.domain.model.aggregates.ActionGuideTests: pruebas 9, fallos 0, tiempo 0.01 s
+crisismanagement.domain.model.aggregates.RecommendationTests: pruebas 9, fallos 0, tiempo 0.005 s
+crisismanagement.domain.model.aggregates.SosSessionTests: pruebas 14, fallos 0, tiempo 0.003 s
+crisismanagement.interfaces.rest.CrisisManagementApiTests: pruebas 11, fallos 0, tiempo 0.488 s
+iam.interfaces.rest.AuthenticationApiTests: pruebas 2, fallos 0, tiempo 0.067 s
+profile.domain.model.NeurodivergentProfileTest: pruebas 23, fallos 0, tiempo 0.006 s
+profile.domain.model.SubscriptionTest: pruebas 6, fallos 0, tiempo 0.001 s
+profile.infrastructure.web.ProfileApiTest: pruebas 28, fallos 0, tiempo 0.231 s
+selfregulation.domain.model.aggregates.CalmSessionTests: pruebas 9, fallos 0, tiempo 0.004 s
+selfregulation.domain.model.valueobjects.CalmTimerTests: pruebas 5, fallos 0, tiempo 0.003 s
+selfregulation.interfaces.rest.SelfRegulationApiTests: pruebas 4, fallos 0, tiempo 0.762 s
+shared.infrastructure.security.AccessTokenApiTests: pruebas 4, fallos 0, tiempo 0.054 s
+shared.infrastructure.security.ProfileAccessApiTests: pruebas 4, fallos 0, tiempo 0.786 s
+supportnetwork.interfaces.rest.SupportNetworkApiTests: pruebas 2, fallos 0, tiempo 0.01 s
 supportnetwork.interfaces.rest.SupportNetworkRestConventionsTests: pruebas 4, fallos 0, tiempo 0.057 s
-visualroutine.interfaces.rest.RoutineApiTests: pruebas 3, fallos 0, tiempo 0.075 s
+visualroutine.interfaces.rest.RoutineApiTests: pruebas 3, fallos 0, tiempo 0.044 s

@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="762" height="934" viewBox="0 0 762 934" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#10292d">
-<rect width="762" height="934" fill="#f7faf9"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="762" height="985" viewBox="0 0 762 985" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#10292d">
+<rect width="762" height="985" fill="#f7faf9"/>
 <text x="381.0" y="30" text-anchor="middle" font-size="17" font-weight="700">Autorregulación · Aggregate CalmSession</text>
-<text x="34" y="791" font-size="13" font-weight="700">Enumeraciones (referenciadas por el tipo de cada atributo)</text>
-<path d="M381.0,492 C381.0,547 199.0,517 199.0,572" fill="none" stroke="#2a8f8a" stroke-width="1.4"/>
-<text x="206.0" y="566" font-size="11">1</text>
-<path d="M381.0,492 C381.0,547 563.0,517 563.0,572" fill="none" stroke="#2a8f8a" stroke-width="1.4"/>
-<text x="570.0" y="566" font-size="11">1</text>
-<rect x="216.0" y="62" width="330" height="430" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<text x="34" y="842" font-size="13" font-weight="700">Enumeraciones (referenciadas por el tipo de cada atributo)</text>
+<path d="M381.0,543 C381.0,598 199.0,568 199.0,623" fill="none" stroke="#2a8f8a" stroke-width="1.4"/>
+<text x="206.0" y="617" font-size="11">1</text>
+<path d="M381.0,543 C381.0,598 563.0,568 563.0,623" fill="none" stroke="#2a8f8a" stroke-width="1.4"/>
+<text x="570.0" y="617" font-size="11">1</text>
+<rect x="216.0" y="62" width="330" height="481" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
 <rect x="216.0" y="62" width="330" height="38" rx="6" fill="#ace6dd" stroke="#00373e" stroke-width="1.4"/>
 <text x="381.0" y="77" text-anchor="middle" font-size="11" fill="#33565c">«Aggregate Root»</text>
 <text x="381.0" y="93" text-anchor="middle" font-size="14" font-weight="700">CalmSession</text>
@@ -20,41 +20,51 @@
 <text x="226.0" y="236">- startedAt: Instant</text>
 <text x="226.0" y="253">- endedAt: Instant</text>
 <text x="226.0" y="270">- timer: CalmTimer</text>
-<line x1="216.0" y1="278" x2="546.0" y2="278" stroke="#00373e"/>
-<text x="226.0" y="295">+ selectResource(…): void</text>
-<text x="226.0" y="312">+ adjustIntensity(…): void</text>
-<text x="226.0" y="329">+ activateLowStimulation(): void</text>
-<text x="226.0" y="346">+ deactivateLowStimulation(): void</text>
-<text x="226.0" y="363">+ pause(): void</text>
-<text x="226.0" y="380">+ resume(): void</text>
-<text x="226.0" y="397">+ startTimer(…): void</text>
-<text x="226.0" y="414">+ pauseTimer(): void</text>
-<text x="226.0" y="431">+ resumeTimer(): void</text>
-<text x="226.0" y="448">+ advanceTimer(…): void</text>
-<text x="226.0" y="465">+ finish(…): void</text>
-<text x="226.0" y="482">+ shouldSuggestHelp(): boolean</text>
-<rect x="34.0" y="572" width="330" height="63" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
-<rect x="34.0" y="572" width="330" height="38" rx="6" fill="#ebfaf6" stroke="#00373e" stroke-width="1.4"/>
-<text x="199.0" y="587" text-anchor="middle" font-size="11" fill="#33565c">«Value Object»</text>
-<text x="199.0" y="603" text-anchor="middle" font-size="14" font-weight="700">ProfileId</text>
-<text x="44.0" y="627">- value: Long</text>
-<rect x="398.0" y="572" width="330" height="175" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
-<rect x="398.0" y="572" width="330" height="38" rx="6" fill="#ebfaf6" stroke="#00373e" stroke-width="1.4"/>
-<text x="563.0" y="587" text-anchor="middle" font-size="11" fill="#33565c">«Value Object»</text>
-<text x="563.0" y="603" text-anchor="middle" font-size="14" font-weight="700">CalmTimer</text>
-<text x="408.0" y="627">- durationMinutes: int</text>
-<text x="408.0" y="644">- remainingSeconds: int</text>
-<text x="408.0" y="661">- running: boolean</text>
-<line x1="398.0" y1="669" x2="728.0" y2="669" stroke="#00373e"/>
-<text x="408.0" y="686">+ start(…): CalmTimer</text>
-<text x="408.0" y="703">+ pause(): CalmTimer</text>
-<text x="408.0" y="720">+ resume(): CalmTimer</text>
-<text x="408.0" y="737">+ tick(…): CalmTimer</text>
-<rect x="216.0" y="807" width="330" height="97" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
-<rect x="216.0" y="807" width="330" height="38" rx="6" fill="#f9e6d0" stroke="#00373e" stroke-width="1.4"/>
-<text x="381.0" y="822" text-anchor="middle" font-size="11" fill="#33565c">«enumeration»</text>
-<text x="381.0" y="838" text-anchor="middle" font-size="14" font-weight="700">CalmSessionStatus</text>
-<text x="226.0" y="862">ACTIVE</text>
-<text x="226.0" y="879">PAUSED</text>
-<text x="226.0" y="896">FINISHED</text>
+<text x="226.0" y="287">- effectiveness: CalmEffectiveness</text>
+<line x1="216.0" y1="295" x2="546.0" y2="295" stroke="#00373e"/>
+<text x="226.0" y="312">+ selectResource(…): void</text>
+<text x="226.0" y="329">+ adjustIntensity(…): void</text>
+<text x="226.0" y="346">+ activateLowStimulation(): void</text>
+<text x="226.0" y="363">+ deactivateLowStimulation(): void</text>
+<text x="226.0" y="380">+ pause(): void</text>
+<text x="226.0" y="397">+ resume(): void</text>
+<text x="226.0" y="414">+ startTimer(…): void</text>
+<text x="226.0" y="431">+ pauseTimer(): void</text>
+<text x="226.0" y="448">+ resumeTimer(): void</text>
+<text x="226.0" y="465">+ advanceTimer(…): void</text>
+<text x="226.0" y="482">+ finish(…): void</text>
+<text x="226.0" y="499">+ rate(…): void</text>
+<text x="226.0" y="516">+ restoreEffectiveness(…): void</text>
+<text x="226.0" y="533">+ shouldSuggestHelp(): boolean</text>
+<rect x="34.0" y="623" width="330" height="63" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="34.0" y="623" width="330" height="38" rx="6" fill="#ebfaf6" stroke="#00373e" stroke-width="1.4"/>
+<text x="199.0" y="638" text-anchor="middle" font-size="11" fill="#33565c">«Value Object»</text>
+<text x="199.0" y="654" text-anchor="middle" font-size="14" font-weight="700">ProfileId</text>
+<text x="44.0" y="678">- value: Long</text>
+<rect x="398.0" y="623" width="330" height="175" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="398.0" y="623" width="330" height="38" rx="6" fill="#ebfaf6" stroke="#00373e" stroke-width="1.4"/>
+<text x="563.0" y="638" text-anchor="middle" font-size="11" fill="#33565c">«Value Object»</text>
+<text x="563.0" y="654" text-anchor="middle" font-size="14" font-weight="700">CalmTimer</text>
+<text x="408.0" y="678">- durationMinutes: int</text>
+<text x="408.0" y="695">- remainingSeconds: int</text>
+<text x="408.0" y="712">- running: boolean</text>
+<line x1="398.0" y1="720" x2="728.0" y2="720" stroke="#00373e"/>
+<text x="408.0" y="737">+ start(…): CalmTimer</text>
+<text x="408.0" y="754">+ pause(): CalmTimer</text>
+<text x="408.0" y="771">+ resume(): CalmTimer</text>
+<text x="408.0" y="788">+ tick(…): CalmTimer</text>
+<rect x="34.0" y="858" width="330" height="97" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="34.0" y="858" width="330" height="38" rx="6" fill="#f9e6d0" stroke="#00373e" stroke-width="1.4"/>
+<text x="199.0" y="873" text-anchor="middle" font-size="11" fill="#33565c">«enumeration»</text>
+<text x="199.0" y="889" text-anchor="middle" font-size="14" font-weight="700">CalmSessionStatus</text>
+<text x="44.0" y="913">ACTIVE</text>
+<text x="44.0" y="930">PAUSED</text>
+<text x="44.0" y="947">FINISHED</text>
+<rect x="398.0" y="858" width="330" height="97" rx="6" fill="#fff" stroke="#00373e" stroke-width="1.4"/>
+<rect x="398.0" y="858" width="330" height="38" rx="6" fill="#f9e6d0" stroke="#00373e" stroke-width="1.4"/>
+<text x="563.0" y="873" text-anchor="middle" font-size="11" fill="#33565c">«enumeration»</text>
+<text x="563.0" y="889" text-anchor="middle" font-size="14" font-weight="700">CalmEffectiveness</text>
+<text x="408.0" y="913">HELPED</text>
+<text x="408.0" y="930">SOMEWHAT</text>
+<text x="408.0" y="947">NOT_HELPED</text>
 </svg>
