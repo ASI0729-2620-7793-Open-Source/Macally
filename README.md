@@ -185,7 +185,16 @@ Además, Ruiz Villegas, Yngrid Nahir registró el 14 de noviembre en `main` la e
 
 ---
 
+### TB2 (Sprint 4)
+
+El 28/11/2026 el informe se amplió con el Sprint 4 (5.2.4), el estado de las correcciones de usabilidad, los diagramas de clases por Aggregate y las conclusiones, con commits registrados por Lopez Torres, Leonardo Gabriel. Ese día también se integró `feature/chapter-3`, con los 8 commits de Diaz Caruzo, Edgard Daniel, de los que se adoptó el Impact Mapping actualizado.
+
+<p align="center"><img src="images/Chapter-V/sprint-4/insights-informe-1.jpg" alt="Commits por semana del repositorio del informe en GitHub Insights." width="800"><br><sub>Commits por semana del repositorio del informe en GitHub Insights.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/insights-informe-2.jpg" alt="Repositorio del informe: LeonardoLopez138 48 commits, Dan-trax 45, u20241a195-cmd 39, nahiryn8 26 y joanfpp2-ai 13." width="800"><br><sub>Repositorio del informe: LeonardoLopez138 48 commits, Dan-trax 45, u20241a195-cmd 39, nahiryn8 26 y joanfpp2-ai 13.</sub></p>
+
 ---
+
 # Índice de evidencias
 
 | Qué se busca | Dónde está | Estado |
