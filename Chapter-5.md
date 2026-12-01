@@ -95,7 +95,7 @@ Una vez realizada la corrección, los cambios de la rama `hotfix/*` son integrad
 
 | Repositorio | Rama estable | Rama de integración | Observación |
 |---|---|---|---|
-| Macally (informe) | `main` | `develop` | El 26/11/2026 se integró en `feature/av2-teacher-feedback` el cambio de `main` que `develop` no tenía (`8369d34`); falta llevar esa rama a `develop` y publicar la versión en `main`. |
+| Macally (informe) | `main` | `develop` | El 26/11/2026 se integró en `feature/av2-teacher-feedback` el cambio de `main` que `develop` no tenía (`8369d34`); esa rama se integró después en `develop` y se publicó en `main`. |
 | Nubi---Frontend | `main` | `develop` | Versiones `v1.0.0` a `v1.2.0`. |
 | Nubi.Platform.Backend | `main` | `develop` | Conserva una rama `master` sin uso (último commit: 04/11/2026). |
 | landing-page | `master` | `develop` | Excepción a la convención. `develop` quedó sin actualizar desde el 19/09/2026 hasta el 28/11/2026. El Team Leader decidió el 28/11/2026 conservar `master` en este repositorio, que publica GitHub Pages. Versión `v1.0.0`, publicada el 01/12/2026. |
@@ -217,7 +217,6 @@ Ejemplos:
 - `loadUserPreferences()`
 - `DEFAULT_LANGUAGE`
 - `MAX_RETRY_ATTEMPTS`
-
 
 #### TypeScript and Angular Conventions
 
@@ -541,8 +540,6 @@ El repositorio [ASI0729-2620-7793-Open-Source/landing-page](https://tinyurl.com/
 
 En este Sprint, Leonardo Gabriel Lopez Torres creó el repositorio y su README y desarrolló la internacionalización (i18n) del Landing Page en inglés y español (rama `feature/I18n`, integrada en `develop` y publicada en `master`), y Sofia Diaz Yurivilca documentó el código del Landing Page. Las Figuras 5 y 6 se capturaron antes de subir la internacionalización (i18n); la tabla incluye todos los commits del Sprint. Los cinco integrantes registran aportes en el repositorio del informe (Figuras 1 a 4), donde se documentaron el diseño y el contenido que se implementan en el Landing Page. Como oportunidad de mejora, el Landing Page solo tuvo dos autores en este Sprint; por ello, en el Sprint 2 se incorporaron al repositorio los aportes de Yngrid Nahir Ruiz Villegas y Joan Fabricio Payano Puchuri (sección 5.2.2.4).
 
-
-
 ### 5.2.2. Sprint 2
 
 #### 5.2.2.1. Sprint Planning 2
@@ -601,14 +598,11 @@ Cada aspecto agrupa el siguiente trabajo:
 - **Integración en `develop`:** unión de las ramas `feature/*` en `develop` siguiendo GitFlow (sección 5.1.2).
 - **Deployment:** publicación de la Frontend Web Application para la revisión del Sprint (sección 5.2.2.7).
 
-
 #### 5.2.2.3. Sprint Backlog 2
 
 El objetivo del Sprint 2 es entregar y desplegar la primera versión de la Frontend Web Application de Nubi, con los flujos principales de sus cinco Bounded Contexts (Perfil y Personalización, Gestión de Crisis, Autorregulación, Comunicación Asistida y Red de Apoyo y Seguimiento), en versión responsive, en English y Latin American Spanish, y consumiendo una API simulada con json-server. El Sprint Backlog 2 descompone las User Stories US-01 a US-29 en tareas asignadas según la Leadership-and-Collaboration Matrix de la sección 5.2.2.2, y agrega las tareas generales que no dependen de una User Story en particular.
 
-
 **URL del Sprint Backlog 2 en Trello:** https://tinyurl.com/2afdpsnp
-
 
 ![Sprint-Backlog2.png](images/Chapter-V/Sprint-Backlog2.png)
 
@@ -784,33 +778,25 @@ De las 29 User Stories comprometidas, 23 quedaron completas (62 de 77 Story Poin
 
 *Figura 7. Modo SOS (Gestión de Crisis), en English.* Pantalla `/modo-sos` con el botón central Activate SOS, que inicia la guía paso a paso con un solo toque, y la selección del perfil para el que se personaliza la guía (Diana Ríos, 15 años, TEA nivel 1). Debajo se resumen las características del modo: guía paso a paso, pasos adaptados al perfil y registro automático del episodio. La barra lateral muestra los cinco módulos, el selector de idioma ES/EN y el acceso directo SOS MODE.
 
-
 ![front-end_screenshots (2).png](images/Chapter-V/front-end_screenshots%20%282%29.png)
 
 *Figura 8. Panel de Red de Apoyo y Seguimiento.* Pantalla `/support-network` que muestra al cuidador la última comunicación del tablero ("Tengo sed") con las acciones Confirmar recepción y Ver tablero completo, el estado actual de Diana (Calma), la actividad reciente y el análisis de bienestar de los últimos días. En este Sprint el panel todavía usa datos de muestra, por lo que US-25, US-26 y US-29 quedan en proceso.
-
 
 ![front-end_screenshots (3).png](images/Chapter-V/front-end_screenshots%20%283%29.png)
 
 *Figura 9. Configurar tablero CAA (Comunicación Asistida).* Pantalla `/comunicacion` con los pictogramas del tablero (Agua, Comida, Baño, entre otros) y la frase que comunica cada uno, los filtros por categoría (Todos, Necesidades básicas, Emociones y Actividades), el marcado de favoritos y el control para reordenar. El botón Agregar pictograma personalizado aparece deshabilitado porque US-22 queda pendiente.
 
-
 ![front-end_screenshots (4).png](images/Chapter-V/front-end_screenshots%20%284%29.png)
 
 *Figura 10. Galería de estímulos (Autorregulación).* Pantalla `/autocuidado` con los estímulos visuales Burbujas flotantes, Olas de color y Cielo estrellado, los filtros Todos, Visual y Auditivo, y el acceso a Favoritos. El aviso superior indica que, como Diana tiene sensibilidad auditiva alta y prefiere estímulos visuales, la galería muestra primero las opciones visuales, lo que evidencia el uso del perfil sensorial registrado en Perfil y Personalización.
-
 
 ![front-end_screenshots (5).png](images/Chapter-V/front-end_screenshots%20%285%29.png)
 
 *Figura 11. Lista de perfiles (Perfil y Personalización).* Pantalla `/perfil` con los perfiles registrados por el cuidador, cada uno con su nombre, edad, estado (Perfil activo) y el botón Abrir para ver su detalle. También incluye el enlace Ver mi perfil cuidador y el botón Crear perfil para registrar a otro niño o adolescente.
 
-
 ![front-end_screenshots (6).png](images/Chapter-V/front-end_screenshots%20%286%29.png)
 
 *Figura 12. Inicio (Vista General).* Pantalla `/inicio` que recibe al cuidador con la última necesidad comunicada desde el tablero CAA ("Estoy triste"), las acciones Ver tablero completo y Confirmar recepción, el estado actual de Diana (Calma) y la Red de Apoyo rápida con sus contactos. La barra lateral permite navegar a Perfil, Autocuidado, Comunicación y Red de apoyo, y mantiene visible el botón MODO SOS.
-
-
-
 
 **Video de navegación del Sprint 2:** https://tinyurl.com/25gquv7o 
 
@@ -937,7 +923,6 @@ Los pasos realizados para la API simulada fueron:
 
 Estos cambios corresponden a los commits [84acb56](https://tinyurl.com/28w23m9v), [e86cfb8](https://tinyurl.com/28bgyrmm), [8de7d0b](https://tinyurl.com/26rpx4ve) y [6f0976b](https://tinyurl.com/2cy7qf2c) de la tabla de la sección 5.2.2.4.
 
-
 ![sprint-2-firebase-hosting.png](images/Chapter-V/sprint-2-firebase-hosting.png)
 *Figura 13. Firebase Hosting.* Panel del proyecto `nubi-frontend-7793` con el dominio publicado y el historial de versiones desplegadas.
 
@@ -948,7 +933,6 @@ Estos cambios corresponden a los commits [84acb56](https://tinyurl.com/28w23m9v)
 ![landing-page (2).png](images/Chapter-V/landing-page%20%282%29.png)
 
 *Figura 15. Landing Page en GitHub Pages.* Hero del Landing Page publicado, con la navegación a las secciones de valor (Profile, SOS Mode, Self-care, Plans, Communication y Support), el selector de idioma EN/ES y los botones Log in, Get started free y Get started now, que sirven de call-to-action hacia la Frontend Web Application.
-
 
 #### 5.2.2.8. Team Collaboration Insights during Sprint
 
@@ -968,7 +952,6 @@ La tabla resume los commits de cada integrante en la rama `develop` entre el 3 y
 ![Contributors.png](images/Chapter-V/Contributors.png)
 
 *Figura 16. Contributors del repositorio Nubi---Frontend (últimos 3 meses, sin contar merges).* Muestra que toda la actividad del repositorio se concentra en la semana del 5 de octubre de 2026 y que los cinco integrantes registran commits: LeonardoLopez138 (35), nahiryn8 (16), u20241a195-cmd (12), joanfpp2-ai (10) y Dan-trax (7).
-
 
 ![commits.png](images/Chapter-V/commits.png)
 
@@ -1007,16 +990,7 @@ Del 1 al 8 de octubre de 2026 el repositorio [landing-page](https://github.com/A
 
 Como oportunidad de mejora, Sofia y Edgard no registran commits en el Landing Page durante el Sprint 2, aunque sí en la Frontend Web Application y en el informe. Para el Sprint 3 se les asignan tareas del Landing Page en el Sprint Backlog, de modo que los cinco integrantes participen en cada producto del Sprint.
 
-
 ### 5.2.3. Sprint 3
-
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · Cómo leer los cuadros verdes de este Sprint**
-
-Revisión actualizada el 01/12/2026: los cuadros verdes muestran solo lo que sigue pendiente. Se deben quitar antes de exportar la versión final.
-
-</div>
 
 #### 5.2.3.1. Sprint Planning 3
 
@@ -1179,14 +1153,6 @@ De las 27 tareas del Sprint Backlog 3, 24 están en Done, 1 en In-Process (T-04)
 | T-75 | Cancelar una solicitud enviada | `200` con estado `CANCELLED` y fecha de cancelación |
 | T-64 | Acceso sin token | El escenario E2 de TS-05 se cumple desde el Sprint 4 (sección 5.2.4) |
 | T-52 | Publicar el release del Landing Page | [v1.0.0](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/releases/tag/v1.0.0) sobre `master` ([d38307e](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/d38307e)), publicada el 01/12/2026 |
-
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · 5.2.3.3 Sprint Backlog 3**
-
-- T-73: falta registrar una prueba de la reproducción de audio.
-
-</div>
 
 #### 5.2.3.4. Development Evidence for Sprint Review
 
@@ -1497,21 +1463,6 @@ Vistas del **Landing Page**. Capturas del 01/12/2026 de la versión publicada, q
 <p align="center"><img src="images/Chapter-V/sprint-4/landing-planes.jpg" alt="Landing Page: planes." width="800"><br><sub>Landing Page: planes.</sub></p>
 
 **Video de navegación del Sprint 3** (`upc-pre-202620-1asi0729-7793-macally-product-navigation-sprint-3`): https://sl1nk.com/mu0ny5n (duración 3:53). Es la misma demostración del video About-the-Product; el recorrido por minutos está en la sección [5.4](#54-video-about-the-product).
-
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · 5.2.3.5 Execution Evidence for Sprint Review**
-
-- El video de navegación usa el mismo enlace que el About-the-Product. Falta un **video propio** que explique la navegación del Landing Page y de la Web Application (3 a 5 minutos por aplicación).
-
-| Dato | Detalle |
-|---|---|
-| Título | `upc-pre-202620-1asi0729-7793-macally-product-navigation-sprint-3` |
-| URL en Microsoft Stream | **[POR COMPLETAR]** |
-| Duración | **[POR COMPLETAR]** |
-| Captura del video | **[POR COMPLETAR]** |
-
-</div>
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
@@ -2091,14 +2042,6 @@ Commits del Sprint 3 en [Nubi.Platform.Backend](https://github.com/ASI0729-2620-
 | [a6bc377](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/a6bc377) | docs(deploy): document Render deployment and optional Azure MySQL | 14/11/2026 |
 | [f2f3926](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/f2f3926) | docs: document the REST route conventions | 14/11/2026 |
 
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · 5.2.3.6 Services Documentation Evidence for Sprint Review**
-
-- El contrato OpenAPI publicado todavía no declara el esquema de respuesta de 50 operaciones (muestra `object`). Los ejemplos ya constan en esta sección; declararlo requiere cambiar el código de los controladores y volver a publicar.
-
-</div>
-
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
 
 En el Sprint 3 se desplegaron los Web Services y se actualizó la Frontend Web Application para consumirlos. Los productos y plataformas son:
@@ -2230,14 +2173,6 @@ La cifra «147 pruebas sin fallos» no se cumplía en `develop`; se cumple desde
 
 El 28/11/2026 la primera petición a los Web Services tras la inactividad tardó 126 s, y durante ese tiempo la Web Application quedó en blanco para una sesión ya iniciada. Esto confirma el problema B-1 de la evaluación heurística (5.3.3).
 
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · 5.2.3.7 Software Deployment Evidence for Sprint Review**
-
-- Falta demostrar la persistencia en el despliegue: usa H2 en memoria y los datos se pierden al reiniciar.
-
-</div>
-
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
 Como el AV2 se entregó el 15/11/2026, los commits de ese día en adelante se registran también en la entrega TB2 (sección 5.2.4.8).
@@ -2263,7 +2198,6 @@ La colaboración del Sprint 3 se evidencia con el historial de Git de los reposi
 <p align="center"><img src="images/Chapter-V/sprint-3/sprint-3-insights-landing.png" alt="Contributors del repositorio del Landing Page" width="800"></p>
 
 *Figura. Landing Page, Contributors consultado el 29/11/2026 (rama `master`, últimos tres meses, sin merges; incluye commits de otros Sprints): LeonardoLopez138 17 commits, nahiryn8 3, u20241a195-cmd 1 y joanfpp2-ai 1. Dan-trax no registra commits.*
-
 
 Vistas de GitHub Insights limitadas al periodo del Sprint, consultadas el 01/12/2026:
 
@@ -2333,25 +2267,9 @@ Commits sin merges de **todas las ramas** publicadas, consultados el 26/11/2026.
 
 **Lo que no se acredita:** equilibrio en el Landing Page (Edgard no registra commits y durante los Sprints no hubo Pull Requests) ni participación de cuatro integrantes en la Frontend Web Application durante el S3.
 
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · 5.2.3.8 Team Collaboration Insights during Sprint**
-
-- El enunciado exige la participación de todos los integrantes en cada producto: en el Sprint 3, la Web Application y el Landing Page solo registran commits de un integrante.
-
-</div>
-
 ### 5.2.4. Sprint 4
 
 El Sprint 4 atiende los problemas de usabilidad y los hallazgos de la inspección registrados en la sección 5.3.3, completa la autenticación pendiente de TS-05, integra un servicio externo y cierra la tarea T-76. Incorpora además los permisos por perfil en el API (T-96) y lo que pidieron dos participantes de la validación: más ejercicios, el registro de su efectividad y una galería de dibujos (T-97 a T-99). El AV2 se entregó el 15/11/2026, por lo que esta sección registra el trabajo realizado desde esa fecha; las tareas T-78 a T-99 se implementaron el 28/11/2026.
-
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · Cómo leer los cuadros verdes de este Sprint**
-
-Revisión actualizada el 01/12/2026: los cuadros verdes muestran solo lo que sigue pendiente. Los datos marcados como **[POR COMPLETAR]** dependen del equipo. Se deben quitar antes de exportar la versión final.
-
-</div>
 
 #### 5.2.4.1. Sprint Planning 4
 
@@ -2475,14 +2393,6 @@ La tabla siguiente registra además el origen y los commits de cada tarea.
 
 De las 22 tareas, 21 están implementadas y publicadas. T-82 queda en revisión: en la versión publicada, editar y guardar un paso mantiene a la persona en la pantalla de rutina y el código no contiene una navegación al perfil; se debe contrastar con quien reportó el problema.
 
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · 5.2.4.3 Sprint Backlog 4**
-
-- Comprobar que el enlace del tablero de Trello del Sprint 4 sea público: el actual es una invitación.
-
-</div>
-
 #### 5.2.4.4. Development Evidence for Sprint Review
 
 | Repositorio | Branch | Commit | Mensaje | Commit Message Body | Integrado en | Fecha |
@@ -2577,22 +2487,6 @@ Las capturas siguientes corresponden a las tareas T-97 a T-99 (commit 158f234 de
 
 <p align="center"><img src="images/Chapter-IV/mobile/landing-mockup-1.png" alt="Landing Page en móvil: portada, Modo SOS y planes." width="800"><br><sub>Landing Page en móvil: portada, Modo SOS y planes.</sub></p>
 
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · 5.2.4.5 Execution Evidence for Sprint Review**
-
-- Falta el **video de navegación del Sprint 4**, con el recorrido del Landing Page y de la Web Application (3 a 5 minutos por aplicación).
-
-| Dato | Detalle |
-|---|---|
-| Título | `upc-pre-202620-1asi0729-7793-macally-product-navigation-sprint-4` |
-| Formato | mp4 |
-| Duración | **[POR COMPLETAR]** |
-| URL en Microsoft Stream | **[POR COMPLETAR]** |
-| Captura del video | **[POR COMPLETAR]** |
-
-</div>
-
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
 El [Swagger UI publicado](https://nubi-platform-backend.onrender.com/swagger-ui/index.html) documenta 97 operaciones en 72 rutas y 17 etiquetas, y declara el esquema de seguridad `bearer` (consultado el 28/11/2026).
@@ -2636,17 +2530,6 @@ El [Swagger UI publicado](https://nubi-platform-backend.onrender.com/swagger-ui/
 
 <p align="center"><img src="images/Chapter-V/swagger-local/invitaciones.jpg" alt="Swagger UI local: invitaciones pendientes (la cuenta de la captura no tiene ninguna)." width="800"><br><sub>Swagger UI local: invitaciones pendientes (la cuenta de la captura no tiene ninguna).</sub></p>
 
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · 5.2.4.6 Services Documentation Evidence for Sprint Review**
-
-**Diferencias del contrato OpenAPI que requieren cambiar el código:**
-
-- Declara `200` en operaciones que responden `201` (registro y dibujos) o `204` (borrado de dibujos).
-- Las operaciones de invitaciones y cuidadores aparecen bajo `profile-controller`, sin resumen, y todavía piden la cabecera `X-Account-Id`.
-
-</div>
-
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
 | Producto | Plataforma | Versión publicada | URL |
@@ -2687,16 +2570,6 @@ Capturas consultadas el 01/12/2026:
 **Release [v1.0.0](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/releases/tag/v1.0.0) del Landing Page.** El 01/12/2026 se creó la rama [`release/1.0.0`](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/tree/release/1.0.0) desde `develop`, se etiquetó con `v1.0.0` la versión publicada en `master` ([d38307e](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/d38307e)) y se publicó el release en GitHub. Ambas ramas tenían el mismo contenido, por lo que no se agregó ningún commit ni cambió el sitio desplegado.
 
 <p align="center"><img src="images/Chapter-V/sprint-4/release-landing-v1.0.0.jpg" alt="Release v1.0.0 del Landing Page en GitHub." width="800"><br><sub>Release v1.0.0 del Landing Page en GitHub.</sub></p>
-
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · 5.2.4.7 Software Deployment Evidence for Sprint Review**
-
-- Falta la captura del despliegue en **Render** (requiere iniciar sesión en el panel).
-- Falta definir `NUBI_TOKEN_SECRET` en el despliegue.
-- Falta una base de datos persistente: el despliegue usa H2 en memoria.
-
-</div>
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
@@ -2774,113 +2647,6 @@ Historial de commits del 28/11/2026 en la rama estable de cada producto (consult
 <p align="center"><img src="images/Chapter-V/sprint-4/commits-backend.jpg" alt="RESTful Web Services." width="800"><br><sub>RESTful Web Services.</sub></p>
 
 <p align="center"><img src="images/Chapter-V/sprint-4/commits-landing.jpg" alt="Landing Page." width="800"><br><sub>Landing Page.</sub></p>
-
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · 5.2.4.8 Team Collaboration Insights during Sprint**
-
-- El enunciado exige la participación de **todos los integrantes** en cada producto. Desde el 15/11 solo un integrante registra commits en los productos y dos en el informe: cada integrante debe publicar los commits de su aporte desde su cuenta; luego se actualizan la tabla y las capturas.
-
-</div>
-
-**Pendientes en las demás partes del informe**
-
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · Carátula, Registro de Versiones, Collaboration Insights y Contenido**
-
-- Project Report Collaboration Insights de TB2: todos los integrantes deben registrar aportes al informe desde su cuenta.
-
-</div>
-
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · Student Outcome y Participant Performance Report**
-
-- Faltan las acciones de comunicación oral de AV2 y TB2, que dependen de los videos de exposición.
-- Diaz Caruzo, Payano Puchuri y Ruiz Villegas no registran commits desde el 15/11: falta la evidencia de su aporte de TB2.
-
-</div>
-
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · Capítulo II: Requirements Elicitation & Analysis**
-
-- [2.2.2. Registro de entrevistas](Chapter-2.md#222-registro-de-entrevistas): el segmento de padres solo tiene **una madre**; faltan al menos dos entrevistas con padres o madres.
-- Actualizar el análisis (2.2.3), el User Persona, el Journey Map y el Empathy Map del segmento 2 con esas entrevistas.
-
-</div>
-
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · Capítulo III: Requirements Specification**
-
-- Actualizar en UXPressia el gráfico del [Impact Mapping](Chapter-3.md#32-impact-mapping) con US-46 a US-54.
-
-</div>
-
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · Capítulo IV: Product Design**
-
-- Pasar a Figma los wireframes y mock-ups móviles, que se elaboraron a partir de la implementación publicada.
-
-</div>
-
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · Capítulo V: 5.3 Validation Interviews**
-
-- [5.3.2](#532-registro-de-entrevistas): en el segmento 2, Johan y Lizeth son familiares y no padres; faltan entrevistas con padres o madres.
-- Completar la probabilidad de uso de Lizeth y Carmen, si está en la grabación. El texto dice que la facilidad por flujo se debe tomar de los videos: confirmar los valores de la tabla y actualizar ese párrafo.
-- Revalidar las correcciones del Sprint 4 con las personas entrevistadas.
-
-</div>
-
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · Capítulo V: 5.4 Video About-the-Product**
-
-- Publicar la **versión final** (`upc-pre-202620-1asi0729-7793-macally-about-the-product-sprint-4`).
-- La duración debe ser de **1 a 3 minutos**; la actual es de 3:53.
-- Incluir al menos una opinión de cada segmento y confirmar la escena de planes.
-- Publicar la misma versión en Microsoft Stream y en YouTube, incrustarla en el Landing Page y registrar captura, enlaces y duración.
-
-</div>
-
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · Conclusiones y Video About-the-Team**
-
-- [Conclusiones](CONCLUSIONS.md): contrastar todos los criterios de éxito del Problem Statement y las hipótesis con resultados medidos, y actualizar las conclusiones al cierre de TB2.
-- [About the Team](CONCLUSIONS.md#about-the-team): publicar la **versión final** con escenas de trabajo, retrospectiva y un testimonio rotulado de cada integrante.
-- Publicarla en Microsoft Stream y en YouTube, incrustarla en el Landing Page y registrar el inicio de cada sección (hh:mm:ss), la captura y los enlaces.
-
-</div>
-
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · Anexos**
-
-- [Anexo A](ANNEXES.md#anexo-a-videos-de-exposiciones): figuran «No entregado» los videos de exposición de TB1, AV2 y TB2, y los videos de navegación, About-the-Product y About-the-Team del Sprint 4.
-- El video de navegación del Sprint 3 y el About-the-Product usan el mismo enlace.
-- Falta el enlace de UXPressia en el Anexo B.
-
-</div>
-
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · Entregables de TB2 que acompañan al informe**
-
-No se verificó si estos archivos existen fuera del repositorio:
-
-- Informe en PDF: `upc-pre-202620-1asi0729-7793-macally-report-tb2.pdf`.
-- Presentación: `upc-pre-202620-1asi0729-7793-macally-keynote-tb2` (.pptx y .pdf).
-- Participant Performance Report: `upc-pre-202620-1asi0729-7793-macally-performance-tb2` (.docx y .pdf).
-- Video de exposición: `upc-pre-202620-1asi0729-7793-macally-expo-tb2.mp4`, publicado en Microsoft Stream (máximo 30 minutos, con todos los integrantes ante cámara).
-- Archivo .zip con los artefactos y proyectos de software.
-
-</div>
 
 ## 5.3. Validation Interviews
 
@@ -3425,7 +3191,6 @@ La tabla resume cuántos participantes de cada segmento completaron cada flujo, 
 | 1. Personas autistas | Sebastián: 3; Diana: 4; Owen: 4 (promedio 3.7) | 0 |
 | 2. Padres de niños y adolescentes con autismo | Johan: 5 | Lizeth y Carmen no asignaron un valor |
 
-
 #### Matriz de trazabilidad de la validación
 
 Relaciona participante → tarea → hipótesis → hallazgo → decisión → revalidación para las **seis entrevistas de validación del AV2**, distintas de las seis de needfinding de la sección 2.2. Los criterios son los de pruebas de uso del Lean UX Canvas (sección 1.2.2.4); los criterios de negocio se miden con datos de uso. La última columna indica lo implementado en el Sprint 4 (28/11/2026, sección [5.2.4](#524-sprint-4)); ninguna decisión se ha revalidado con las personas entrevistadas.
@@ -3873,7 +3638,6 @@ Los cuatro problemas se contrastaron con el código de la versión 1.2.0 de la W
 | B-2 | Confirmado | `acceptInvitation()` está definido en `profile-api.ts` y ningún componente lo invoca. La API publica el `PATCH` de cuidadores. |
 | B-3 | Vigente con una precisión | El botón «Compartir» registra el destinatario y confirma con qué persona se compartió; el mensaje «Copiado. Pégalo en WhatsApp o en un correo.» corresponde al botón «Copiar». En el backend no se encontró una biblioteca de envío de correo o mensajería. |
 | B-4 | Confirmado | Las rutas de la aplicación y el menú lateral no incluyen una sección de ayuda. |
-
 
 ##### Estado de las correcciones (28/11/2026)
 
