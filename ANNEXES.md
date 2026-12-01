@@ -33,9 +33,10 @@
 | Wireframes, Mock-ups y Prototipos | Figma | https://www.figma.com/design/WGr7DojMDH0m122pRirLJw/NUBI |
 | User Personas, User Journey Maps, Empathy Maps e Impact Map | UXPressia | Sin enlace publicado; imágenes en [`images/Chapter-II`](images/Chapter-II) y [`images/Chapter-III`](images/Chapter-III) |
 | Product Backlog y Sprint Backlog | Trello | https://trello.com/invite/b/6a925979f57ffeff764561f2/ATTI06bb5078c424824a45a5c057b3d5eb8dDAC5961D/product-backlog |
-| Wireflows y User Flows | Imágenes en el repositorio | Sin enlace publicado; carpeta [`images/Chapter-IV`](images/Chapter-IV) |
-| Big Picture y Design-Level Event Storming | Imágenes en el repositorio | Sin enlace publicado; carpetas [`images/Chapter-II`](images/Chapter-II) y [`images/Chapter-IV`](images/Chapter-IV) |
+| Wireflows y User Flows | Imágenes en el repositorio | [Wireflows y User Flow general](https://github.com/ASI0729-2620-7793-Open-Source/Macally/tree/develop/images/Chapter-IV) y [User Flows por objetivo](https://github.com/ASI0729-2620-7793-Open-Source/Macally/tree/develop/images/Chapter-IV/userflows) |
+| Big Picture y Design-Level Event Storming | Imágenes en el repositorio | [Big Picture](https://github.com/ASI0729-2620-7793-Open-Source/Macally/tree/develop/images/Chapter-II), [Design-Level](https://github.com/ASI0729-2620-7793-Open-Source/Macally/tree/develop/images/Chapter-IV) e [IAM y Rutina Visual](https://github.com/ASI0729-2620-7793-Open-Source/Macally/tree/develop/images/Chapter-IV/event-storming) |
 | Diagramas C4, de clases y de base de datos | Imágenes en el repositorio del informe | Carpeta [`images/Chapter-IV`](images/Chapter-IV) |
+| Release v1.0.0 del Landing Page | GitHub | https://github.com/ASI0729-2620-7793-Open-Source/landing-page/releases/tag/v1.0.0 |
 | Sprint Backlog 1 | Trello | https://tinyurl.com/25y7b883 |
 | Sprint Backlog 2 | Trello | https://tinyurl.com/2afdpsnp |
 | Repositorio de los RESTful Web Services | GitHub | https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend |
