@@ -21,6 +21,7 @@ Las herramientas seleccionadas permiten que los integrantes del equipo trabajen 
 | UX Research | UXPressia              | Elaborar y documentar artefactos UX como User Personas, User Journey Maps, Empathy Maps e Impact Mapping.                                         | https://tinyurl.com/msh5wht |
 | UX/UI Design | Figma                  | Diseñar Wireframes, Mock-ups y Prototypes correspondientes al Landing Page y la Web Application de NUBI.                                          | https://tinyurl.com/gmabjuv |
 | Software Development | WebStorm |  Editar y desarrollar el código fuente correspondiente a los diferentes productos de software de NUBI.                                            | https://tinyurl.com/2ld4q5re |
+| Software Development | IntelliJ IDEA | Editar, ejecutar y probar los RESTful Web Services en Java. | https://www.jetbrains.com/idea/ |
 | Landing Page Development | HTML5                  | Definir la estructura semántica del Landing Page.                                                                                                 | https://tinyurl.com/m8qyg6l |
 | Landing Page Development | CSS3                   | Implementar los estilos visuales y el Responsive Web Design del Landing Page.                                                                     | https://tinyurl.com/kja33aj |
 | Landing Page Development | JavaScript             | Implementar las interacciones y comportamiento dinámico del Landing Page.                                                                         | https://tinyurl.com/m9lqjhu |
@@ -57,7 +58,7 @@ Los repositorios correspondientes a los productos de software de NUBI son los si
 |--------------------------|----------------------------|
 | Landing Page             | https://tinyurl.com/28o2kj4u |
 | Frontend Web Application | https://tinyurl.com/2cxsdvov (Nubi---Frontend) |
-| RESTful Web Services     | `no aplica`     |
+| RESTful Web Services     | https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend |
 | Project Report (documentación) | https://tinyurl.com/2cu3vhdy |
 
 En el caso de los RESTful Web Services, el repositorio contendrá tanto el código fuente de los servicios como los archivos correspondientes a las pruebas unitarias y de integración.
@@ -94,10 +95,10 @@ Una vez realizada la corrección, los cambios de la rama `hotfix/*` son integrad
 
 | Repositorio | Rama estable | Rama de integración | Observación |
 |---|---|---|---|
-| Macally (informe) | `main` | `develop` | El 26/11/2026 se integró en `feature/av2-teacher-feedback` el cambio de `main` que `develop` no tenía (`8369d34`); falta llevar esa rama a `develop` y publicar la versión en `main`. |
+| Macally (informe) | `main` | `develop` | El 26/11/2026 se integró en `feature/av2-teacher-feedback` el cambio de `main` que `develop` no tenía (`8369d34`); esa rama se integró después en `develop` y se publicó en `main`. |
 | Nubi---Frontend | `main` | `develop` | Versiones `v1.0.0` a `v1.2.0`. |
 | Nubi.Platform.Backend | `main` | `develop` | Conserva una rama `master` sin uso (último commit: 04/11/2026). |
-| landing-page | `master` | `develop` | Excepción a la convención. `develop` quedó sin actualizar desde el 19/09/2026. El Team Leader decidió el 28/11/2026 conservar `master` en este repositorio, que publica GitHub Pages. |
+| landing-page | `master` | `develop` | Excepción a la convención. `develop` quedó sin actualizar desde el 19/09/2026 hasta el 28/11/2026. El Team Leader decidió el 28/11/2026 conservar `master` en este repositorio, que publica GitHub Pages. Versión `v1.0.0`, publicada el 01/12/2026. |
 
 La convención del equipo es `main`. Las menciones a `master` en este informe se refieren únicamente al repositorio del Landing Page, a la rama sin uso del backend o a registros históricos de Sprints anteriores.
 
@@ -217,6 +218,25 @@ Ejemplos:
 - `DEFAULT_LANGUAGE`
 - `MAX_RETRY_ATTEMPTS`
 
+#### TypeScript and Angular Conventions
+
+Para la Frontend Web Application se aplican Google TypeScript Style Guide y Angular Coding Style Guide, con la configuración de `.editorconfig` y `.prettierrc` del repositorio:
+
+- Indentación de dos espacios, comillas simples en TypeScript y líneas de hasta 100 caracteres.
+- Clases, interfaces y tipos en `PascalCase`; variables y métodos en `camelCase`; constantes globales en `UPPER_SNAKE_CASE`.
+- Archivos en `kebab-case`, por ejemplo `child-profile.ts` y `board-api.ts`.
+- Una carpeta por Bounded Context con las capas `domain`, `application`, `infrastructure` y `presentation`, según lo que cada contexto necesita.
+- Dependencias obtenidas con `inject()` y marcadas como `private readonly`.
+
+#### Java and Spring Boot Conventions
+
+Para los RESTful Web Services se aplican Google Java Style Guide y las convenciones de Spring Boot:
+
+- Paquetes en minúsculas bajo `com.acme.nubi.platform`, uno por Bounded Context, con las capas `domain`, `application`, `infrastructure` e `interfaces`.
+- Clases en `PascalCase`; métodos y variables en `camelCase`. El código Java usa indentación de cuatro espacios.
+- Sufijos según el rol: `Controller`, `CommandService`, `QueryService`, `Repository`, `PersistenceEntity` y `Resource`.
+- Inyección de dependencias por constructor, con campos `private final`.
+- Rutas REST con sustantivos en plural y `kebab-case` bajo `/api/v1`, documentadas con `@Operation` y `@Tag`.
 
 #### Gherkin Conventions
 
@@ -520,8 +540,6 @@ El repositorio [ASI0729-2620-7793-Open-Source/landing-page](https://tinyurl.com/
 
 En este Sprint, Leonardo Gabriel Lopez Torres creó el repositorio y su README y desarrolló la internacionalización (i18n) del Landing Page en inglés y español (rama `feature/I18n`, integrada en `develop` y publicada en `master`), y Sofia Diaz Yurivilca documentó el código del Landing Page. Las Figuras 5 y 6 se capturaron antes de subir la internacionalización (i18n); la tabla incluye todos los commits del Sprint. Los cinco integrantes registran aportes en el repositorio del informe (Figuras 1 a 4), donde se documentaron el diseño y el contenido que se implementan en el Landing Page. Como oportunidad de mejora, el Landing Page solo tuvo dos autores en este Sprint; por ello, en el Sprint 2 se incorporaron al repositorio los aportes de Yngrid Nahir Ruiz Villegas y Joan Fabricio Payano Puchuri (sección 5.2.2.4).
 
-
-
 ### 5.2.2. Sprint 2
 
 #### 5.2.2.1. Sprint Planning 2
@@ -580,14 +598,11 @@ Cada aspecto agrupa el siguiente trabajo:
 - **Integración en `develop`:** unión de las ramas `feature/*` en `develop` siguiendo GitFlow (sección 5.1.2).
 - **Deployment:** publicación de la Frontend Web Application para la revisión del Sprint (sección 5.2.2.7).
 
-
 #### 5.2.2.3. Sprint Backlog 2
 
 El objetivo del Sprint 2 es entregar y desplegar la primera versión de la Frontend Web Application de Nubi, con los flujos principales de sus cinco Bounded Contexts (Perfil y Personalización, Gestión de Crisis, Autorregulación, Comunicación Asistida y Red de Apoyo y Seguimiento), en versión responsive, en English y Latin American Spanish, y consumiendo una API simulada con json-server. El Sprint Backlog 2 descompone las User Stories US-01 a US-29 en tareas asignadas según la Leadership-and-Collaboration Matrix de la sección 5.2.2.2, y agrega las tareas generales que no dependen de una User Story en particular.
 
-
 **URL del Sprint Backlog 2 en Trello:** https://tinyurl.com/2afdpsnp
-
 
 ![Sprint-Backlog2.png](images/Chapter-V/Sprint-Backlog2.png)
 
@@ -763,33 +778,25 @@ De las 29 User Stories comprometidas, 23 quedaron completas (62 de 77 Story Poin
 
 *Figura 7. Modo SOS (Gestión de Crisis), en English.* Pantalla `/modo-sos` con el botón central Activate SOS, que inicia la guía paso a paso con un solo toque, y la selección del perfil para el que se personaliza la guía (Diana Ríos, 15 años, TEA nivel 1). Debajo se resumen las características del modo: guía paso a paso, pasos adaptados al perfil y registro automático del episodio. La barra lateral muestra los cinco módulos, el selector de idioma ES/EN y el acceso directo SOS MODE.
 
-
 ![front-end_screenshots (2).png](images/Chapter-V/front-end_screenshots%20%282%29.png)
 
 *Figura 8. Panel de Red de Apoyo y Seguimiento.* Pantalla `/support-network` que muestra al cuidador la última comunicación del tablero ("Tengo sed") con las acciones Confirmar recepción y Ver tablero completo, el estado actual de Diana (Calma), la actividad reciente y el análisis de bienestar de los últimos días. En este Sprint el panel todavía usa datos de muestra, por lo que US-25, US-26 y US-29 quedan en proceso.
-
 
 ![front-end_screenshots (3).png](images/Chapter-V/front-end_screenshots%20%283%29.png)
 
 *Figura 9. Configurar tablero CAA (Comunicación Asistida).* Pantalla `/comunicacion` con los pictogramas del tablero (Agua, Comida, Baño, entre otros) y la frase que comunica cada uno, los filtros por categoría (Todos, Necesidades básicas, Emociones y Actividades), el marcado de favoritos y el control para reordenar. El botón Agregar pictograma personalizado aparece deshabilitado porque US-22 queda pendiente.
 
-
 ![front-end_screenshots (4).png](images/Chapter-V/front-end_screenshots%20%284%29.png)
 
 *Figura 10. Galería de estímulos (Autorregulación).* Pantalla `/autocuidado` con los estímulos visuales Burbujas flotantes, Olas de color y Cielo estrellado, los filtros Todos, Visual y Auditivo, y el acceso a Favoritos. El aviso superior indica que, como Diana tiene sensibilidad auditiva alta y prefiere estímulos visuales, la galería muestra primero las opciones visuales, lo que evidencia el uso del perfil sensorial registrado en Perfil y Personalización.
-
 
 ![front-end_screenshots (5).png](images/Chapter-V/front-end_screenshots%20%285%29.png)
 
 *Figura 11. Lista de perfiles (Perfil y Personalización).* Pantalla `/perfil` con los perfiles registrados por el cuidador, cada uno con su nombre, edad, estado (Perfil activo) y el botón Abrir para ver su detalle. También incluye el enlace Ver mi perfil cuidador y el botón Crear perfil para registrar a otro niño o adolescente.
 
-
 ![front-end_screenshots (6).png](images/Chapter-V/front-end_screenshots%20%286%29.png)
 
 *Figura 12. Inicio (Vista General).* Pantalla `/inicio` que recibe al cuidador con la última necesidad comunicada desde el tablero CAA ("Estoy triste"), las acciones Ver tablero completo y Confirmar recepción, el estado actual de Diana (Calma) y la Red de Apoyo rápida con sus contactos. La barra lateral permite navegar a Perfil, Autocuidado, Comunicación y Red de apoyo, y mantiene visible el botón MODO SOS.
-
-
-
 
 **Video de navegación del Sprint 2:** https://tinyurl.com/25gquv7o 
 
@@ -886,7 +893,7 @@ Respuesta `201 Created`: el mismo objeto con el campo `id` generado por json-ser
 
 **Repositorio y commits relacionados con la documentación.** La API simulada y sus datos iniciales se encuentran en el repositorio [Nubi---Frontend](https://tinyurl.com/2cxsdvov), en la carpeta `Nubi/server`. Los commits de este Sprint relacionados con la API y su documentación son [96cadc1](https://tinyurl.com/2635ajck) (recursos del Modo SOS en la API simulada), [e7a8697](https://tinyurl.com/2d9lou37) (recursos de Comunicación Asistida), [84acb56](https://tinyurl.com/28w23m9v) y [e86cfb8](https://tinyurl.com/28bgyrmm) (publicación de la API y persistencia en Firestore), y [b297bfb](https://tinyurl.com/264k26t8), [55ade0c](https://tinyurl.com/29buh6zg) y [caf3a1f](https://tinyurl.com/24wt4b8j) (documentación de Red de Apoyo y Seguimiento).
 
-**Pendiente.** Las capturas de la interacción con la documentación OpenAPI (Swagger) se incorporarán cuando se implementen los RESTful Web Services del Sprint correspondiente; en este Sprint la API simulada no expone una interfaz de Swagger.
+En este Sprint la API simulada no expone una interfaz de Swagger. Los RESTful Web Services se implementaron en el Sprint 3, y las capturas de la interacción con su documentación OpenAPI están en las secciones [5.2.3.5](#5235-execution-evidence-for-sprint-review) y [5.2.3.6](#5236-services-documentation-evidence-for-sprint-review).
 
 #### 5.2.2.7. Software Deployment Evidence for Sprint Review
 
@@ -916,7 +923,6 @@ Los pasos realizados para la API simulada fueron:
 
 Estos cambios corresponden a los commits [84acb56](https://tinyurl.com/28w23m9v), [e86cfb8](https://tinyurl.com/28bgyrmm), [8de7d0b](https://tinyurl.com/26rpx4ve) y [6f0976b](https://tinyurl.com/2cy7qf2c) de la tabla de la sección 5.2.2.4.
 
-
 ![sprint-2-firebase-hosting.png](images/Chapter-V/sprint-2-firebase-hosting.png)
 *Figura 13. Firebase Hosting.* Panel del proyecto `nubi-frontend-7793` con el dominio publicado y el historial de versiones desplegadas.
 
@@ -927,7 +933,6 @@ Estos cambios corresponden a los commits [84acb56](https://tinyurl.com/28w23m9v)
 ![landing-page (2).png](images/Chapter-V/landing-page%20%282%29.png)
 
 *Figura 15. Landing Page en GitHub Pages.* Hero del Landing Page publicado, con la navegación a las secciones de valor (Profile, SOS Mode, Self-care, Plans, Communication y Support), el selector de idioma EN/ES y los botones Log in, Get started free y Get started now, que sirven de call-to-action hacia la Frontend Web Application.
-
 
 #### 5.2.2.8. Team Collaboration Insights during Sprint
 
@@ -947,7 +952,6 @@ La tabla resume los commits de cada integrante en la rama `develop` entre el 3 y
 ![Contributors.png](images/Chapter-V/Contributors.png)
 
 *Figura 16. Contributors del repositorio Nubi---Frontend (últimos 3 meses, sin contar merges).* Muestra que toda la actividad del repositorio se concentra en la semana del 5 de octubre de 2026 y que los cinco integrantes registran commits: LeonardoLopez138 (35), nahiryn8 (16), u20241a195-cmd (12), joanfpp2-ai (10) y Dan-trax (7).
-
 
 ![commits.png](images/Chapter-V/commits.png)
 
@@ -986,7 +990,6 @@ Del 1 al 8 de octubre de 2026 el repositorio [landing-page](https://github.com/A
 
 Como oportunidad de mejora, Sofia y Edgard no registran commits en el Landing Page durante el Sprint 2, aunque sí en la Frontend Web Application y en el informe. Para el Sprint 3 se les asignan tareas del Landing Page en el Sprint Backlog, de modo que los cinco integrantes participen en cada producto del Sprint.
 
-
 ### 5.2.3. Sprint 3
 
 #### 5.2.3.1. Sprint Planning 3
@@ -996,7 +999,6 @@ El Sprint Planning 3 define el alcance de la primera versión de los RESTful Web
 | Campo | Detalle |
 |---|---|
 | Sprint # | Sprint 3 |
-| **Sprint Planning Background** | |
 | Date | 2026-10-29 |
 | Time | 08:00 PM |
 | Location | Virtual (WhatsApp) |
@@ -1058,6 +1060,8 @@ El objetivo del Sprint 3 es entregar la primera versión de los Web Services con
 
 El estado de cada tarea se verificó al 14 de noviembre de 2026 contra el código integrado en `develop` de cada repositorio, las 147 pruebas automáticas del backend (ver la nueva ejecución del 27/11/2026 en 5.2.3.7), los Web Services y la Frontend Web Application publicados y las versiones etiquetadas, y el mismo estado se registró en el tablero de Trello. Las tareas T-04, T-76 y T-77 corresponden al Landing Page y siguen pendientes: su último commit es del 8 de octubre de 2026.
 
+El estado de la siguiente tabla es el registrado al cierre del Sprint (14/11/2026). Las tareas que atienden dos historias se presentan en una fila por historia, y sus horas se cuentan una sola vez.
+
 | Sprint # | Sprint 3 | | | | | | |
 |---|---|---|---|---|---|---|---|
 | **Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
@@ -1081,9 +1085,12 @@ El estado de cada tarea se verificó al 14 de noviembre de 2026 contra el códig
 | — | Tarea general | T-70 | Conexión de Perfil y Personalización | Reemplazar en la Frontend Web Application los recursos `profiles`, `caregivers` y de suscripción de la API simulada por los Web Services. | 8 | Ruiz Villegas, Yngrid Nahir | Done |
 | — | Tarea general | T-71 | Conexión de Gestión de Crisis | Reemplazar los recursos `actionGuides` y `sosSessions` por los endpoints del Modo SOS y adaptar el assembler al contrato (`caregiverAccountId`). | 6 | Diaz Yurivilca, Sofia | Done |
 | — | Tarea general | T-72 | Conexión de Autorregulación | Reemplazar los recursos `calmingResources`, `favoriteResources` y `calmSessions` por los endpoints de autorregulación. | 6 | Payano Puchuri, Joan Fabricio | Done |
-| US-22 / US-24 | Agregar pictograma personalizado / Reproducir audio asociado al pictograma | T-73 | Pictograma personalizado, audio y conexión del tablero CAA | Habilitar el pictograma con imagen propia y el audio al seleccionar un pictograma, y conectar el tablero y las selecciones a los Web Services. | 8 | Lopez Torres, Leonardo Gabriel | Done |
-| US-25 / US-26 | Enviar solicitud de ayuda al cuidador / Recibir notificación de solicitud de ayuda | T-74 | Solicitud de ayuda y aviso al cuidador | Reemplazar los datos de muestra del panel por las solicitudes de ayuda de los Web Services. | 8 | Diaz Caruzo, Edgard Daniel | Done |
-| US-28 / US-29 | Cancelar solicitud de ayuda / Consultar historial de solicitudes de ayuda | T-75 | Cancelar solicitud y actividad reciente | Permitir cancelar una solicitud enviada y mostrar el historial y la actividad reciente desde los Web Services. | 6 | Diaz Caruzo, Edgard Daniel | Done |
+| US-22 | Agregar pictograma personalizado | T-73 | Pictograma personalizado, audio y conexión del tablero CAA | Habilitar el pictograma con imagen propia y el audio al seleccionar un pictograma, y conectar el tablero y las selecciones a los Web Services. | 8 | Lopez Torres, Leonardo Gabriel | Done |
+| US-24 | Reproducir audio asociado al pictograma | T-73 | Pictograma personalizado, audio y conexión del tablero CAA | Habilitar el pictograma con imagen propia y el audio al seleccionar un pictograma, y conectar el tablero y las selecciones a los Web Services. | 8 | Lopez Torres, Leonardo Gabriel | Done |
+| US-25 | Enviar solicitud de ayuda al cuidador | T-74 | Solicitud de ayuda y aviso al cuidador | Reemplazar los datos de muestra del panel por las solicitudes de ayuda de los Web Services. | 8 | Diaz Caruzo, Edgard Daniel | Done |
+| US-26 | Recibir notificación de solicitud de ayuda | T-74 | Solicitud de ayuda y aviso al cuidador | Reemplazar los datos de muestra del panel por las solicitudes de ayuda de los Web Services. | 8 | Diaz Caruzo, Edgard Daniel | Done |
+| US-28 | Cancelar solicitud de ayuda | T-75 | Cancelar solicitud y actividad reciente | Permitir cancelar una solicitud enviada y mostrar el historial y la actividad reciente desde los Web Services. | 6 | Diaz Caruzo, Edgard Daniel | Done |
+| US-29 | Consultar historial de solicitudes de ayuda | T-75 | Cancelar solicitud y actividad reciente | Permitir cancelar una solicitud enviada y mostrar el historial y la actividad reciente desde los Web Services. | 6 | Diaz Caruzo, Edgard Daniel | Done |
 | LS-02 | Conocer el Modo SOS en la landing page | T-04 | Call-to-action hacia la Web Application | Tarea pendiente del Sprint 1: enlazar los botones del Landing Page con las vistas de registro e inicio de sesión de la aplicación desplegada y verificar la redirección en ambos idiomas. | 4 | Lopez Torres, Leonardo Gabriel | In-Process |
 | — | Tarea general | T-76 | Landing Page: testimonios reales y accesibilidad | Reemplazar los testimonios de ejemplo por testimonios de las entrevistas de validación y revisar el contraste, el foco y los textos alternativos. | 5 | Diaz Yurivilca, Sofia | To-do |
 | — | Tarea general | T-77 | Landing Page: enlaces y SEO | Actualizar los enlaces a la aplicación y a los Web Services desplegados, y revisar las etiquetas SEO de la sección 4.2.3. | 5 | Diaz Caruzo, Edgard Daniel | To-do |
@@ -1121,7 +1128,7 @@ De las 27 tareas del Sprint Backlog 3, 24 están en Done, 1 en In-Process (T-04)
 | T-04 | LS-02 E2 | Lopez | 4 | [bd2291e](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/bd2291e) (15/11), integrado el 27/11 | Publicado el 27/11/2026: los botones enlazan a `/registro` e `/ingresar` | Done (27/11, tras el cierre) |
 | T-76 | Tarea general | Diaz Yurivilca | 5 | [874ea6c](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/874ea6c) (27/11, commit de Lopez) | Testimonios publicados el 27/11/2026; revisión de contraste y foco publicada el 28/11/2026 (commit 0cb89a0 de Lopez); textos alternativos ya presentes | Done (28/11, tras el cierre) |
 | T-77 | Tarea general | Diaz Caruzo | 5 | [591a2e5](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/591a2e5) (15/11, commit de Lopez), integrado el 27/11 | Publicado el 27/11/2026: etiquetas SEO, `robots.txt` y `sitemap.xml` | Done (27/11, tras el cierre) |
-| T-52 | Tarea general | Diaz Caruzo | 4 | [Etiquetas del backend](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/tags) | `v1.0.0` a `v1.2.0` en `main`; el Landing Page no tiene release | Done |
+| T-52 | Tarea general | Diaz Caruzo | 4 | [Etiquetas del backend](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/tags) | `v1.0.0` a `v1.2.0` en `main`; Landing Page: [v1.0.0](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/releases/tag/v1.0.0), publicada el 01/12/2026, después del cierre | Done |
 
 **Criterios de las Technical Stories.**
 
@@ -1136,6 +1143,16 @@ De las 27 tareas del Sprint Backlog 3, 24 están en Done, 1 en In-Process (T-04)
 **Pendientes al cierre:** T-04, T-76, T-77 y el escenario E2 de TS-05. Las tareas T-70 a T-72, T-74 y T-75 conservan a su responsable asignado, pero su commit es de otro integrante.
 
 **Actualización del 28/11/2026** (posterior al cierre; las cifras del cierre y el tablero de Trello no cambian): T-04 y T-77, implementadas el 15/11, se integraron y publicaron el 27/11 con el [Pull Request #1 del Landing Page](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/pull/1). De T-76 se publicaron los testimonios el 27/11 y la revisión de contraste y foco el 28/11 ([0cb89a0](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/0cb89a0)). El escenario E2 de TS-05 se completó en el Sprint 4 (sección 5.2.4).
+
+**Verificación complementaria del 01/12/2026** (posterior al cierre; Web Services de `main`, commit 7a89e88, en local con datos de prueba):
+
+| Tarea | Prueba | Resultado |
+|---|---|---|
+| T-73 | Crear un pictograma sin imagen | `400`: se rechaza por validación |
+| T-74 | Crear una solicitud de ayuda y consultarla como cuidador | `201` y la solicitud aparece en estado `PENDING` |
+| T-75 | Cancelar una solicitud enviada | `200` con estado `CANCELLED` y fecha de cancelación |
+| T-64 | Acceso sin token | El escenario E2 de TS-05 se cumple desde el Sprint 4 (sección 5.2.4) |
+| T-52 | Publicar el release del Landing Page | [v1.0.0](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/releases/tag/v1.0.0) sobre `master` ([d38307e](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/d38307e)), publicada el 01/12/2026 |
 
 #### 5.2.3.4. Development Evidence for Sprint Review
 
@@ -1159,7 +1176,7 @@ Una vez integradas las cinco ramas, el equipo agregó dos contextos que sustenta
 - **IAM** (rama `feature/iam-authentication`): alta de cuenta, inicio de sesión y consulta de la cuenta, con las contraseñas guardadas con hash PBKDF2.
 - **Rutina Visual** (rama `feature/visual-routine`): rutina del día del niño con pasos que el cuidador ordena y el niño marca, sembrada al registrar al niño.
 
-La tabla registra, por rama, los commits del Sprint 3 sin contar merges, en orden cronológico. La rama `develop` del backend suma 138 commits sin merges; el commit inicial `c555972` (04/11/2026) no figura en la tabla. Los commits no tienen cuerpo de mensaje, por lo que esa columna se indica con «—». Los mensajes se transcriben tal como se registraron en Git.
+La tabla registra, por rama, los commits del Sprint 3 sin contar merges, en orden cronológico. La rama `develop` del backend suma 138 commits sin merges; el commit inicial `c555972` (04/11/2026) no figura en la tabla. Solo los commits `42cb99c` (Web Services) y `aaa4cd0` (Web Application) tienen cuerpo de mensaje; en los demás esa columna se indica con «—». Los mensajes se transcriben tal como se registraron en Git.
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
@@ -1218,7 +1235,7 @@ La tabla registra, por rama, los commits del Sprint 3 sin contar merges, en orde
 | ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend | `feature/crisis-management` | [253584c](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/253584c) | feat(crisismanagement): add REST request and response resources | — | 12/11/2026 |
 | ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend | `feature/crisis-management` | [84698e2](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/84698e2) | feat(crisismanagement): add command and resource assemblers | — | 12/11/2026 |
 | ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend | `feature/crisis-management` | [c86260d](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/c86260d) | feat(crisismanagement): expose REST controllers and remaining bounded context files | — | 12/11/2026 |
-| ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend | `feature/self-regulation` | [42cb99c](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/42cb99c) | fix(build): align java.version with installed JDK 25 and add test/db configuration | — | 04/11/2026 |
+| ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend | `feature/self-regulation` | [42cb99c](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/42cb99c) | fix(build): align java.version with installed JDK 25 and add test/db configuration | Java 27 is not supported by the installed JDK, which broke compilation. Also adds MySQL datasource properties via environment variables, an H2 test profile and the base shared domain classes. | 04/11/2026 |
 | ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend | `feature/self-regulation` | [084eb12](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/084eb12) | chore(deps): add springdoc openapi and api documentation configuration | — | 10/11/2026 |
 | ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend | `feature/self-regulation` | [441e627](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/441e627) | feat(shared): add auditable persistence entity and jpa auditing | — | 10/11/2026 |
 | ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend | `feature/self-regulation` | [b659bc3](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/b659bc3) | feat(shared): add domain error model and crud repository contract | — | 10/11/2026 |
@@ -1337,7 +1354,7 @@ La Frontend Web Application se reconstruyó en el Sprint 3 para consumir los Web
 | ASI0729-2620-7793-Open-Source/Nubi---Frontend | `develop` | [b6a34e0](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/b6a34e0) | feat(config): point production to the Render backend and explain cold starts | — | 14/11/2026 |
 | ASI0729-2620-7793-Open-Source/Nubi---Frontend | `develop` | [fef7c7d](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/fef7c7d) | refactor(api): call the REST routes without verbs | — | 14/11/2026 |
 | ASI0729-2620-7793-Open-Source/Nubi---Frontend | `develop` | [f1c26e6](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/f1c26e6) | style(brand): use the white hands on teal logo and new app icons | — | 14/11/2026 |
-| ASI0729-2620-7793-Open-Source/Nubi---Frontend | `develop` | [aaa4cd0](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/aaa4cd0) | feat(i18n): add Spanish/English support and align plans with the landing page | — | 14/11/2026 |
+| ASI0729-2620-7793-Open-Source/Nubi---Frontend | `develop` | [aaa4cd0](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/aaa4cd0) | feat(i18n): add Spanish/English support and align plans with the landing page | ngx-translate with es/en dictionaries, language switch and translated route titles; i18n bridge for dates, errors, moods and domain constants; backend seed texts translated by key; plan page with the landing page plans, prices and perks. | 14/11/2026 |
 
 Además de lo anterior, la Frontend Web Application se publica con las versiones `v1.0.1` a `v1.2.0` (14 de noviembre). La versión `v1.2.0` incorpora el soporte de español e inglés (ngx-translate) y los planes de suscripción con los mismos nombres, precios y beneficios del Landing Page, y es la que está desplegada en Firebase Hosting.
 
@@ -1346,7 +1363,7 @@ El repositorio del Landing Page no registra commits en `origin/master` después 
 - **T-04, call-to-action hacia la Web Application:** los botones «Log in» y «Get started» (menú, menú móvil, sección principal, planes y cierre) y «Create an account and activate it» (Modo SOS) redirigen a las vistas de ingreso (`/ingresar`) y de registro (`/registro`) de la Web Application desplegada. `main.js` define la URL base y las rutas, y el HTML conserva el enlace correcto para quienes navegan sin JavaScript. La verificación local confirmó las nueve redirecciones y su funcionamiento en español e inglés, sin errores en la consola.
 - **T-77, enlaces y SEO:** se agregan la URL canónica, `og:url`, `og:locale`, las etiquetas `twitter:card`, `twitter:title` y `twitter:description`, la regla `robots`, `robots.txt` y `sitemap.xml`; la imagen de `og:image` pasa a ser una URL absoluta. El footer incluye el enlace a la documentación de la API (Swagger UI de los Web Services desplegados), en inglés y en español.
 
-La tarea T-76 (testimonios reales y accesibilidad) sigue pendiente porque depende de las entrevistas de validación de la sección 5.3. Los commits de la rama se subieron al repositorio el 15 de noviembre de 2026. Falta integrarla en `master` para desplegarla en GitHub Pages.
+Al cierre del Sprint, la tarea T-76 (testimonios reales y accesibilidad) seguía pendiente porque dependía de las entrevistas de validación de la sección 5.3, y los commits de la rama, subidos el 15 de noviembre de 2026, no estaban en `master`. La rama se integró el 27/11/2026 y T-76 se cerró el 28/11/2026.
 
 **Actualización del 27/11/2026.** En la rama `feature/av2-teacher-feedback`, creada desde la anterior, se reemplazaron los testimonios de ejemplo por resúmenes sin nombres de tres entrevistas de validación a familiares adultos (no son citas textuales), los íconos de redes enlazan a la página principal de cada red (Nubi no tiene cuentas propias) y se corrigieron el hero y los márgenes que aplastaban el contenido en pantallas angostas. Se revisó en un servidor local a 375 y 320 px de ancho. Los cambios se integraron con el [Pull Request #1 del Landing Page](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/pull/1) y están publicados desde el 27/11/2026.
 
@@ -1356,6 +1373,8 @@ La tarea T-76 (testimonios reales y accesibilidad) sigue pendiente porque depend
 | ASI0729-2620-7793-Open-Source/landing-page | `feature/web-app-cta-and-seo` | [591a2e5](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/591a2e5) | feat(seo): add robots.txt and sitemap.xml | 15/11/2026 |
 
 #### 5.2.3.5. Execution Evidence for Sprint Review
+
+En el Sprint 3 quedaron operativos los Web Services de los cinco Bounded Contexts, más Autenticación y Rutina Visual, documentados con Swagger UI y desplegados en Render, y la Frontend Web Application pasó a consumirlos desde Firebase Hosting, en escritorio y en móvil. Los cambios del Landing Page preparados en el Sprint se publicaron el 27/11/2026, después del cierre.
 
 Los Web Services se ejecutan de dos maneras: en local con `./mvnw spring-boot:run`, conectados a MySQL mediante las variables de entorno `DB_URL`, `DB_USERNAME` y `DB_PASSWORD`; y desplegados en Render con el perfil `render` (H2 en memoria), en https://nubi-platform-backend.onrender.com. Al iniciar, el contexto de Gestión de Crisis registra la guía de acción de seis pasos, el de Autorregulación el catálogo de ocho recursos de calma, el de Comunicación Asistida el catálogo de pictogramas básicos y el de IAM la cuenta de demostración. Los endpoints se exploran desde Swagger UI; las pruebas automáticas usan H2 y ejecutan 147 pruebas sin fallos (`./mvnw test`).
 
@@ -1434,6 +1453,14 @@ Swagger UI también permite ejecutar las operaciones desde el navegador con la o
 *Figura. Swagger UI: operación `GET /api/v1/action-guides/active` ejecutada con «Try it out» en los Web Services desplegados en Render.*
 
 El perfil `render` usa una base H2 en memoria y no expone su consola, por lo que los datos creados se verifican con los endpoints de consulta (por ejemplo, `GET /api/v1/episode-records` en el recorrido anterior) y no con una captura de la base de datos.
+
+Vistas del **Landing Page**. Capturas del 01/12/2026 de la versión publicada, que incluye las correcciones posteriores al Sprint 3 (enlaces, testimonios y contraste).
+
+<p align="center"><img src="images/Chapter-V/sprint-4/landing-hero.jpg" alt="Landing Page: portada y navegación." width="800"><br><sub>Landing Page: portada y navegación.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/landing-sos.jpg" alt="Landing Page: Modo SOS y autorregulación." width="800"><br><sub>Landing Page: Modo SOS y autorregulación.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/landing-planes.jpg" alt="Landing Page: planes." width="800"><br><sub>Landing Page: planes.</sub></p>
 
 **Video de navegación del Sprint 3** (`upc-pre-202620-1asi0729-7793-macally-product-navigation-sprint-3`): https://sl1nk.com/mu0ny5n (duración 3:53). Es la misma demostración del video About-the-Product; el recorrido por minutos está en la sección [5.4](#54-video-about-the-product).
 
@@ -1626,6 +1653,395 @@ Las siguientes capturas de Swagger UI, tomadas el 15 de noviembre de 2026 en los
 
 En total Swagger UI documenta 92 operaciones en 16 etiquetas.
 
+##### Parámetros, solicitud y respuesta de cada operación
+
+Las tablas siguientes se generaron a partir del contrato publicado en `/v3/api-docs`, consultado el 29/11/2026, y se limitan a las 92 operaciones del Sprint 3. Ese contrato ya incluye cambios del Sprint 4, como la autenticación con token (esquema `bearer`, sección [5.2.4](#524-sprint-4)). Un asterisco (\*) marca un dato obligatorio; `path`, `query` y `header` indican dónde se envía cada parámetro. En todas las operaciones el contrato declara las respuestas `200`, `400`, `403`, `404` y `409` (los errores en formato `ProblemDetail`). No declara el `201` que devuelven creaciones como `POST /sos-sessions` (sección 5.2.3.5) ni el `401` que se obtiene sin token. La columna «Respuesta exitosa» muestra el esquema que declara el contrato; `object` significa que el contrato no detalla su estructura.
+
+**Autenticación (IAM): detalle**
+
+| Operación | Parámetros | Cuerpo de la solicitud (JSON) | Respuesta exitosa |
+|---|---|---|---|
+| `POST` `/authentication/sign-up` | — | `email`: string<br>`fullName`: string<br>`password`: string | `object` |
+| `POST` `/authentication/sign-in` | — | `email`: string<br>`password`: string | `object` |
+| `GET` `/authentication/me` | `X-Account-Id`\* (header, integer) | — | `object` |
+
+**Perfil y Personalización: detalle**
+
+| Operación | Parámetros | Cuerpo de la solicitud (JSON) | Respuesta exitosa |
+|---|---|---|---|
+| `POST` `/profiles` | `X-Account-Id`\* (header, integer) | `firstName`\*: string<br>`lastName`\*: string<br>`nickname`: string<br>`age`\*: integer<br>`gender`: FEMALE / MALE / NON_BINARY / PREFER_NOT_TO_SAY<br>`communicativeNeed`: PICTOGRAMS / TEXT / VOICE<br>`primaryCaregiverEmail`: email | `object` |
+| `GET` `/profiles` | `X-Account-Id`\* (header, integer) | — | `object` |
+| `GET` `/profiles/accessible` | `X-Account-Id`\* (header, integer) | — | `object` |
+| `GET` `/profiles/{profileId}` | `X-Account-Id`\* (header, integer)<br>`profileId`\* (path, integer) | — | `object` |
+| `PUT` `/profiles/{profileId}` | `X-Account-Id`\* (header, integer)<br>`profileId`\* (path, integer) | `firstName`\*: string<br>`lastName`\*: string<br>`nickname`: string<br>`age`\*: integer<br>`gender`: FEMALE / MALE / NON_BINARY / PREFER_NOT_TO_SAY<br>`communicativeNeed`: PICTOGRAMS / TEXT / VOICE | `object` |
+| `DELETE` `/profiles/{profileId}` | `X-Account-Id`\* (header, integer)<br>`profileId`\* (path, integer) | — | `object` |
+| `PUT` `/profiles/{profileId}/photo` | `X-Account-Id`\* (header, integer)<br>`profileId`\* (path, integer) | `photoUrl`\*: string | `object` |
+| `GET` `/profiles/{profileId}/sensory-profile` | `X-Account-Id`\* (header, integer)<br>`profileId`\* (path, integer) | — | `object` |
+| `PUT` `/profiles/{profileId}/sensory-profile` | `X-Account-Id`\* (header, integer)<br>`profileId`\* (path, integer) | `auditory`\*: LOW / MEDIUM / HIGH / VERY_HIGH<br>`visual`\*: LOW / MEDIUM / HIGH / VERY_HIGH<br>`tactile`\*: LOW / MEDIUM / HIGH / VERY_HIGH<br>`lowStimulationEnabled`\*: boolean<br>`prioritizeVisuals`\*: boolean<br>`confirmAudio`\*: boolean | `object` |
+| `GET` `/profiles/{profileId}/diagnosis` | `X-Account-Id`\* (header, integer)<br>`profileId`\* (path, integer) | — | `object` |
+| `PUT` `/profiles/{profileId}/diagnosis` | `X-Account-Id`\* (header, integer)<br>`profileId`\* (path, integer) | `condition`: ASD / ADHD / OCD / OTHER<br>`customDescription`: string<br>`diagnosedBy`: string<br>`diagnosisDate`: date<br>`professionalNotes`: string | `object` |
+| `GET` `/profiles/{profileId}/caregivers` | `X-Account-Id`\* (header, integer)<br>`profileId`\* (path, integer) | — | `object` |
+| `POST` `/profiles/{profileId}/caregivers` | `X-Account-Id`\* (header, integer)<br>`profileId`\* (path, integer) | `email`\*: email<br>`role`\*: PRIMARY / CAREGIVER / THERAPIST | `object` |
+| `PATCH` `/profiles/{profileId}/caregivers/{caregiverId}` | `X-Account-Id`\* (header, integer)<br>`profileId`\* (path, integer)<br>`caregiverId`\* (path, integer) | `status`\*: string | `object` |
+| `DELETE` `/profiles/{profileId}/caregivers/{caregiverId}` | `X-Account-Id`\* (header, integer)<br>`profileId`\* (path, integer)<br>`caregiverId`\* (path, integer) | — | `object` |
+| `GET` `/profiles/{profileId}/trusted-contacts` | `X-Account-Id`\* (header, integer)<br>`profileId`\* (path, integer) | — | `object` |
+| `POST` `/profiles/{profileId}/trusted-contacts` | `X-Account-Id`\* (header, integer)<br>`profileId`\* (path, integer) | `fullName`\*: string<br>`phone`\*: string<br>`email`: email<br>`relationship`: string<br>`priorityOrder`\*: integer | `object` |
+| `PUT` `/profiles/{profileId}/trusted-contacts/order` | `X-Account-Id`\* (header, integer)<br>`profileId`\* (path, integer) | `order`\*: integer[] | `object` |
+| `DELETE` `/profiles/{profileId}/trusted-contacts/{contactId}` | `X-Account-Id`\* (header, integer)<br>`profileId`\* (path, integer)<br>`contactId`\* (path, integer) | — | `object` |
+| `GET` `/subscriptions/current` | `X-Account-Id`\* (header, integer) | — | `object` |
+| `PUT` `/subscriptions/current/plan` | `X-Account-Id`\* (header, integer) | `plan`\*: FREEMIUM / FAMILY_PREMIUM / INSTITUTIONAL | `object` |
+
+**Gestión de Crisis (Modo SOS): detalle**
+
+| Operación | Parámetros | Cuerpo de la solicitud (JSON) | Respuesta exitosa |
+|---|---|---|---|
+| `GET` `/action-guides/active` | — | — | `ActionGuideResource` |
+| `GET` `/action-guides/{actionGuideId}` | `actionGuideId`\* (path, integer) | — | `ActionGuideResource` |
+| `POST` `/sos-sessions` | — | `profileId`: integer<br>`caregiverAccountId`: integer<br>`trigger`: AUDITORY / VISUAL / TACTILE / ROUTINE_CHANGE / CROWD / OTHER / NONE<br>`initialIntensity`: CALM / RESTLESS / ALTERED / CRISIS | `object` |
+| `GET` `/sos-sessions/{sosSessionId}` | `sosSessionId`\* (path, integer) | — | `SosSessionResource` |
+| `PATCH` `/sos-sessions/{sosSessionId}` | `sosSessionId`\* (path, integer) | `status`: string<br>`observedState`: CALM / TIRED / SENSITIVE / IRRITABLE<br>`finalIntensity`: CALM / RESTLESS / ALTERED / CRISIS | `object` |
+| `GET` `/sos-sessions/{sosSessionId}/guide` | `sosSessionId`\* (path, integer) | — | `object` |
+| `PATCH` `/sos-sessions/{sosSessionId}/steps/{stepId}` | `sosSessionId`\* (path, integer)<br>`stepId`\* (path, integer) | `status`: string<br>`confirmed`: boolean | `object` |
+| `POST` `/sos-sessions/{sosSessionId}/steps/{stepId}/alternatives` | `sosSessionId`\* (path, integer)<br>`stepId`\* (path, integer) | — | `object` |
+| `GET` `/profiles/{profileId}/sos-sessions` | `profileId`\* (path, integer) | — | `SosSessionResource[]` |
+| `GET` `/profiles/{profileId}/sos-sessions/in-progress` | `profileId`\* (path, integer) | — | `SosSessionResource` |
+| `GET` `/profiles/{profileId}/recommendations` | `profileId`\* (path, integer)<br>`topic` (query, SENSORY / COMMUNICATIONAL / BEHAVIORAL) | — | `RecommendationResource[]` |
+| `POST` `/profiles/{profileId}/recommendations` | `profileId`\* (path, integer) | — | `object` |
+| `GET` `/recommendations/{recommendationId}` | `recommendationId`\* (path, integer) | — | `RecommendationResource` |
+| `PUT` `/recommendations/{recommendationId}/preferences` | `recommendationId`\* (path, integer) | `accountId`: integer<br>`usefulnessRating`: integer<br>`favorite`: boolean | `object` |
+
+**Autorregulación: detalle**
+
+| Operación | Parámetros | Cuerpo de la solicitud (JSON) | Respuesta exitosa |
+|---|---|---|---|
+| `GET` `/calming-resources` | `profileId` (query, integer)<br>`type` (query, VISUAL / AUDITORY / GUIDED_BREATHING / DRAWING_CANVAS / GROUNDING) | — | `object` |
+| `GET` `/calming-resources/{calmingResourceId}` | `calmingResourceId`\* (path, integer) | — | `CalmingResourceResource` |
+| `GET` `/profiles/{profileId}/favorite-resources` | `profileId`\* (path, integer) | — | `object` |
+| `POST` `/profiles/{profileId}/favorite-resources` | `profileId`\* (path, integer) | `resourceId`: integer | `object` |
+| `DELETE` `/profiles/{profileId}/favorite-resources/{resourceId}` | `profileId`\* (path, integer)<br>`resourceId`\* (path, integer) | — | `object` |
+| `POST` `/calm-sessions` | — | `profileId`: integer<br>`resourceId`: integer<br>`startedBySos`: boolean | `object` |
+| `GET` `/calm-sessions/{calmSessionId}` | `calmSessionId`\* (path, integer) | — | `CalmSessionResource` |
+| `PATCH` `/calm-sessions/{calmSessionId}` | `calmSessionId`\* (path, integer) | `status`: string | `object` |
+| `PUT` `/calm-sessions/{calmSessionId}/resource` | `calmSessionId`\* (path, integer) | `resourceId`: integer | `object` |
+| `PUT` `/calm-sessions/{calmSessionId}/intensity` | `calmSessionId`\* (path, integer) | `intensity`: integer | `object` |
+| `PUT` `/calm-sessions/{calmSessionId}/low-stimulation` | `calmSessionId`\* (path, integer) | `active`: boolean | `object` |
+| `POST` `/calm-sessions/{calmSessionId}/timer` | `calmSessionId`\* (path, integer) | `durationMinutes`: integer | `object` |
+| `PATCH` `/calm-sessions/{calmSessionId}/timer` | `calmSessionId`\* (path, integer) | `running`: boolean | `object` |
+| `POST` `/calm-sessions/{calmSessionId}/timer/ticks` | `calmSessionId`\* (path, integer) | `elapsedSeconds`: integer | `object` |
+| `GET` `/profiles/{profileId}/calm-sessions` | `profileId`\* (path, integer) | — | `CalmSessionResource[]` |
+| `GET` `/profiles/{profileId}/calm-sessions/latest` | `profileId`\* (path, integer) | — | `CalmSessionResource` |
+
+**Comunicación Asistida (CAA): detalle**
+
+| Operación | Parámetros | Cuerpo de la solicitud (JSON) | Respuesta exitosa |
+|---|---|---|---|
+| `GET` `/profiles/{profileId}/communication-board` | `profileId`\* (path, integer) | — | `BoardResource` |
+| `GET` `/profiles/{profileId}/communication-board/quick-access` | `profileId`\* (path, integer) | — | `PictogramResource[]` |
+| `POST` `/profiles/{profileId}/communication-board/categories` | `profileId`\* (path, integer) | `name`\*: string | `CategoryResource` |
+| `POST` `/profiles/{profileId}/communication-board/pictograms` | `profileId`\* (path, integer) | `label`\*: string<br>`phrase`: string<br>`imageUrl`\*: string<br>`audioUrl`: string<br>`categoryId`\*: integer | `PictogramResource` |
+| `PUT` `/profiles/{profileId}/communication-board/pictograms/{pictogramId}/category` | `profileId`\* (path, integer)<br>`pictogramId`\* (path, integer) | `categoryId`\*: integer | `PictogramResource` |
+| `PUT` `/profiles/{profileId}/communication-board/pictograms/{pictogramId}/favorite` | `profileId`\* (path, integer)<br>`pictogramId`\* (path, integer) | — | `PictogramResource` |
+| `DELETE` `/profiles/{profileId}/communication-board/pictograms/{pictogramId}/favorite` | `profileId`\* (path, integer)<br>`pictogramId`\* (path, integer) | — | `PictogramResource` |
+| `POST` `/profiles/{profileId}/communication-board/pictograms/{pictogramId}/selections` | `profileId`\* (path, integer)<br>`pictogramId`\* (path, integer) | — | `SelectionResource` |
+| `GET` `/profiles/{profileId}/communication-board/selections` | `profileId`\* (path, integer)<br>`status` (query, PENDING_DELIVERY / DELIVERED / UNDERSTOOD / NOT_UNDERSTOOD) | — | `SelectionResource[]` |
+| `PATCH` `/profiles/{profileId}/communication-board/selections/{selectionId}` | `profileId`\* (path, integer)<br>`selectionId`\* (path, integer) | `status`\*: PENDING_DELIVERY / DELIVERED / UNDERSTOOD / NOT_UNDERSTOOD | `SelectionResource` |
+| `POST` `/profiles/{profileId}/communication-board/mood-check-ins` | `profileId`\* (path, integer) | `level`\*: CALM / RESTLESS / ALTERED / CRISIS | `MoodCheckInResource` |
+| `GET` `/profiles/{profileId}/communication-board/mood-check-ins` | `profileId`\* (path, integer) | — | `MoodCheckInResource[]` |
+
+**Red de Apoyo y Seguimiento: detalle**
+
+| Operación | Parámetros | Cuerpo de la solicitud (JSON) | Respuesta exitosa |
+|---|---|---|---|
+| `POST` `/episode-records` | — | `profileId`: integer<br>`sosSessionId`: integer<br>`emotionalState`: string<br>`trigger`: string<br>`strategyUsed`: string<br>`notes`: string<br>`startedAt`: date-time<br>`endedAt`: date-time | `EpisodeRecordResource` |
+| `GET` `/episode-records` | `profileId`\* (query, integer)<br>`startDate` (query, date-time)<br>`endDate` (query, date-time) | — | `EpisodeRecordResource[]` |
+| `GET` `/episode-records/recent` | `profileId`\* (query, integer)<br>`limit` (query, integer) | — | `EpisodeRecordResource[]` |
+| `GET` `/episode-records/latest` | `profileId`\* (query, integer) | — | `EpisodeRecordResource` |
+| `GET` `/episode-records/{episodeRecordId}` | `episodeRecordId`\* (path, integer) | — | `EpisodeRecordResource` |
+| `PUT` `/episode-records/{episodeRecordId}/notes` | `episodeRecordId`\* (path, integer) | `notes`: string | `EpisodeRecordResource` |
+| `POST` `/episode-reports` | — | `profileId`: integer<br>`periodStart`: date-time<br>`periodEnd`: date-time<br>`episodeCount`: integer<br>`summary`: string<br>`observations`: string | `EpisodeReportResource` |
+| `GET` `/episode-reports` | `profileId`\* (query, integer) | — | `EpisodeReportResource[]` |
+| `GET` `/episode-reports/{episodeReportId}` | `episodeReportId`\* (path, integer) | — | `EpisodeReportResource` |
+| `POST` `/episode-reports/{episodeReportId}/shares` | `episodeReportId`\* (path, integer) | `sharedWith`: string | `EpisodeReportResource` |
+| `POST` `/help-requests` | — | `profileId`: integer<br>`message`: string | `HelpRequestResource` |
+| `GET` `/help-requests` | `profileId`\* (query, integer) | — | `HelpRequestResource[]` |
+| `GET` `/help-requests/{helpRequestId}` | `helpRequestId`\* (path, integer) | — | `HelpRequestResource` |
+| `PATCH` `/help-requests/{helpRequestId}` | `helpRequestId`\* (path, integer) | `status`: string | `HelpRequestResource` |
+| `POST` `/support-network/recommendations` | — | `profileId`: integer<br>`episodeRecordId`: integer<br>`title`: string<br>`description`: string<br>`strategy`: string<br>`actionGuide`: string | `RecommendationResource` |
+| `GET` `/support-network/recommendations` | `X-Account-Id` (header, integer)<br>`profileId`\* (query, integer) | — | `RecommendationResource[]` |
+| `GET` `/support-network/recommendations/active` | `X-Account-Id` (header, integer)<br>`profileId`\* (query, integer) | — | `RecommendationResource[]` |
+| `GET` `/support-network/recommendations/{recommendationId}` | `X-Account-Id` (header, integer)<br>`recommendationId`\* (path, integer) | — | `RecommendationResource` |
+| `PATCH` `/support-network/recommendations/{recommendationId}` | `recommendationId`\* (path, integer) | `effective`: boolean | `RecommendationResource` |
+
+**Rutina Visual: detalle**
+
+| Operación | Parámetros | Cuerpo de la solicitud (JSON) | Respuesta exitosa |
+|---|---|---|---|
+| `GET` `/profiles/{profileId}/routine-steps` | `profileId`\* (path, integer) | — | `object` |
+| `POST` `/profiles/{profileId}/routine-steps` | `profileId`\* (path, integer) | `title`: string<br>`icon`: string<br>`scheduledTime`: time-local | `object` |
+| `PUT` `/profiles/{profileId}/routine-steps/order` | `profileId`\* (path, integer) | `order`: integer[] | `object` |
+| `PUT` `/profiles/{profileId}/routine-steps/{stepId}` | `profileId`\* (path, integer)<br>`stepId`\* (path, integer) | `title`: string<br>`icon`: string<br>`scheduledTime`: time-local | `object` |
+| `DELETE` `/profiles/{profileId}/routine-steps/{stepId}` | `profileId`\* (path, integer)<br>`stepId`\* (path, integer) | — | `object` |
+| `POST` `/profiles/{profileId}/routine-steps/{stepId}/completion` | `profileId`\* (path, integer)<br>`stepId`\* (path, integer) | — | `object` |
+| `DELETE` `/profiles/{profileId}/routine-steps/{stepId}/completion` | `profileId`\* (path, integer)<br>`stepId`\* (path, integer) | — | `object` |
+
+##### Ejemplos de respuesta de los Web Services desplegados
+
+Respuestas reales obtenidas el 29/11/2026 con solicitudes de solo lectura a `https://nubi-platform-backend.onrender.com`.
+
+**`GET /api/v1/action-guides/active` → `200 OK`.** Devuelve la guía de acción activa con sus pasos ordenados (se muestra solo el primero de los 6).
+
+```json
+{
+  "id": 1,
+  "name": "Guía de contención ante crisis sensorial",
+  "description": "Pasos para acompañar a una persona durante una crisis sensorial.",
+  "version": 1,
+  "active": true,
+  "totalSteps": 6,
+  "steps": [
+    {
+      "id": 1,
+      "guideId": 1,
+      "stepOrder": 1,
+      "code": "SENSORY_ISOLATION",
+      "title": "Reducir los estímulos",
+      "description": "Baja el ruido y la luz del lugar y aleja al usuario de lo que lo está alterando.",
+      "mediaUrl": null,
+      "mandatory": true,
+      "relatedTrigger": "AUDITORY",
+      "alternativeTechniques": [
+        {
+          "id": 1,
+          "stepId": 1,
+          "code": "NOISE_CANCELLING_HEADPHONES",
+          "title": "Audífonos con cancelación de ruido",
+          "description": "Ofrece unos audífonos para aislar los sonidos del entorno."
+        },
+        {
+          "id": 2,
+          "stepId": 1,
+          "code": "DIM_THE_LIGHTS",
+          "title": "Bajar las luces",
+          "description": "Apaga o reduce las luces y cierra las cortinas para disminuir lo visual."
+        }
+      ]
+    }
+  ]
+}
+```
+
+**`GET /api/v1/calming-resources` → `200 OK`.** Devuelve el catálogo de recursos de calma (se muestran 2 de 11; el total incluye los tres ejercicios agregados en el Sprint 4).
+
+```json
+[
+  {
+    "id": 1,
+    "code": "FLOATING_BUBBLES",
+    "name": "Burbujas flotantes",
+    "type": "VISUAL",
+    "mediaUrl": "stimuli/floating-bubbles.jpg",
+    "maxIntensity": 10,
+    "availableOffline": true,
+    "active": true
+  },
+  {
+    "id": 2,
+    "code": "OCEAN_SOUNDS",
+    "name": "Sonido del mar",
+    "type": "AUDITORY",
+    "mediaUrl": "stimuli/ocean-sounds.jpg",
+    "maxIntensity": 10,
+    "availableOffline": true,
+    "active": true
+  }
+]
+```
+
+**`GET /api/v1/calming-resources/999999` → `404 Not Found`.** El recurso no existe.
+
+```json
+{
+  "detail": "The requested resource does not exist.",
+  "instance": "/api/v1/calming-resources/999999",
+  "status": 404,
+  "title": "Not Found"
+}
+```
+
+**`GET /api/v1/sos-sessions/abc` sin token → `401 Unauthorized`.** Desde el Sprint 4 la operación exige un token válido.
+
+```json
+{
+  "type": "about:blank",
+  "title": "Unauthorized",
+  "status": 401,
+  "detail": "A valid access token is required.",
+  "code": "auth.token.invalid"
+}
+```
+
+##### Respuesta y explicación de cada operación
+
+Respuestas obtenidas el 01/12/2026 al ejecutar las 92 operaciones del Sprint 3 contra los Web Services en local (rama `main`, commit [7a89e88](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/7a89e88), perfil con base H2 en memoria y datos de prueba). Esa versión incluye los cambios del Sprint 4, como la autenticación con token. Los textos largos se abrevian y los valores secretos se reemplazan.
+
+**Autenticación (IAM)**
+
+| Operación | Código | Ejemplo de respuesta | Explicación |
+|---|---|---|---|
+| `POST` `/authentication/sign-up` | `201` | `{"id":5,"email":"cuidadora.1796114076703@example.test","fullName":"Cuidadora de Prueba","token":"<token de acceso>"}` | Crear la cuenta de un cuidador. Devuelve el recurso creado. |
+| `POST` `/authentication/sign-in` | `200` | `{"id":5,"email":"cuidadora.1796114076703@example.test","fullName":"Cuidadora de Prueba","token":"<token de acceso>"}` | Iniciar sesión con correo y contraseña. Devuelve el recurso resultante. |
+| `GET` `/authentication/me` | `200` | `{"id":5,"email":"cuidadora.1796114076703@example.test","fullName":"Cuidadora de Prueba","token":"<token de acceso>"}` | Consultar la cuenta con la sesión iniciada. Devuelve el recurso resultante. |
+
+**Perfil y Personalización**
+
+| Operación | Código | Ejemplo de respuesta | Explicación |
+|---|---|---|---|
+| `POST` `/profiles` | `201` | `{"id":3,"firstName":"Mateo","lastName":"Prueba","nickname":"Mati","displayName":"Mati","age":7,"gender":"MALE","photoUrl":null,"communicativeNeed":"PICTOGRAMS","active":true,"sensoryProfile":{"auditory":"MEDIUM","visual":"MEDIUM",…` | Crear el perfil del niño. Devuelve el recurso creado. |
+| `GET` `/profiles` | `200` | `[{"id":3,"firstName":"Mateo","lastName":"Prueba","nickname":"Mati","displayName":"Mati","age":7,"gender":"MALE","photoUrl":null,"communicativeNeed":"PICTOGRAMS","active":true,"sensoryProfile":{"auditory":"MEDIUM","visual":"MEDIUM"…` | Listar los perfiles de la cuenta. Devuelve una lista (se muestra el primer elemento). |
+| `GET` `/profiles/accessible` | `200` | `[{"id":3,"firstName":"Mateo","lastName":"Prueba","nickname":"Mati","displayName":"Mati","age":7,"gender":"MALE","photoUrl":null,"communicativeNeed":"PICTOGRAMS","active":true,"sensoryProfile":{"auditory":"MEDIUM","visual":"MEDIUM"…` | Listar los perfiles que la cuenta cuida, incluidos los ajenos. Devuelve una lista (se muestra el primer elemento). |
+| `GET` `/profiles/{profileId}` | `200` | `{"id":3,"firstName":"Mateo","lastName":"Prueba","nickname":"Mati","displayName":"Mati","age":7,"gender":"MALE","photoUrl":null,"communicativeNeed":"PICTOGRAMS","active":true,"sensoryProfile":{"auditory":"MEDIUM","visual":"MEDIUM",…` | Consultar un perfil. Devuelve el recurso resultante. |
+| `PUT` `/profiles/{profileId}` | `200` | `{"id":3,"firstName":"Mateo","lastName":"Prueba","nickname":"Mati","displayName":"Mati","age":8,"gender":"MALE","photoUrl":null,"communicativeNeed":"PICTOGRAMS","active":true,"sensoryProfile":{"auditory":"MEDIUM","visual":"MEDIUM",…` | Actualizar los datos generales del perfil. Devuelve el recurso resultante. |
+| `DELETE` `/profiles/{profileId}` | `200` | `{"id":3,"firstName":"Mateo","lastName":"Prueba","nickname":"Mati","displayName":"Mati","age":8,"gender":"MALE","photoUrl":"https://example.test/avatar.png","communicativeNeed":"PICTOGRAMS","active":false,"sensoryProfile":{"auditor…` | Archivar el perfil (sus datos no se borran). Devuelve el recurso resultante. |
+| `PUT` `/profiles/{profileId}/photo` | `200` | `{"id":3,"firstName":"Mateo","lastName":"Prueba","nickname":"Mati","displayName":"Mati","age":8,"gender":"MALE","photoUrl":"https://example.test/avatar.png","communicativeNeed":"PICTOGRAMS","active":true,"sensoryProfile":{"auditory…` | Cambiar la foto o el avatar. Devuelve el recurso resultante. |
+| `GET` `/profiles/{profileId}/sensory-profile` | `200` | `{"auditory":"HIGH","visual":"MEDIUM","tactile":"LOW","lowStimulationEnabled":true,"prioritizeVisuals":true,"confirmAudio":true}` | Consultar el perfil sensorial. Devuelve el recurso resultante. |
+| `PUT` `/profiles/{profileId}/sensory-profile` | `200` | `{"auditory":"HIGH","visual":"MEDIUM","tactile":"LOW","lowStimulationEnabled":true,"prioritizeVisuals":true,"confirmAudio":true}` | Actualizar el perfil sensorial. Devuelve el recurso resultante. |
+| `GET` `/profiles/{profileId}/diagnosis` | `200` | `{"id":null,"condition":"ASD","customDescription":null,"diagnosedBy":"Especialista de prueba","diagnosisDate":"2024-03-10","professionalNotes":"Dato de ejemplo."}` | Consultar el diagnóstico declarado. Devuelve el recurso resultante. |
+| `PUT` `/profiles/{profileId}/diagnosis` | `200` | `{"id":null,"condition":"ASD","customDescription":null,"diagnosedBy":"Especialista de prueba","diagnosisDate":"2024-03-10","professionalNotes":"Dato de ejemplo."}` | Registrar o actualizar el diagnóstico declarado. Devuelve el recurso resultante. |
+| `GET` `/profiles/{profileId}/caregivers` | `200` | `[{"id":4,"invitedEmail":null,"accountId":5,"role":"PRIMARY","status":"ACTIVE","invitedAt":"2026-12-01T08:34:37.432204Z","acceptedAt":"2026-12-01T08:34:37.432204Z"}]` | Listar los cuidadores del perfil. Devuelve una lista (se muestra el primer elemento). |
+| `POST` `/profiles/{profileId}/caregivers` | `201` | `{"id":5,"invitedEmail":"terapeuta.1796114076703@example.test","accountId":null,"role":"THERAPIST","status":"PENDING","invitedAt":"2026-12-01T08:34:37.474779700Z","acceptedAt":null}` | Invitar a un cuidador o terapeuta. Devuelve el recurso creado. |
+| `PATCH` `/profiles/{profileId}/caregivers/{caregiverId}` | `200` | `{"id":5,"invitedEmail":"terapeuta.1796114076703@example.test","accountId":4,"role":"THERAPIST","status":"ACTIVE","invitedAt":"2026-12-01T08:34:37.474780Z","acceptedAt":"2026-12-01T08:34:37.485014700Z"}` | Cambiar el estado de un cuidador. Devuelve el recurso resultante. |
+| `DELETE` `/profiles/{profileId}/caregivers/{caregiverId}` | `200` | `{"id":5,"invitedEmail":"terapeuta.1796114076703@example.test","accountId":4,"role":"THERAPIST","status":"REVOKED","invitedAt":"2026-12-01T08:34:37.474780Z","acceptedAt":"2026-12-01T08:34:37.485015Z"}` | Quitar el acceso de un cuidador. Devuelve el recurso resultante. |
+| `GET` `/profiles/{profileId}/trusted-contacts` | `200` | `[{"id":2,"fullName":"Contacto de Prueba","phone":"999000111","email":"contacto@example.test","relationship":"Tía","priorityOrder":1}]` | Listar los contactos de confianza. Devuelve una lista (se muestra el primer elemento). |
+| `POST` `/profiles/{profileId}/trusted-contacts` | `201` | `{"id":2,"fullName":"Contacto de Prueba","phone":"999000111","email":"contacto@example.test","relationship":"Tía","priorityOrder":1}` | Agregar un contacto de confianza. Devuelve el recurso creado. |
+| `PUT` `/profiles/{profileId}/trusted-contacts/order` | `200` | `[{"id":2,"fullName":"Contacto de Prueba","phone":"999000111","email":"contacto@example.test","relationship":"Tía","priorityOrder":1}]` | Definir el orden en que se llama a los contactos. Devuelve una lista (se muestra el primer elemento). |
+| `DELETE` `/profiles/{profileId}/trusted-contacts/{contactId}` | `200` | `[]` | Quitar un contacto de confianza. Devuelve una lista, vacía en este caso. |
+| `GET` `/subscriptions/current` | `200` | `{"id":3,"accountId":5,"plan":"FAMILY_PREMIUM","status":"ACTIVE","maxProfiles":1,"maxCaregiversPerProfile":5,"startedAt":"2026-12-01T08:34:37.469190Z","endsAt":null}` | Consultar la suscripción vigente de la cuenta. Devuelve el recurso resultante. |
+| `PUT` `/subscriptions/current/plan` | `200` | `{"id":3,"accountId":5,"plan":"FAMILY_PREMIUM","status":"ACTIVE","maxProfiles":1,"maxCaregiversPerProfile":5,"startedAt":"2026-12-01T08:34:37.469189700Z","endsAt":null}` | Cambiar el plan de la cuenta. Devuelve el recurso resultante. |
+
+**Gestión de Crisis (Modo SOS)**
+
+| Operación | Código | Ejemplo de respuesta | Explicación |
+|---|---|---|---|
+| `GET` `/action-guides/active` | `200` | `{"id":1,"name":"Guía de contención ante crisis sensorial","description":"Pasos para acompañar a una persona durante una crisis sensorial.","version":1,"active":true,"totalSteps":6,"steps":[{"id":1,"guideId":1,"stepOrder":1,"code":…` | Consultar la guía de acción activa. Devuelve el recurso resultante. |
+| `GET` `/action-guides/{actionGuideId}` | `200` | `{"id":1,"name":"Guía de contención ante crisis sensorial","description":"Pasos para acompañar a una persona durante una crisis sensorial.","version":1,"active":true,"totalSteps":6,"steps":[{"id":1,"guideId":1,"stepOrder":1,"code":…` | Consultar una guía de acción. Devuelve el recurso resultante. |
+| `POST` `/sos-sessions` | `201` | `{"id":2,"profileId":3,"caregiverAccountId":5,"guideId":1,"status":"IN_PROGRESS","currentStepOrder":1,"totalSteps":6,"initialIntensity":"ALTERED","finalIntensity":null,"trigger":"AUDITORY","observedState":null,"startedAt":"2026-12-…` | Activar el Modo SOS (abre la sesión con el detonante y la intensidad inicial). Devuelve el recurso creado. |
+| `GET` `/sos-sessions/{sosSessionId}` | `200` | `{"id":2,"profileId":3,"caregiverAccountId":5,"guideId":1,"status":"IN_PROGRESS","currentStepOrder":1,"totalSteps":6,"initialIntensity":"ALTERED","finalIntensity":null,"trigger":"AUDITORY","observedState":null,"startedAt":"2026-12-…` | Consultar una sesión SOS. Devuelve el recurso resultante. |
+| `PATCH` `/sos-sessions/{sosSessionId}` | `200` | `{"id":2,"profileId":3,"caregiverAccountId":5,"guideId":1,"status":"FINISHED_EARLY","currentStepOrder":2,"totalSteps":6,"initialIntensity":"ALTERED","finalIntensity":"CALM","trigger":"AUDITORY","observedState":"TIRED","startedAt":"…` | Cambiar el estado de la sesión (finalizarla con estado observado e intensidad final). Devuelve el recurso resultante. |
+| `GET` `/sos-sessions/{sosSessionId}/guide` | `200` | `{"id":1,"name":"Guía de contención ante crisis sensorial","description":"Pasos para acompañar a una persona durante una crisis sensorial.","version":1,"active":true,"totalSteps":6,"steps":[{"id":1,"guideId":1,"stepOrder":1,"code":…` | Consultar la guía de la sesión, ordenada según el detonante. Devuelve el recurso resultante. |
+| `PATCH` `/sos-sessions/{sosSessionId}/steps/{stepId}` | `200` | `{"id":2,"profileId":3,"caregiverAccountId":5,"guideId":1,"status":"IN_PROGRESS","currentStepOrder":2,"totalSteps":6,"initialIntensity":"ALTERED","finalIntensity":null,"trigger":"AUDITORY","observedState":null,"startedAt":"2026-12-…` | Completar u omitir un paso (omitir uno obligatorio exige `confirmed: true`). Devuelve el recurso resultante. |
+| `POST` `/sos-sessions/{sosSessionId}/steps/{stepId}/alternatives` | `201` | `{"id":1,"stepId":1,"code":"NOISE_CANCELLING_HEADPHONES","title":"Audífonos con cancelación de ruido","description":"Ofrece unos audífonos para aislar los sonidos del entorno."}` | Pedir una técnica alternativa para un paso. Devuelve el recurso creado. |
+| `GET` `/profiles/{profileId}/sos-sessions` | `200` | `[{"id":2,"profileId":3,"caregiverAccountId":5,"guideId":1,"status":"IN_PROGRESS","currentStepOrder":2,"totalSteps":6,"initialIntensity":"ALTERED","finalIntensity":null,"trigger":"AUDITORY","observedState":null,"startedAt":"2026-12…` | Listar las sesiones SOS del perfil. Devuelve una lista (se muestra el primer elemento). |
+| `GET` `/profiles/{profileId}/sos-sessions/in-progress` | `200` | `{"id":2,"profileId":3,"caregiverAccountId":5,"guideId":1,"status":"IN_PROGRESS","currentStepOrder":2,"totalSteps":6,"initialIntensity":"ALTERED","finalIntensity":null,"trigger":"AUDITORY","observedState":null,"startedAt":"2026-12-…` | Consultar la sesión SOS en curso del perfil. Devuelve el recurso resultante. |
+| `GET` `/profiles/{profileId}/recommendations` | `200` | `[{"id":4,"profileId":3,"topic":"SENSORY","title":"Cuidar el entorno sensorial","content":"Observa qué estímulos del entorno aumentan la tensión y redúcelos a...","version":1,"outdated":false,"generatedAt":"2026-12-01T08:34:37.5346…` | Listar las recomendaciones del perfil. Devuelve una lista (se muestra el primer elemento). |
+| `POST` `/profiles/{profileId}/recommendations` | `200` | `[{"id":4,"profileId":3,"topic":"SENSORY","title":"Cuidar el entorno sensorial","content":"Observa qué estímulos del entorno aumentan la tensión y redúcelos a...","version":1,"outdated":false,"generatedAt":"2026-12-01T08:34:37.5346…` | Generar las recomendaciones del perfil. Devuelve una lista (se muestra el primer elemento). |
+| `GET` `/recommendations/{recommendationId}` | `200` | `{"id":4,"profileId":3,"topic":"SENSORY","title":"Cuidar el entorno sensorial","content":"Observa qué estímulos del entorno aumentan la tensión y redúcelos a...","version":1,"outdated":false,"generatedAt":"2026-12-01T08:34:37.53460…` | Consultar una recomendación. Devuelve el recurso resultante. |
+| `PUT` `/recommendations/{recommendationId}/preferences` | `200` | `{"id":4,"profileId":3,"topic":"SENSORY","title":"Cuidar el entorno sensorial","content":"Observa qué estímulos del entorno aumentan la tensión y redúcelos a...","version":1,"outdated":false,"generatedAt":"2026-12-01T08:34:37.53460…` | Valorar una recomendación. Devuelve el recurso resultante. |
+
+**Autorregulación**
+
+| Operación | Código | Ejemplo de respuesta | Explicación |
+|---|---|---|---|
+| `GET` `/calming-resources` | `200` | `[{"id":1,"code":"FLOATING_BUBBLES","name":"Burbujas flotantes","type":"VISUAL","mediaUrl":"stimuli/floating-bubbles.jpg","maxIntensity":10,"availableOffline":true,"active":true}]` | Listar el catálogo de recursos de calma. Devuelve una lista (se muestra el primer elemento). |
+| `GET` `/calming-resources/{calmingResourceId}` | `200` | `{"id":1,"code":"FLOATING_BUBBLES","name":"Burbujas flotantes","type":"VISUAL","mediaUrl":"stimuli/floating-bubbles.jpg","maxIntensity":10,"availableOffline":true,"active":true}` | Consultar un recurso de calma. Devuelve el recurso resultante. |
+| `GET` `/profiles/{profileId}/favorite-resources` | `200` | `[{"id":2,"profileId":3,"resourceId":1,"markedAt":"2026-12-01T08:34:37.551433Z"}]` | Listar los recursos favoritos del perfil. Devuelve una lista (se muestra el primer elemento). |
+| `POST` `/profiles/{profileId}/favorite-resources` | `201` | `{"id":2,"profileId":3,"resourceId":1,"markedAt":"2026-12-01T08:34:37.551432600Z"}` | Marcar un recurso como favorito. Devuelve el recurso creado. |
+| `DELETE` `/profiles/{profileId}/favorite-resources/{resourceId}` | `204` | Sin cuerpo | Quitar un recurso de los favoritos. Confirma la operación sin devolver datos. |
+| `POST` `/calm-sessions` | `201` | `{"id":2,"profileId":3,"resourceId":1,"status":"ACTIVE","intensity":6,"lowStimulationActive":false,"startedBySos":false,"startedAt":"2026-12-01T08:34:37.556629100Z","endedAt":null,"timer":null,"shouldSuggestHelp":false,"effectivene…` | Iniciar una sesión de calma. Devuelve el recurso creado. |
+| `GET` `/calm-sessions/{calmSessionId}` | `200` | `{"id":2,"profileId":3,"resourceId":1,"status":"ACTIVE","intensity":6,"lowStimulationActive":false,"startedBySos":false,"startedAt":"2026-12-01T08:34:37.556629Z","endedAt":null,"timer":null,"shouldSuggestHelp":false,"effectiveness"…` | Consultar una sesión de calma. Devuelve el recurso resultante. |
+| `PATCH` `/calm-sessions/{calmSessionId}` | `200` | `{"id":2,"profileId":3,"resourceId":3,"status":"FINISHED","intensity":3,"lowStimulationActive":true,"startedBySos":false,"startedAt":"2026-12-01T08:34:37.556629Z","endedAt":"2026-12-01T08:34:37.584706100Z","timer":{"durationMinutes…` | Cambiar el estado de la sesión (por ejemplo, terminarla). Devuelve el recurso resultante. |
+| `PUT` `/calm-sessions/{calmSessionId}/resource` | `200` | `{"id":2,"profileId":3,"resourceId":3,"status":"ACTIVE","intensity":6,"lowStimulationActive":false,"startedBySos":false,"startedAt":"2026-12-01T08:34:37.556629Z","endedAt":null,"timer":null,"shouldSuggestHelp":false,"effectiveness"…` | Elegir el recurso de calma de la sesión. Devuelve el recurso resultante. |
+| `PUT` `/calm-sessions/{calmSessionId}/intensity` | `200` | `{"id":2,"profileId":3,"resourceId":3,"status":"ACTIVE","intensity":3,"lowStimulationActive":false,"startedBySos":false,"startedAt":"2026-12-01T08:34:37.556629Z","endedAt":null,"timer":null,"shouldSuggestHelp":false,"effectiveness"…` | Ajustar la intensidad del estímulo. Devuelve el recurso resultante. |
+| `PUT` `/calm-sessions/{calmSessionId}/low-stimulation` | `200` | `{"id":2,"profileId":3,"resourceId":3,"status":"ACTIVE","intensity":3,"lowStimulationActive":true,"startedBySos":false,"startedAt":"2026-12-01T08:34:37.556629Z","endedAt":null,"timer":null,"shouldSuggestHelp":false,"effectiveness":…` | Activar o desactivar la baja estimulación. Devuelve el recurso resultante. |
+| `POST` `/calm-sessions/{calmSessionId}/timer` | `200` | `{"id":2,"profileId":3,"resourceId":3,"status":"ACTIVE","intensity":3,"lowStimulationActive":true,"startedBySos":false,"startedAt":"2026-12-01T08:34:37.556629Z","endedAt":null,"timer":{"durationMinutes":3,"remainingSeconds":180,"ru…` | Iniciar el temporizador. Devuelve el recurso resultante. |
+| `PATCH` `/calm-sessions/{calmSessionId}/timer` | `200` | `{"id":2,"profileId":3,"resourceId":3,"status":"ACTIVE","intensity":3,"lowStimulationActive":true,"startedBySos":false,"startedAt":"2026-12-01T08:34:37.556629Z","endedAt":null,"timer":{"durationMinutes":3,"remainingSeconds":180,"ru…` | Pausar o reanudar el temporizador. Devuelve el recurso resultante. |
+| `POST` `/calm-sessions/{calmSessionId}/timer/ticks` | `200` | `{"id":2,"profileId":3,"resourceId":3,"status":"ACTIVE","intensity":3,"lowStimulationActive":true,"startedBySos":false,"startedAt":"2026-12-01T08:34:37.556629Z","endedAt":null,"timer":{"durationMinutes":3,"remainingSeconds":150,"ru…` | Avanzar el temporizador. Devuelve el recurso resultante. |
+| `GET` `/profiles/{profileId}/calm-sessions` | `200` | `[{"id":2,"profileId":3,"resourceId":3,"status":"FINISHED","intensity":3,"lowStimulationActive":true,"startedBySos":false,"startedAt":"2026-12-01T08:34:37.556629Z","endedAt":"2026-12-01T08:34:37.584706Z","timer":{"durationMinutes":…` | Listar las sesiones de calma del perfil. Devuelve una lista (se muestra el primer elemento). |
+| `GET` `/profiles/{profileId}/calm-sessions/latest` | `200` | `{"id":2,"profileId":3,"resourceId":3,"status":"ACTIVE","intensity":3,"lowStimulationActive":true,"startedBySos":false,"startedAt":"2026-12-01T08:34:37.556629Z","endedAt":null,"timer":{"durationMinutes":3,"remainingSeconds":150,"ru…` | Consultar la última sesión de calma del perfil. Devuelve el recurso resultante. |
+
+**Comunicación Asistida (CAA)**
+
+| Operación | Código | Ejemplo de respuesta | Explicación |
+|---|---|---|---|
+| `GET` `/profiles/{profileId}/communication-board` | `200` | `{"id":2,"profileId":3,"maxFavorites":8,"categories":[{"id":5,"name":"Necesidades básicas","type":"BASIC_NEEDS","displayOrder":1}],"pictograms":[{"id":16,"categoryId":5,"label":"Agua","phrase":"Tengo sed","imageUrl":"pictograms/wat…` | Obtener el tablero del perfil; si no existe, se crea con los pictogramas básicos. Devuelve el recurso resultante. |
+| `GET` `/profiles/{profileId}/communication-board/quick-access` | `200` | `[{"id":16,"categoryId":5,"label":"Agua","phrase":"Tengo sed","imageUrl":"pictograms/water.png","audioUrl":null,"hasAudio":false,"favorite":true,"custom":false,"displayOrder":1}]` | Listar los pictogramas del acceso rápido. Devuelve una lista (se muestra el primer elemento). |
+| `POST` `/profiles/{profileId}/communication-board/categories` | `201` | `{"id":8,"name":"Colegio","type":"CUSTOM","displayOrder":4}` | Crear una categoría personalizada. Devuelve el recurso creado. |
+| `POST` `/profiles/{profileId}/communication-board/pictograms` | `201` | `{"id":30,"categoryId":8,"label":"Mochila","phrase":"Quiero mi mochila","imageUrl":"https://static.arasaac.org/pictograms/2475/2475_300.png","audioUrl":null,"hasAudio":false,"favorite":false,"custom":true,"displayOrder":1}` | Agregar un pictograma personalizado a una categoría. Devuelve el recurso creado. |
+| `PUT` `/profiles/{profileId}/communication-board/pictograms/{pictogramId}/category` | `200` | `{"id":30,"categoryId":8,"label":"Mochila","phrase":"Quiero mi mochila","imageUrl":"https://static.arasaac.org/pictograms/2475/2475_300.png","audioUrl":null,"hasAudio":false,"favorite":false,"custom":true,"displayOrder":1}` | Mover un pictograma a otra categoría. Devuelve el recurso resultante. |
+| `PUT` `/profiles/{profileId}/communication-board/pictograms/{pictogramId}/favorite` | `200` | `{"id":30,"categoryId":8,"label":"Mochila","phrase":"Quiero mi mochila","imageUrl":"https://static.arasaac.org/pictograms/2475/2475_300.png","audioUrl":null,"hasAudio":false,"favorite":true,"custom":true,"displayOrder":1}` | Marcar un pictograma como favorito. Devuelve el recurso resultante. |
+| `DELETE` `/profiles/{profileId}/communication-board/pictograms/{pictogramId}/favorite` | `200` | `{"id":30,"categoryId":8,"label":"Mochila","phrase":"Quiero mi mochila","imageUrl":"https://static.arasaac.org/pictograms/2475/2475_300.png","audioUrl":null,"hasAudio":false,"favorite":false,"custom":true,"displayOrder":1}` | Quitar un pictograma de los favoritos. Devuelve el recurso resultante. |
+| `POST` `/profiles/{profileId}/communication-board/pictograms/{pictogramId}/selections` | `201` | `{"id":2,"pictogramId":30,"status":"PENDING_DELIVERY","selectedAt":"2026-12-01T03:34:37.625305","understoodAt":null}` | Registrar que el niño seleccionó un pictograma. Devuelve el recurso creado. |
+| `GET` `/profiles/{profileId}/communication-board/selections` | `200` | `[{"id":2,"pictogramId":30,"status":"PENDING_DELIVERY","selectedAt":"2026-12-01T03:34:37.625305","understoodAt":null}]` | Listar las selecciones, con filtro por estado. Devuelve una lista (se muestra el primer elemento). |
+| `PATCH` `/profiles/{profileId}/communication-board/selections/{selectionId}` | `200` | `{"id":2,"pictogramId":30,"status":"DELIVERED","selectedAt":"2026-12-01T03:34:37.625305","understoodAt":null}` | Cambiar el estado de una selección (entendido o no entendido). Devuelve el recurso resultante. |
+| `POST` `/profiles/{profileId}/communication-board/mood-check-ins` | `201` | `{"id":2,"level":"RESTLESS","checkedAt":"2026-12-01T03:34:37.6361042"}` | Registrar el estado de ánimo. Devuelve el recurso creado. |
+| `GET` `/profiles/{profileId}/communication-board/mood-check-ins` | `200` | `[{"id":2,"level":"RESTLESS","checkedAt":"2026-12-01T03:34:37.636104"}]` | Consultar el historial de estados de ánimo. Devuelve una lista (se muestra el primer elemento). |
+
+**Red de Apoyo y Seguimiento**
+
+| Operación | Código | Ejemplo de respuesta | Explicación |
+|---|---|---|---|
+| `POST` `/episode-records` | `201` | `{"id":3,"profileId":3,"sosSessionId":2,"emotionalState":"ALTERED","trigger":"AUDITORY","strategyUsed":"Reducir estímulos","notes":"Registro de ejemplo.","startedAt":"2026-12-01T10:00:00","endedAt":"2026-12-01T10:10:00","createdAt"…` | Registrar un episodio. Devuelve el recurso creado. |
+| `GET` `/episode-records` | `200` | `[{"id":2,"profileId":3,"sosSessionId":2,"emotionalState":"CALM","trigger":"AUDITORY","strategyUsed":"Guía de contención del Modo SOS (1 de 6 pasos)","notes":"Registro automático. Intensidad inicial: ALTERED; intensidad final:...",…` | Listar los registros de episodios. Devuelve una lista (se muestra el primer elemento). |
+| `GET` `/episode-records/recent` | `200` | `[{"id":3,"profileId":3,"sosSessionId":2,"emotionalState":"ALTERED","trigger":"AUDITORY","strategyUsed":"Reducir estímulos","notes":"Se calmó con audífonos.","startedAt":"2026-12-01T10:00:00","endedAt":"2026-12-01T10:10:00","create…` | Consultar los episodios recientes. Devuelve una lista (se muestra el primer elemento). |
+| `GET` `/episode-records/latest` | `200` | `{"id":3,"profileId":3,"sosSessionId":2,"emotionalState":"ALTERED","trigger":"AUDITORY","strategyUsed":"Reducir estímulos","notes":"Se calmó con audífonos.","startedAt":"2026-12-01T10:00:00","endedAt":"2026-12-01T10:10:00","created…` | Consultar el último estado emocional registrado. Devuelve el recurso resultante. |
+| `GET` `/episode-records/{episodeRecordId}` | `200` | `{"id":3,"profileId":3,"sosSessionId":2,"emotionalState":"ALTERED","trigger":"AUDITORY","strategyUsed":"Reducir estímulos","notes":"Registro de ejemplo.","startedAt":"2026-12-01T10:00:00","endedAt":"2026-12-01T10:10:00","createdAt"…` | Consultar un registro de episodio. Devuelve el recurso resultante. |
+| `PUT` `/episode-records/{episodeRecordId}/notes` | `200` | `{"id":3,"profileId":3,"sosSessionId":2,"emotionalState":"ALTERED","trigger":"AUDITORY","strategyUsed":"Reducir estímulos","notes":"Se calmó con audífonos.","startedAt":"2026-12-01T10:00:00","endedAt":"2026-12-01T10:10:00","created…` | Agregar o cambiar las notas de un episodio. Devuelve el recurso resultante. |
+| `POST` `/episode-reports` | `201` | `{"id":2,"profileId":3,"periodStart":"2026-11-01T00:00:00","periodEnd":"2026-12-01T23:59:00","episodeCount":1,"summary":"Resumen de ejemplo.","observations":"Sin observaciones.","shared":false,"sharedWith":null,"createdAt":"2026-12…` | Crear un reporte de episodios de un periodo. Devuelve el recurso creado. |
+| `GET` `/episode-reports` | `200` | `[{"id":2,"profileId":3,"periodStart":"2026-11-01T00:00:00","periodEnd":"2026-12-01T23:59:00","episodeCount":1,"summary":"Resumen de ejemplo.","observations":"Sin observaciones.","shared":false,"sharedWith":null,"createdAt":"2026-1…` | Listar los reportes. Devuelve una lista (se muestra el primer elemento). |
+| `GET` `/episode-reports/{episodeReportId}` | `200` | `{"id":2,"profileId":3,"periodStart":"2026-11-01T00:00:00","periodEnd":"2026-12-01T23:59:00","episodeCount":1,"summary":"Resumen de ejemplo.","observations":"Sin observaciones.","shared":false,"sharedWith":null,"createdAt":"2026-12…` | Consultar un reporte. Devuelve el recurso resultante. |
+| `POST` `/episode-reports/{episodeReportId}/shares` | `200` | `{"id":2,"profileId":3,"periodStart":"2026-11-01T00:00:00","periodEnd":"2026-12-01T23:59:00","episodeCount":1,"summary":"Resumen de ejemplo.","observations":"Sin observaciones.","shared":true,"sharedWith":"terapeuta@example.test","…` | Compartir un reporte con un terapeuta o docente. Devuelve el recurso resultante. |
+| `POST` `/help-requests` | `201` | `{"id":3,"profileId":3,"message":"Necesito ayuda","status":"PENDING","createdAt":"2026-12-01T03:34:37.6620234","confirmedAt":null,"cancelledAt":null}` | Enviar una solicitud de ayuda a la red de apoyo. Devuelve el recurso creado. |
+| `GET` `/help-requests` | `200` | `[{"id":3,"profileId":3,"message":"Necesito ayuda","status":"PENDING","createdAt":"2026-12-01T03:34:37.662023","confirmedAt":null,"cancelledAt":null}]` | Listar las solicitudes de ayuda. Devuelve una lista (se muestra el primer elemento). |
+| `GET` `/help-requests/{helpRequestId}` | `200` | `{"id":3,"profileId":3,"message":"Necesito ayuda","status":"PENDING","createdAt":"2026-12-01T03:34:37.662023","confirmedAt":null,"cancelledAt":null}` | Consultar una solicitud de ayuda. Devuelve el recurso resultante. |
+| `PATCH` `/help-requests/{helpRequestId}` | `200` | `{"id":3,"profileId":3,"message":"Necesito ayuda","status":"CONFIRMED","createdAt":"2026-12-01T03:34:37.662023","confirmedAt":"2026-12-01T03:34:37.6711946","cancelledAt":null}` | Cambiar el estado de la solicitud (atendida o cancelada). Devuelve el recurso resultante. |
+| `POST` `/support-network/recommendations` | `201` | `{"id":2,"profileId":3,"episodeRecordId":3,"title":"Anticipar cambios","description":"Avisar antes de cambiar de actividad.","strategy":"Rutina visual","actionGuide":"Mostrar el siguiente paso.","status":"ACTIVE","effective":false,…` | Crear una recomendación para la red de apoyo. Devuelve el recurso creado. |
+| `GET` `/support-network/recommendations` | `200` | `[{"id":2,"profileId":3,"episodeRecordId":3,"title":"Anticipar cambios","description":"Avisar antes de cambiar de actividad.","strategy":"Rutina visual","actionGuide":"Mostrar el siguiente paso.","status":"ACTIVE","effective":false…` | Listar las recomendaciones. Devuelve una lista (se muestra el primer elemento). |
+| `GET` `/support-network/recommendations/active` | `200` | `[{"id":2,"profileId":3,"episodeRecordId":3,"title":"Anticipar cambios","description":"Avisar antes de cambiar de actividad.","strategy":"Rutina visual","actionGuide":"Mostrar el siguiente paso.","status":"ACTIVE","effective":false…` | Listar las recomendaciones activas. Devuelve una lista (se muestra el primer elemento). |
+| `GET` `/support-network/recommendations/{recommendationId}` | `200` | `{"id":2,"profileId":3,"episodeRecordId":3,"title":"Anticipar cambios","description":"Avisar antes de cambiar de actividad.","strategy":"Rutina visual","actionGuide":"Mostrar el siguiente paso.","status":"ACTIVE","effective":false,…` | Consultar una recomendación. Devuelve el recurso resultante. |
+| `PATCH` `/support-network/recommendations/{recommendationId}` | `200` | `{"id":2,"profileId":3,"episodeRecordId":3,"title":"Anticipar cambios","description":"Avisar antes de cambiar de actividad.","strategy":"Rutina visual","actionGuide":"Mostrar el siguiente paso.","status":"ACTIVE","effective":true,"…` | Marcar la efectividad de una recomendación. Devuelve el recurso resultante. |
+
+**Rutina Visual**
+
+| Operación | Código | Ejemplo de respuesta | Explicación |
+|---|---|---|---|
+| `GET` `/profiles/{profileId}/routine-steps` | `200` | `[{"id":12,"profileId":3,"title":"Despertar","icon":"☀️","scheduledTime":"07:00:00","position":0,"completedToday":false,"lastCompletedOn":null}]` | Consultar la rutina del día. Devuelve una lista (se muestra el primer elemento). |
+| `POST` `/profiles/{profileId}/routine-steps` | `201` | `{"id":22,"profileId":3,"title":"Leer un cuento","icon":"📚","scheduledTime":"20:00:00","position":10,"completedToday":false,"lastCompletedOn":null}` | Agregar un paso a la rutina. Devuelve el recurso creado. |
+| `PUT` `/profiles/{profileId}/routine-steps/order` | `200` | `[{"id":12,"profileId":3,"title":"Despertar","icon":"☀️","scheduledTime":"07:00:00","position":0,"completedToday":false,"lastCompletedOn":null}]` | Reordenar la rutina. Devuelve una lista (se muestra el primer elemento). |
+| `PUT` `/profiles/{profileId}/routine-steps/{stepId}` | `200` | `{"id":22,"profileId":3,"title":"Leer un cuento corto","icon":"📚","scheduledTime":"20:15:00","position":10,"completedToday":false,"lastCompletedOn":null}` | Editar un paso. Devuelve el recurso resultante. |
+| `DELETE` `/profiles/{profileId}/routine-steps/{stepId}` | `204` | Sin cuerpo | Quitar un paso. Confirma la operación sin devolver datos. |
+| `POST` `/profiles/{profileId}/routine-steps/{stepId}/completion` | `200` | `{"id":22,"profileId":3,"title":"Leer un cuento corto","icon":"📚","scheduledTime":"20:15:00","position":10,"completedToday":true,"lastCompletedOn":"2026-12-01"}` | Marcar un paso como hecho hoy. Devuelve el recurso resultante. |
+| `DELETE` `/profiles/{profileId}/routine-steps/{stepId}/completion` | `200` | `{"id":22,"profileId":3,"title":"Leer un cuento corto","icon":"📚","scheduledTime":"20:15:00","position":10,"completedToday":false,"lastCompletedOn":null}` | Deshacer la marca de hoy de un paso. Devuelve el recurso resultante. |
+
+##### Interacción con datos de muestra
+
+Operaciones ejecutadas el 01/12/2026 con «Try it out» en Swagger UI local, con datos de prueba. El token se ocultó en las capturas.
+
+<p align="center"><img src="images/Chapter-V/swagger-local/iam.jpg" alt="Autenticación: consulta de la cuenta de la sesión." width="800"><br><sub>Autenticación: consulta de la cuenta de la sesión.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/swagger-local/perfil.jpg" alt="Perfil y Personalización: consulta de un perfil con su perfil sensorial y diagnóstico." width="800"><br><sub>Perfil y Personalización: consulta de un perfil con su perfil sensorial y diagnóstico.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/swagger-local/sos.jpg" alt="Gestión de Crisis: sesión SOS en curso." width="800"><br><sub>Gestión de Crisis: sesión SOS en curso.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/swagger-local/autorregulacion.jpg" alt="Autorregulación: catálogo de recursos de calma de un perfil." width="800"><br><sub>Autorregulación: catálogo de recursos de calma de un perfil.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/swagger-local/comunicacion.jpg" alt="Comunicación Asistida: tablero de pictogramas." width="800"><br><sub>Comunicación Asistida: tablero de pictogramas.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/swagger-local/red-apoyo.jpg" alt="Red de Apoyo y Seguimiento: solicitudes de ayuda." width="800"><br><sub>Red de Apoyo y Seguimiento: solicitudes de ayuda.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/swagger-local/rutina.jpg" alt="Rutina Visual: pasos del día." width="800"><br><sub>Rutina Visual: pasos del día.</sub></p>
+
+##### Commits relacionados con la documentación
+
+Commits del Sprint 3 en [Nubi.Platform.Backend](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend) relacionados con la documentación, tomados de la tabla de la sección 5.2.3.4.
+
+| Commit Id | Commit Message | Fecha |
+|---|---|---|
+| [084eb12](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/084eb12) | chore(deps): add springdoc openapi and api documentation configuration | 10/11/2026 |
+| [52cc66c](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/52cc66c) | build: add springdoc openapi and h2 test dependencies | 12/11/2026 |
+| [549c3b0](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/549c3b0) | feat(shared): add clock and openapi configuration | 12/11/2026 |
+| [8038e21](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/8038e21) | docs: document single child rule, iam and visual routine endpoints | 13/11/2026 |
+| [a6bc377](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/a6bc377) | docs(deploy): document Render deployment and optional Azure MySQL | 14/11/2026 |
+| [f2f3926](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/f2f3926) | docs: document the REST route conventions | 14/11/2026 |
+
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
 
 En el Sprint 3 se desplegaron los Web Services y se actualizó la Frontend Web Application para consumirlos. Los productos y plataformas son:
@@ -1645,6 +2061,12 @@ Los pasos ejecutados para los Web Services fueron:
 3. Crear en Render un servicio web Docker a partir del espejo del repositorio (`LeonardoLopez138/nubi-platform-backend`) y registrar `SPRING_PROFILES_ACTIVE=render` y las variables de la plataforma, sin guardar credenciales en el repositorio.
 4. Verificar `GET /api/v1/action-guides/active` y `GET /api/v1/calming-resources` en la URL pública y abrir Swagger UI.
 5. Apuntar `environment.ts` de la Frontend Web Application a `https://nubi-platform-backend.onrender.com/api/v1`, retirar la API simulada y publicar con `firebase deploy`.
+
+**Landing Page (GitHub Pages).** (1) El sitio se mantiene en la carpeta `/docs` del repositorio `landing-page`; (2) en *Settings → Pages* la fuente es *Deploy from a branch*, rama `master`, carpeta `/docs`; (3) cada integración en `master` ejecuta el flujo *pages build and deployment*; (4) se verifica la URL publicada. La nueva versión con los cambios del Sprint 3 se publicó el 27/11/2026, después del cierre.
+
+<p align="center"><img src="images/Chapter-V/sprint-4/deploy-github-pages.jpg" alt="Configuración de GitHub Pages del Landing Page (captura del 01/12/2026)." width="800"><br><sub>Configuración de GitHub Pages del Landing Page (captura del 01/12/2026).</sub></p>
+
+**Frontend Web Application (Firebase Hosting).** El archivo `firebase.json` publica la carpeta `dist/Nubi/browser` del proyecto `nubi-frontend-7793` y redirige todas las rutas a `index.html`, para que funcione la navegación de la aplicación Angular. La publicación se hace compilando para producción y ejecutando `firebase deploy`.
 
 **Limitaciones del despliegue.** Como el plan gratuito de Render no incluye base de datos y para la demostración se optó por no gestionar una base externa, los datos se guardan en H2 en memoria: se reinician cuando el servicio se reinicia, y el servicio tarda cerca de un minuto en despertar tras un periodo sin uso (la Frontend Web Application lo avisa con la pantalla «No pudimos conectar con Nubi»). La persistencia entre reinicios se logra con MySQL, para lo que el repositorio incluye `docs/deploy/azure-mysql-setup.sql` y las variables `DB_URL`, `DB_USERNAME` y `DB_PASSWORD`. El Landing Page no se redesplegó en este Sprint.
 
@@ -1753,12 +2175,35 @@ El 28/11/2026 la primera petición a los Web Services tras la inactividad tardó
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
+Como el AV2 se entregó el 15/11/2026, los commits de ese día en adelante se registran también en la entrega TB2 (sección 5.2.4.8).
+
 La colaboración del Sprint 3 se evidencia con el historial de Git de los repositorios del proyecto. Las cifras se obtuvieron de la rama `develop` de cada repositorio, sin contar merges, y se conciliaron con GitHub el 26/11/2026.
 
-![insigts 3 (1).png](images/Chapter-V/insigts%203%20%281%29.png)
-![insigts 3 (2).png](images/Chapter-V/insigts%203%20%282%29.png)
-![insigts 3 (3).png](images/Chapter-V/insigts%203%20%283%29.png)
+<p align="center"><img src="images/Chapter-V/insigts%203%20%281%29.png" alt="Network graph del repositorio de los Web Services" width="800"></p>
 
+*Figura. Web Services, Network graph: ramas `feature/*`, `release/1.0.0` a `release/1.2.0`, `develop` y `main`.*
+
+<p align="center"><img src="images/Chapter-V/insigts%203%20%282%29.png" alt="Contributors del repositorio de los Web Services" width="800"></p>
+
+*Figura. Web Services, Contributors (rama `main`, sin merges): LeonardoLopez138 50 commits, u20241a195-cmd 32, nahiryn8 23, Dan-trax 19 y joanfpp2-ai 14.*
+
+<p align="center"><img src="images/Chapter-V/insigts%203%20%283%29.png" alt="Pulse del repositorio de los Web Services" width="800"></p>
+
+*Figura. Web Services, Pulse del 8 al 15 de noviembre de 2026: 5 autores y 98 commits sin merges en `main`.*
+
+<p align="center"><img src="images/Chapter-V/sprint-3/sprint-3-insights-frontend.png" alt="Contributors del repositorio de la Frontend Web Application" width="800"></p>
+
+*Figura. Frontend Web Application, Contributors consultado el 29/11/2026 (rama `main`, últimos tres meses, sin merges; incluye commits de otros Sprints): LeonardoLopez138 66 commits, u20241a195-cmd 17, nahiryn8 16, joanfpp2-ai 10 y Dan-trax 7. En la semana del 9 de noviembre solo registra commits LeonardoLopez138.*
+
+<p align="center"><img src="images/Chapter-V/sprint-3/sprint-3-insights-landing.png" alt="Contributors del repositorio del Landing Page" width="800"></p>
+
+*Figura. Landing Page, Contributors consultado el 29/11/2026 (rama `master`, últimos tres meses, sin merges; incluye commits de otros Sprints): LeonardoLopez138 17 commits, nahiryn8 3, u20241a195-cmd 1 y joanfpp2-ai 1. Dan-trax no registra commits.*
+
+Vistas de GitHub Insights limitadas al periodo del Sprint, consultadas el 01/12/2026:
+
+<p align="center"><img src="images/Chapter-V/sprint-3/insights-frontend-periodo.jpg" alt="Frontend Web Application, 29/10 al 15/11: 26 commits de LeonardoLopez138." width="800"><br><sub>Frontend Web Application, 29/10 al 15/11: 26 commits de LeonardoLopez138.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-3/insights-landing-periodo.jpg" alt="Landing Page, 29/10 al 16/11: 2 commits de LeonardoLopez138." width="800"><br><sub>Landing Page, 29/10 al 16/11: 2 commits de LeonardoLopez138.</sub></p>
 
 ##### Repositorio de los Web Services (Nubi.Platform.Backend)
 
@@ -1792,7 +2237,7 @@ Entre el 28 de octubre y el 15 de noviembre de 2026 el informe recibió 28 commi
 | Dan-trax | Diaz Caruzo, Edgard Daniel | 0 | — | Sin commits en este período |
 | **Total** | | **28** | | |
 
-Como oportunidades de mejora del Sprint 3, el trabajo de la Frontend Web Application quedó concentrado en un integrante y en los dos últimos días del Sprint, y las ramas de Red de Apoyo y Seguimiento y de Autorregulación concentraron sus commits en uno o dos días, lo mismo que ocurrió en el Sprint 2. Al cierre quedaron sin completar las tareas del Landing Page (T-04, T-76 y T-77): T-04 y T-77 se publicaron el 27/11 y de T-76 falta la revisión de accesibilidad. También sigue pendiente la persistencia de la base de datos en el despliegue. Para la versión final el equipo reparte la conexión de los módulos entre sus responsables, integra cada rama al completarse y registra los commits del informe entre los cinco integrantes.
+Como oportunidades de mejora del Sprint 3, el trabajo de la Frontend Web Application quedó concentrado en un integrante y en los dos últimos días del Sprint, y las ramas de Red de Apoyo y Seguimiento y de Autorregulación concentraron sus commits en uno o dos días, lo mismo que ocurrió en el Sprint 2. Al cierre quedaron sin completar las tareas del Landing Page (T-04, T-76 y T-77): T-04 y T-77 se publicaron el 27/11 y T-76 se cerró el 28/11. También sigue pendiente la persistencia de la base de datos en el despliegue. Para la versión final el equipo reparte la conexión de los módulos entre sus responsables, integra cada rama al completarse y registra los commits del informe entre los cinco integrantes.
 
 ##### Conciliación por repositorio, integrante y Pull Request
 
@@ -1824,7 +2269,7 @@ Commits sin merges de **todas las ramas** publicadas, consultados el 26/11/2026.
 
 ### 5.2.4. Sprint 4
 
-El Sprint 4 atiende los problemas de usabilidad y los hallazgos de la inspección registrados en la sección 5.3.3, completa la autenticación pendiente de TS-05, integra un servicio externo y cierra la tarea T-76. Incorpora además los permisos por perfil en el API (T-96) y lo que pidieron dos participantes de la validación: más ejercicios, el registro de su efectividad y una galería de dibujos (T-97 a T-99). Lo registrado en esta sección corresponde al trabajo realizado el 28/11/2026.
+El Sprint 4 atiende los problemas de usabilidad y los hallazgos de la inspección registrados en la sección 5.3.3, completa la autenticación pendiente de TS-05, integra un servicio externo y cierra la tarea T-76. Incorpora además los permisos por perfil en el API (T-96) y lo que pidieron dos participantes de la validación: más ejercicios, el registro de su efectividad y una galería de dibujos (T-97 a T-99). El AV2 se entregó el 15/11/2026, por lo que esta sección registra el trabajo realizado desde esa fecha; las tareas T-78 a T-99 se implementaron el 28/11/2026.
 
 #### 5.2.4.1. Sprint Planning 4
 
@@ -1832,33 +2277,94 @@ El Sprint 4 atiende los problemas de usabilidad y los hallazgos de la inspecció
 |---|---|
 | Sprint # | Sprint 4 |
 | **Sprint Planning Background** | |
-| Date | No se registró una reunión de Sprint Planning 4; el tablero se creó el 28/11/2026 |
+| Date | 2026-11-20 |
+| Time | 08:00 PM |
+| Location | Virtual (Discord) |
 | Prepared By | Lopez Torres, Leonardo Gabriel |
-| Attendees (to planning meeting) | No registrado |
+| Attendees (to planning meeting) | Lopez Torres, Leonardo Gabriel / Diaz Yurivilca, Sofia / Payano Puchuri, Joan Fabricio / Ruiz Villegas, Yngrid Nahir / Diaz Caruzo, Edgard Daniel |
 | Sprint 3 Review Summary | 24 de 27 tareas en Done al cierre; quedaron pendientes T-04, T-76, T-77 y el escenario E2 de TS-05 (sección 5.2.3.3) |
 | Sprint 3 Retrospective Summary | La Frontend Web Application quedó concentrada en un integrante y en los últimos días del Sprint (sección 5.2.3.8) |
 | **Sprint Goal & User Stories** | |
 | Sprint 4 Goal | *Our focus is on removing the usability problems found in the validation interviews and protecting the Web Services. We believe it delivers a safer and clearer experience to caregivers and autistic users. This will be confirmed when the fixes are published and revalidated with users.* La revalidación está pendiente. |
-| Sprint 4 Velocity | No se estimaron Story Points; 22 tarjetas con 106 horas estimadas en el tablero |
-| Sum of Story Points | No estimado |
+| Sprint 4 Velocity | 30 Story Points |
+| Sum of Story Points | 30 |
+
+Las historias que suman los 30 Story Points son las que agregan funcionalidad en el Sprint:
+
+| Historia | Tareas | Story Points |
+|---|---|---|
+| TS-05 (escenario E2) | T-93 | 5 |
+| TS-01 (permisos por perfil) | T-96 | 5 |
+| US-06 | T-88, T-90 | 3 |
+| US-13 | T-78, T-79, T-97 | 3 |
+| US-22 | T-94 | 3 |
+| US-50 | T-99 | 3 |
+| US-39 | T-91 | 2 |
+| US-49 | T-98 | 2 |
+| US-51 | T-81 | 2 |
+| US-32 | T-85 | 1 |
+| US-52 | T-92 | 1 |
+| **Total** | | **30** |
+
+Las demás tareas son correcciones de usabilidad sobre historias ya completadas (T-80, T-82 a T-84 y T-87) o tareas generales, y no suman Story Points. El tablero registra 22 tarjetas con 106 horas estimadas.
 
 #### 5.2.4.2. Aspect Leaders and Collaborators
 
-No se acordó una matriz de líderes y colaboradores para este Sprint. La sección 5.3.3 asigna un responsable a cada problema de usabilidad; la autoría real de los cambios es la que muestran los commits (secciones 5.2.4.4 y 5.2.4.8).
+En el Sprint 4 los aspectos corresponden a los módulos con correcciones, a la seguridad de los Web Services, al despliegue y a la validación. La Leadership-and-Collaboration Matrix indica quién lidera (L) y quién colabora (C).
 
-| Integrante | Responsabilidad asignada | Commits propios en el Sprint |
+| Team Member (Last Name, First Name) | GitHub Username | Autorregulación | Comunicación y Modo niño | Perfil e invitaciones | Modo SOS, avisos y ayuda | Inicio y navegación | Red de Apoyo y reportes | Seguridad y Web Services | Landing Page y despliegue | Validación y videos |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Lopez Torres, Leonardo Gabriel | LeonardoLopez138 | C | L | C | C | L | C | L | C | C |
+| Diaz Yurivilca, Sofia | u20241a195-cmd | C | C | C | L | C | C | C | C | C |
+| Payano Puchuri, Joan Fabricio | joanfpp2-ai | L | C | C | C | C | C | C | L | C |
+| Ruiz Villegas, Yngrid Nahir | nahiryn8 | C | C | L | C | C | C | C | C | L |
+| Diaz Caruzo, Edgard Daniel | Dan-trax | C | C | C | C | C | L | C | C | C |
+
+La responsabilidad asignada por tarea es la siguiente. La autoría de los cambios es la que muestran los commits (secciones 5.2.4.4 y 5.2.4.8).
+
+| Integrante | Tareas asignadas | Commits propios en el Sprint |
 |---|---|---|
-| Lopez Torres, Leonardo Gabriel | Problemas 3, 4, 5, 8 y 9 | Todos los commits del 28/11/2026 |
-| Diaz Yurivilca, Sofia | Problemas 7 y 10 | Sin commits |
-| Payano Puchuri, Joan Fabricio | Problemas 1 y 2 | Sin commits |
-| Ruiz Villegas, Yngrid Nahir | Problema 6 | Sin commits |
-| Diaz Caruzo, Edgard Daniel | Problema 11 | Sin commits en este Sprint; su rama `feature/chapter-3` del informe se integró el 28/11/2026 |
+| Lopez Torres, Leonardo Gabriel | T-80 a T-82, T-85, T-86, T-93, T-94 y T-96 a T-99 | 38 desde el 15/11 (15 en los productos y 23 en el informe) |
+| Diaz Yurivilca, Sofia | T-84, T-87, T-89 y T-92 | 6 en el informe, el 15/11; ninguno en los productos |
+| Payano Puchuri, Joan Fabricio | T-78, T-79 y T-95 | Sin commits desde el 15/11 |
+| Ruiz Villegas, Yngrid Nahir | T-83 y T-90 | Sin commits desde el 15/11 |
+| Diaz Caruzo, Edgard Daniel | T-88 y T-91 | Sin commits desde el 15/11; su rama `feature/chapter-3` del informe, con commits anteriores, se integró el 28/11/2026 |
 
 #### 5.2.4.3. Sprint Backlog 4
 
 *Sprint Backlog 4 en Trello:* [tablero Sprint 4 - Nubi](https://trello.com/invite/b/6b0aa57e390b290ace30bca3/ATTIb1db4fc8b6244d3aa90b230aaf1623f22A933843/sprint-4-nubi), con las listas To-Do, In-Process, To-Review, To-Fix y Done.
 
 <p align="center"><img src="images/Chapter-V/sprint-4/trello.jpg" alt="Tablero del Sprint 4 el 28/11/2026: 21 tarjetas en Done y T-82 en To-Review." width="800"><br><sub>Tablero del Sprint 4 el 28/11/2026: 21 tarjetas en Done y T-82 en To-Review.</sub></p>
+
+El objetivo del Sprint 4 es corregir los problemas de usabilidad hallados en la validación, proteger los Web Services, integrar un servicio externo y publicar las versiones de los productos.
+
+| Sprint # | Sprint 4 | | | | | | |
+|---|---|---|---|---|---|---|---|
+| **Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
+| US-13 | Seleccionar estímulo visual de autorregulación | T-78 | Colores de estímulos menos saturados | Bajar la saturación de los colores de los estímulos. | 4 | Payano Puchuri, Joan Fabricio | Done |
+| US-13 | Seleccionar estímulo visual de autorregulación | T-79 | Burbujas y globo de respiración más grandes | Aumentar el tamaño de las burbujas y del globo de respiración. | 4 | Payano Puchuri, Joan Fabricio | Done |
+| US-20 | Seleccionar pictograma para comunicar una necesidad | T-80 | Explicar las respuestas «Entendí» y «No entendí» | Agregar una explicación de las respuestas del acompañante. | 4 | Lopez Torres, Leonardo Gabriel | Done |
+| US-51 | Proteger la salida del Modo niño | T-81 | PIN de adulto para salir del Modo niño | Pedir un PIN antes de volver al área del adulto. | 5 | Lopez Torres, Leonardo Gabriel | Done |
+| — | Tarea general | T-82 | Editar la rutina sin salir de ella | Verificar que la edición de un paso mantenga a la persona en la rutina. | 4 | Lopez Torres, Leonardo Gabriel | To-Review |
+| US-02 | Editar perfil del usuario autista | T-83 | Aclarar qué significa archivar un perfil | Explicar en la confirmación qué ocurre al archivar un perfil. | 4 | Ruiz Villegas, Yngrid Nahir | Done |
+| US-07 | Activar Modo SOS | T-84 | Explicar el Modo SOS y la Red de Apoyo | Describir para qué sirven el Modo SOS y la Red de Apoyo. | 4 | Diaz Yurivilca, Sofia | Done |
+| US-32 | Acceder a módulos mediante accesos directos | T-85 | Accesos directos a contactos y orientación en Inicio | Agregar en Inicio accesos a los contactos de confianza y a la orientación. | 4 | Lopez Torres, Leonardo Gabriel | Done |
+| — | Tarea general | T-86 | Objetivo y alcance de Nubi visibles | Mostrar al inicio el objetivo de Nubi y el alcance de su acompañamiento. | 4 | Lopez Torres, Leonardo Gabriel | Done |
+| US-12 | Acceder al Modo SOS desde pantalla principal | T-87 | Aviso de primer uso del botón SOS | Mostrar una guía breve del botón SOS en el primer uso. | 4 | Diaz Yurivilca, Sofia | Done |
+| US-06 | Asociar múltiples cuidadores a un perfil | T-88 | Alcance profesional e invitación de terapeuta | Explicar el alcance profesional y cómo invitar a quien hace la terapia. | 5 | Diaz Caruzo, Edgard Daniel | Done |
+| — | Tarea general | T-89 | Aviso de carga mientras despierta el backend | Informar la espera mientras los Web Services se reactivan. | 4 | Diaz Yurivilca, Sofia | Done |
+| US-06 | Asociar múltiples cuidadores a un perfil | T-90 | Aceptar la invitación de cuidador | Listar las invitaciones pendientes y permitir aceptarlas. | 5 | Ruiz Villegas, Yngrid Nahir | Done |
+| US-39 | Ver detalle de un episodio registrado | T-91 | Compartir reportes por WhatsApp y correo | Agregar opciones para compartir o copiar un reporte. | 4 | Diaz Caruzo, Edgard Daniel | Done |
+| US-52 | Consultar ayuda sobre el uso de Nubi | T-92 | Sección de ayuda | Crear la sección de ayuda de la Web Application. | 4 | Diaz Yurivilca, Sofia | Done |
+| TS-05 | Exponer API RESTful de solicitudes de ayuda y recomendaciones | T-93 | Autenticación por token y errores problem+json | Exigir el token de acceso y responder los errores como problem+json. | 8 | Lopez Torres, Leonardo Gabriel | Done |
+| US-22 | Agregar pictograma personalizado | T-94 | Pictogramas de ARASAAC | Buscar pictogramas en el API de ARASAAC y mostrar su atribución. | 8 | Lopez Torres, Leonardo Gabriel | Done |
+| — | Tarea general | T-95 | Contraste y foco del Landing Page | Reforzar el indicador de foco y el contraste del texto verde. | 5 | Payano Puchuri, Joan Fabricio | Done |
+| TS-01 | Exponer API RESTful de gestión de perfiles | T-96 | Permisos por perfil en el API | Comprobar que la cuenta del token acompañe al perfil consultado. | 6 | Lopez Torres, Leonardo Gabriel | Done |
+| US-13 | Seleccionar estímulo visual de autorregulación | T-97 | Más ejercicios de calma | Agregar tres ejercicios de calma al catálogo. | 6 | Lopez Torres, Leonardo Gabriel | Done |
+| US-49 | Registrar la efectividad de un momento de calma | T-98 | Registrar si cada momento de calma ayudó | Guardar la efectividad de una sesión terminada y mostrar el progreso. | 4 | Lopez Torres, Leonardo Gabriel | Done |
+| US-50 | Guardar dibujos en una galería | T-99 | Galería de dibujos en el perfil | Guardar, listar, descargar y borrar dibujos del perfil. | 6 | Lopez Torres, Leonardo Gabriel | Done |
+
+La tabla siguiente registra además el origen y los commits de cada tarea.
 
 | Tarea | Origen | Título | Horas est. | Responsable asignado | Commit | Estado al 28/11 |
 |---|---|---|---|---|---|---|
@@ -1873,13 +2379,13 @@ No se acordó una matriz de líderes y colaboradores para este Sprint. La secci�
 | T-86 | Problema 9 | Objetivo y alcance de Nubi visibles | 4 | Lopez Torres, Leonardo Gabriel | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
 | T-87 | Problema 10 | Aviso de primer uso del botón SOS | 4 | Diaz Yurivilca, Sofia | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
 | T-88 | Problema 11 | Alcance profesional explicado e invitación de terapeuta | 5 | Diaz Caruzo, Edgard Daniel | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
-| T-89 | Hallazgo B-1 | Aviso de carga mientras despierta el backend | 4 | Sin asignar | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
-| T-90 | Hallazgo B-2 | Aceptar la invitación de cuidador | 5 | Sin asignar | [7486be7](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/7486be7), [5d8ab8c](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/5d8ab8c) | Done |
-| T-91 | Hallazgo B-3 | Compartir reportes por WhatsApp y correo | 4 | Sin asignar | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
-| T-92 | Hallazgo B-4 | Sección de ayuda | 4 | Sin asignar | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
-| T-93 | TS-05 E2 | Autenticación por token y errores `problem+json` | 8 | Sin asignar | [5d8ab8c](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/5d8ab8c), [7486be7](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/7486be7) | Done |
-| T-94 | Servicio externo | Pictogramas de ARASAAC | 8 | Sin asignar | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
-| T-95 | T-76 (Sprint 3) | Contraste y foco del Landing Page | 5 | Sin asignar | [0cb89a0](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/0cb89a0) | Done |
+| T-89 | Hallazgo B-1 | Aviso de carga mientras despierta el backend | 4 | Diaz Yurivilca, Sofia | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
+| T-90 | Hallazgo B-2 | Aceptar la invitación de cuidador | 5 | Ruiz Villegas, Yngrid Nahir | [7486be7](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/7486be7), [5d8ab8c](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/5d8ab8c) | Done |
+| T-91 | Hallazgo B-3 | Compartir reportes por WhatsApp y correo | 4 | Diaz Caruzo, Edgard Daniel | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
+| T-92 | Hallazgo B-4 | Sección de ayuda | 4 | Diaz Yurivilca, Sofia | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
+| T-93 | TS-05 E2 | Autenticación por token y errores `problem+json` | 8 | Lopez Torres, Leonardo Gabriel | [5d8ab8c](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/5d8ab8c), [7486be7](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/7486be7) | Done |
+| T-94 | Servicio externo | Pictogramas de ARASAAC | 8 | Lopez Torres, Leonardo Gabriel | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | Done |
+| T-95 | T-76 (Sprint 3) | Contraste y foco del Landing Page | 5 | Payano Puchuri, Joan Fabricio | [0cb89a0](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/0cb89a0) | Done |
 | T-96 | Revisión técnica | Permisos por perfil en el API | 6 | Lopez Torres, Leonardo Gabriel | [79b0b49](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/79b0b49) | Done |
 | T-97 | Pedido de Diana | Más ejercicios de calma | 6 | Lopez Torres, Leonardo Gabriel | [79b0b49](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/79b0b49), [5777054](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/5777054) | Done |
 | T-98 | Pedido de Diana | Registrar si cada momento de calma ayudó | 4 | Lopez Torres, Leonardo Gabriel | [79b0b49](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/79b0b49), [5777054](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/5777054) | Done |
@@ -1889,18 +2395,29 @@ De las 22 tareas, 21 están implementadas y publicadas. T-82 queda en revisión:
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
-| Repositorio | Branch | Commit | Mensaje | Integrado en | Fecha |
-|---|---|---|---|---|---|
-| Nubi---Frontend | `feature/sprint-4-usability` | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | feat: apply sprint 4 usability fixes, help section and ARASAAC pictogram search | `main` ([ba5512f](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/ba5512f)) | 28/11/2026 |
-| Nubi---Frontend | `feature/sprint-4-usability` | [7486be7](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/7486be7) | feat(iam): send the access token and let invited caregivers accept their invitation | `main` ([ba5512f](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/ba5512f)) | 28/11/2026 |
-| Nubi.Platform.Backend | `feature/token-auth` | [5d8ab8c](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/5d8ab8c) | feat(security): require access tokens, return problem details and list pending invitations | `main` ([41bf60e](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/41bf60e)) | 28/11/2026 |
-| landing-page | `feature/accessibility-contrast` | [0cb89a0](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/0cb89a0) | fix(a11y): raise focus indicator and green text contrast | `master` ([d38307e](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/d38307e)) | 28/11/2026 |
-| Nubi.Platform.Backend | `feature/authorization-and-wellbeing` | [79b0b49](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/79b0b49) | feat: check profile access, add calm exercises, session effectiveness and a drawing gallery | `main` ([7a89e88](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/7a89e88)) | 28/11/2026 |
-| Nubi---Frontend | `feature/calm-exercises-gallery` | [5777054](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/5777054) | feat: add calm exercises, session effectiveness and the drawing gallery | `main` ([158f234](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/158f234)) | 28/11/2026 |
+| Repositorio | Branch | Commit | Mensaje | Commit Message Body | Integrado en | Fecha |
+|---|---|---|---|---|---|---|
+| landing-page | `feature/web-app-cta-and-seo` | [bd2291e](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/bd2291e) | feat(landing): redirect call-to-action buttons to the web application | Point the log in and sign up buttons to the deployed Nubi web application (/ingresar and /registro), add the canonical URL, Open Graph and Twitter meta tags, and link the API documentation from the footer in English and Spanish. | `master` | 15/11/2026 |
+| landing-page | `feature/web-app-cta-and-seo` | [591a2e5](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/591a2e5) | feat(seo): add robots.txt and sitemap.xml | — | `master` | 15/11/2026 |
+| landing-page | `feature/av2-teacher-feedback` | [874ea6c](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/874ea6c) | feat(landing): replace sample testimonials with validation interview summaries and link social icons | — | `master` | 27/11/2026 |
+| landing-page | `feature/av2-teacher-feedback` | [f3235f5](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/f3235f5) | fix(landing): stop hero art and side margins from squeezing content on small screens | — | `master` | 27/11/2026 |
+| landing-page | `feature/accessibility-contrast` | [0cb89a0](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/0cb89a0) | fix(a11y): raise focus indicator and green text contrast | — | `master` | 28/11/2026 |
+| Nubi---Frontend | `feature/av2-teacher-feedback` | [52e4e6a](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/52e4e6a) | feat(shell): link the terms and conditions from the app and sign-in pages | — | `main` | 27/11/2026 |
+| Nubi---Frontend | `feature/english-seo-tags` | [3c4e3a3](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/3c4e3a3) | fix(i18n): default to English and add English SEO meta tags | — | `main` | 28/11/2026 |
+| Nubi---Frontend | `feature/sprint-4-usability` | [6d5d2bd](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/6d5d2bd) | feat: apply sprint 4 usability fixes, help section and ARASAAC pictogram search | — | `main` | 28/11/2026 |
+| Nubi---Frontend | `feature/sprint-4-usability` | [7486be7](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/7486be7) | feat(iam): send the access token and let invited caregivers accept their invitation | — | `main` | 28/11/2026 |
+| Nubi---Frontend | `feature/calm-exercises-gallery` | [5777054](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/5777054) | feat: add calm exercises, session effectiveness and the drawing gallery | — | `main` | 28/11/2026 |
+| Nubi.Platform.Backend | `feature/av2-teacher-feedback` | [d25a1df](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/d25a1df) | test(self-regulation): stub the profile lookup in calm session API tests | — | `main` | 27/11/2026 |
+| Nubi.Platform.Backend | `feature/av2-teacher-feedback` | [54c5d55](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/54c5d55) | feat(support-network): require the account header to read recommendations | — | `main` | 27/11/2026 |
+| Nubi.Platform.Backend | `feature/english-api-docs` | [47fc809](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/47fc809) | docs(openapi): write the API documentation in English | — | `main` | 28/11/2026 |
+| Nubi.Platform.Backend | `feature/token-auth` | [5d8ab8c](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/5d8ab8c) | feat(security): require access tokens, return problem details and list pending invitations | — | `main` | 28/11/2026 |
+| Nubi.Platform.Backend | `feature/authorization-and-wellbeing` | [79b0b49](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/79b0b49) | feat: check profile access, add calm exercises, session effectiveness and a drawing gallery | — | `main` | 28/11/2026 |
 
 **Pruebas.** Los Web Services se verificaron con 155 pruebas automáticas sin fallos ([registro del 28/11/2026](evidence/backend-test-log-2026-11-28.txt)); ocho son nuevas y cubren el rechazo sin token, la firma y la entrega del token, los errores `404` con cuerpo, el acceso solo a los perfiles propios, la valoración de una sesión y la galería de dibujos. La clase `CommunicationBoardApiTest` se ejecuta sin los filtros de seguridad. La Frontend Web Application compila para producción; el proyecto no tiene pruebas automáticas de interfaz, por lo que los cambios se comprobaron manualmente en local.
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
+
+En el Sprint 4 se publicaron las correcciones de usabilidad, la autenticación por token, los permisos por perfil, la búsqueda de pictogramas de ARASAAC, tres ejercicios de calma, el registro de su efectividad, la galería de dibujos y las mejoras de contraste del Landing Page.
 
 Capturas tomadas el 28/11/2026 al ejecutar en local la versión publicada, con la cuenta y los datos de demostración. El video de navegación del Sprint 4 está pendiente.
 
@@ -1932,6 +2449,44 @@ Las capturas siguientes corresponden a las tareas T-97 a T-99 (commit 158f234 de
 
 <p align="center"><img src="images/Chapter-V/sprint-4/galeria.jpg" alt="Galería de dibujos en el perfil, con descarga y borrado (T-99)." width="800"><br><sub>Galería de dibujos en el perfil, con descarga y borrado (T-99).</sub></p>
 
+**Versión desplegada en escritorio** (capturas del 01/12/2026 en https://nubi-frontend-7793.web.app, con la cuenta de demostración):
+
+<p align="center"><img src="images/Chapter-V/sprint-4/web-inicio.jpg" alt="Inicio: estado de ánimo, resumen y rutina del día." width="800"><br><sub>Inicio: estado de ánimo, resumen y rutina del día.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/web-rutina.jpg" alt="Rutina visual." width="800"><br><sub>Rutina visual.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/web-calma.jpg" alt="Rincón de calma, con los ejercicios nuevos." width="800"><br><sub>Rincón de calma, con los ejercicios nuevos.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/web-comunicacion.jpg" alt="Comunicación Asistida, con la explicación de «Entendí» y «No entendí» (T-80)." width="800"><br><sub>Comunicación Asistida, con la explicación de «Entendí» y «No entendí» (T-80).</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/web-progreso.jpg" alt="Progreso, con «Cuánto le ayudó» (T-98)." width="800"><br><sub>Progreso, con «Cuánto le ayudó» (T-98).</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/web-red-apoyo.jpg" alt="Red de apoyo, con su explicación (T-84)." width="800"><br><sub>Red de apoyo, con su explicación (T-84).</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/web-perfil.jpg" alt="Perfil del niño, con «Sus dibujos» (T-99) y la explicación de archivar (T-83)." width="800"><br><sub>Perfil del niño, con «Sus dibujos» (T-99) y la explicación de archivar (T-83).</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/web-sos.jpg" alt="Modo SOS, con su explicación (T-84)." width="800"><br><sub>Modo SOS, con su explicación (T-84).</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/web-ayuda.jpg" alt="Sección de ayuda (T-92)." width="800"><br><sub>Sección de ayuda (T-92).</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/web-plan.jpg" alt="Cuenta y plan." width="800"><br><sub>Cuenta y plan.</sub></p>
+
+**Versión desplegada en Mobile Web Browser** (viewport de 390 px):
+
+<p align="center"><img src="images/Chapter-IV/mobile/web-mockup-1.png" alt="Inicio, Rincón de calma y Comunicación en móvil." width="800"><br><sub>Inicio, Rincón de calma y Comunicación en móvil.</sub></p>
+
+<p align="center"><img src="images/Chapter-IV/mobile/web-mockup-2.png" alt="Rutina, Modo SOS y Red de apoyo en móvil." width="800"><br><sub>Rutina, Modo SOS y Red de apoyo en móvil.</sub></p>
+
+<p align="center"><img src="images/Chapter-IV/mobile/web-mockup-3.png" alt="Perfil, Progreso y Ayuda en móvil." width="800"><br><sub>Perfil, Progreso y Ayuda en móvil.</sub></p>
+
+**Landing Page desplegado:**
+
+<p align="center"><img src="images/Chapter-V/sprint-4/landing-hero.jpg" alt="Portada del Landing Page." width="800"><br><sub>Portada del Landing Page.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/landing-planes.jpg" alt="Planes del Landing Page." width="800"><br><sub>Planes del Landing Page.</sub></p>
+
+<p align="center"><img src="images/Chapter-IV/mobile/landing-mockup-1.png" alt="Landing Page en móvil: portada, Modo SOS y planes." width="800"><br><sub>Landing Page en móvil: portada, Modo SOS y planes.</sub></p>
+
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
 El [Swagger UI publicado](https://nubi-platform-backend.onrender.com/swagger-ui/index.html) documenta 97 operaciones en 72 rutas y 17 etiquetas, y declara el esquema de seguridad `bearer` (consultado el 28/11/2026).
@@ -1953,6 +2508,27 @@ El [Swagger UI publicado](https://nubi-platform-backend.onrender.com/swagger-ui/
 **Servicio externo.** El formulario de nuevo pictograma consulta el API público de ARASAAC (`GET https://api.arasaac.org/v1/pictograms/{idioma}/search/{palabra}`) y guarda la dirección de la imagen elegida. Solo se envía la palabra buscada y la pantalla muestra la atribución: pictogramas de Sergio Palao, ARASAAC, Gobierno de Aragón, licencia CC BY-NC-SA. Según sus [condiciones de uso](https://arasaac.org/terms-of-use) (consultadas el 28/11/2026), la licencia excluye el uso en productos con fines comerciales: antes de comercializar Nubi con planes de pago hace falta una autorización o reemplazar este servicio.
 
 <p align="center"><img src="images/Chapter-V/sprint-4/swagger-produccion.jpg" alt="Swagger UI publicado con autorización por token" width="800"><br><sub>Swagger UI publicado, con el botón de autorización.</sub></p>
+
+**Repositorio:** [Nubi.Platform.Backend](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend). **Commits relacionados con la documentación:** [5d8ab8c](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/5d8ab8c) y [79b0b49](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/79b0b49).
+
+**Sintaxis, solicitud y respuesta.** Ejemplos reales del 01/12/2026 con los Web Services de `main` (7a89e88) en local y datos de prueba.
+
+| Sintaxis de llamada | Cuerpo de la solicitud | Respuesta | Explicación |
+|---|---|---|---|
+| `POST /api/v1/authentication/sign-up` | `{"email":"cuidadora.1796114076703@example.test","fullName":"Cuidadora de Prueba","password":"<contraseña de prueba>"}` | `201` `{"id":5,"email":"cuidadora.1796114076703@example.test","fullName":"Cuidadora de Prueba","token":"<token de acceso>"}` | Crea la cuenta y entrega el token de acceso. |
+| `POST /api/v1/authentication/sign-in` | `{"email":"cuidadora.1796114076703@example.test","password":"<contraseña de prueba>"}` | `200` `{"id":5,"email":"cuidadora.1796114076703@example.test","fullName":"Cuidadora de Prueba","token":"<token de acceso>"}` | Inicia sesión y entrega el token. |
+| `GET /api/v1/profiles/invitations` | Sin cuerpo | `200` `[{"profileId":3,"caregiverId":5,"childName":"Mati","role":"THERAPIST","invitedAt":"2026-12-01T08:34:37.474780Z"}]` | Lista las invitaciones pendientes del correo de la cuenta. |
+| `PATCH /api/v1/profiles/{profileId}/caregivers/{caregiverId}` | `{"status":"ACCEPTED"}` | `200` `{"id":5,"invitedEmail":"terapeuta.1796114076703@example.test","accountId":4,"role":"THERAPIST","status":"ACTIVE","invitedAt":"2026-12-01T08:34:37.474780Z","acceptedAt":"2026-12-01T08:34:37.485014700Z"…` | La persona invitada acepta y el vínculo queda activo. |
+| `GET /api/v1/profiles/{profileId}/recommendations` | Sin cuerpo | `200` `[{"id":4,"profileId":3,"topic":"SENSORY","title":"Cuidar el entorno sensorial","content":"Observa qué estímulos del entorno aumentan la tensión y redúcelos a...","version":1,"outdated":false,"generate…` | Devuelve las recomendaciones del perfil. |
+| `GET /api/v1/calming-resources?profileId={id}` | Sin cuerpo | `200` `[{"id":1,"code":"FLOATING_BUBBLES","name":"Burbujas flotantes","type":"VISUAL","mediaUrl":"stimuli/floating-bubbles.jpg","maxIntensity":10,"availableOffline":true,"active":true}]` | Devuelve el catálogo de recursos de calma. |
+| `PUT /api/v1/calm-sessions/{calmSessionId}/effectiveness` | `{"effectiveness":"HELPED"}` | `200` `{"id":2,"profileId":3,"resourceId":3,"status":"FINISHED","intensity":3,"lowStimulationActive":true,"startedBySos":false,"startedAt":"2026-12-01T08:34:37.556629Z","endedAt":"2026-12-01T08:34:37.584706Z…` | Registra cuánto ayudó una sesión terminada. |
+| `GET /api/v1/profiles/{profileId}/drawings` | Sin cuerpo | `200` `[{"id":2,"profileId":3,"imageData":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJA...","createdAt":"2026-12-01T08:34:37.711864Z"}]` | Lista los dibujos del perfil. |
+| `POST /api/v1/profiles/{profileId}/drawings` | `{"imageData":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJA..."}` | `201` `{"id":2,"profileId":3,"imageData":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJA...","createdAt":"2026-12-01T08:34:37.711864200Z"}` | Guarda un dibujo PNG o JPEG. |
+| `DELETE /api/v1/profiles/{profileId}/drawings/{drawingId}` | Sin cuerpo | `204` Sin cuerpo | Borra un dibujo sin devolver datos. |
+
+<p align="center"><img src="images/Chapter-V/swagger-local/dibujos.jpg" alt="Swagger UI local: galería de dibujos de un perfil." width="800"><br><sub>Swagger UI local: galería de dibujos de un perfil.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/swagger-local/invitaciones.jpg" alt="Swagger UI local: invitaciones pendientes (la cuenta de la captura no tiene ninguna)." width="800"><br><sub>Swagger UI local: invitaciones pendientes (la cuenta de la captura no tiene ninguna).</sub></p>
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
@@ -1977,17 +2553,82 @@ Tras el último despliegue, el 28/11/2026 a las 17:16: `/api/v1/profiles/1/drawi
 
 **Limitaciones.** La base de datos del despliegue sigue en memoria (H2). El servicio no tiene definida la variable `NUBI_TOKEN_SECRET` en este registro, por lo que un reinicio invalida los tokens y la aplicación vuelve a pedir el ingreso. La API comprueba que la cuenta acompañe al perfil, pero no distingue permisos entre cuidador y terapeuta. El PIN del Modo niño se guarda solo en el dispositivo.
 
+**Pasos realizados en el Sprint 4.** Cada cambio se desarrolló en una rama `feature/*`, se integró en `develop` y de allí en la rama estable (commits de la sección 5.2.4.4).
+
+| Producto | Pasos |
+|---|---|
+| Landing Page | Integrar `feature/accessibility-contrast` en `develop` y en `master`; GitHub Pages publica la carpeta `/docs` de forma automática. |
+| Frontend Web Application | Integrar en `main`, compilar para producción y publicar con `firebase deploy` en Firebase Hosting. |
+| RESTful Web Services | Integrar en `main` y actualizar el espejo desde el que Render construye la imagen Docker. |
+
+Capturas consultadas el 01/12/2026:
+
+<p align="center"><img src="images/Chapter-V/sprint-4/deploy-github-deployments.jpg" alt="Despliegues del Landing Page en GitHub Pages; el activo corresponde a la integración en master." width="800"><br><sub>Despliegues del Landing Page en GitHub Pages; el activo corresponde a la integración en master.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/deploy-firebase-hosting.jpg" alt="Firebase Hosting: versiones publicadas el 28/11/2026 (las cuentas de correo se ocultaron)." width="800"><br><sub>Firebase Hosting: versiones publicadas el 28/11/2026 (las cuentas de correo se ocultaron).</sub></p>
+
+**Release [v1.0.0](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/releases/tag/v1.0.0) del Landing Page.** El 01/12/2026 se creó la rama [`release/1.0.0`](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/tree/release/1.0.0) desde `develop`, se etiquetó con `v1.0.0` la versión publicada en `master` ([d38307e](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/d38307e)) y se publicó el release en GitHub. Ambas ramas tenían el mismo contenido, por lo que no se agregó ningún commit ni cambió el sitio desplegado.
+
+<p align="center"><img src="images/Chapter-V/sprint-4/release-landing-v1.0.0.jpg" alt="Release v1.0.0 del Landing Page en GitHub." width="800"><br><sub>Release v1.0.0 del Landing Page en GitHub.</sub></p>
+
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
-Commits sin merges del Sprint 4 por repositorio, obtenidos del historial de Git el 28/11/2026. Todos corresponden a la cuenta `Deiko-138` (Lopez Torres, Leonardo Gabriel).
+Commits sin merges desde el 15/11/2026 en todas las ramas, obtenidos del historial de Git el 01/12/2026 (líneas agregadas y eliminadas entre paréntesis):
 
-| Repositorio | Commits | Líneas |
-|---|---|---|
-| Nubi---Frontend | 3 | +976 / −67 |
-| Nubi.Platform.Backend | 2 | +1061 / −38 |
-| landing-page | 1 | +8 / −4 |
+| Integrante (cuentas) | Frontend | Web Services | Landing Page | Informe | Total |
+|---|---|---|---|---|---|
+| Lopez Torres, Leonardo Gabriel (`LeonardoLopez138`, `Deiko-138`) | 5 (+989 / −73) | 5 (+1154 / −92) | 5 (+89 / −49) | 23 (+2019 / −437) | 38 (+4251 / −651) |
+| Diaz Yurivilca, Sofia (`u20241a195-cmd`) | 0 | 0 | 0 | 6 (+424 / −202) | 6 (+424 / −202) |
+| Payano Puchuri, Joan Fabricio | 0 | 0 | 0 | 0 | 0 |
+| Ruiz Villegas, Yngrid Nahir | 0 | 0 | 0 | 0 | 0 |
+| Diaz Caruzo, Edgard Daniel | 0 | 0 | 0 | 0 | 0 |
+| **Total** | **5** | **5** | **5** | **29** | **44** |
 
-El Sprint no muestra una colaboración equilibrada: los problemas asignados a Diaz Yurivilca, Sofia, Payano Puchuri, Joan Fabricio, Ruiz Villegas, Yngrid Nahir y Diaz Caruzo, Edgard Daniel se implementaron sin commits suyos. Queda pendiente que cada responsable revise y valide su corrección.
+El Sprint no muestra una colaboración equilibrada: los commits de los productos son de un integrante, y los problemas asignados a Diaz Yurivilca, Sofia, Payano Puchuri, Joan Fabricio, Ruiz Villegas, Yngrid Nahir y Diaz Caruzo, Edgard Daniel se implementaron sin commits suyos en los productos. Queda pendiente que cada responsable revise y valide su corrección.
+
+GitHub Insights desde el 15/11/2026, consultado el 01/12/2026. Las barras superiores son semanales e incluyen la semana anterior al corte; las cifras por integrante cuentan desde el 15/11.
+
+<p align="center"><img src="images/Chapter-V/sprint-4/insights-tb2-frontend.jpg" alt="Frontend Web Application: 5 commits de LeonardoLopez138." width="800"><br><sub>Frontend Web Application: 5 commits de LeonardoLopez138.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/insights-tb2-backend.jpg" alt="Web Services: 5 commits de LeonardoLopez138." width="800"><br><sub>Web Services: 5 commits de LeonardoLopez138.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/insights-tb2-landing.jpg" alt="Landing Page: 5 commits de LeonardoLopez138." width="800"><br><sub>Landing Page: 5 commits de LeonardoLopez138.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/insights-tb2-informe.jpg" alt="Informe: 23 commits de LeonardoLopez138 y 6 de u20241a195-cmd." width="800"><br><sub>Informe: 23 commits de LeonardoLopez138 y 6 de u20241a195-cmd.</sub></p>
+
+**Commits del repositorio del informe desde el 15/11/2026:**
+
+| Commit | Integrante | Mensaje | Fecha |
+|---|---|---|---|
+| [13650c4](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/13650c4) | Diaz Yurivilca, Sofia | docs(chapter-5): add validation interviews 1 and 2 of segment 1 | 15/11/2026 |
+| [4cfc52f](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/4cfc52f) | Diaz Yurivilca, Sofia | docs(chapter-1): add spacing before Lean UX Canvas section | 15/11/2026 |
+| [ab0e72d](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/ab0e72d) | Diaz Yurivilca, Sofia | docs(chapter-5): add validation interviews 1 and 2 of segment 2 | 15/11/2026 |
+| [b996155](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/b996155) | Lopez Torres, Leonardo Gabriel | feat: fix the new fix | 15/11/2026 |
+| [5572643](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/5572643) | Diaz Yurivilca, Sofia | docs(chapter-5): add screenshot of validation interview 3 of segment 1 | 15/11/2026 |
+| [3c74eaa](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/3c74eaa) | Lopez Torres, Leonardo Gabriel | feat: really, i fixed | 15/11/2026 |
+| [39dc130](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/39dc130) | Diaz Yurivilca, Sofia | fix: add images and change subtle text. | 15/11/2026 |
+| [a4d437b](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/a4d437b) | Lopez Torres, Leonardo Gabriel | feat(chapter-5): insigts and abouth the product | 15/11/2026 |
+| [bd76f61](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/bd76f61) | Diaz Yurivilca, Sofia | fix: add images and change subtle text. | 15/11/2026 |
+| [0a59148](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/0a59148) | Lopez Torres, Leonardo Gabriel | docs(chapter-3): add strategic traceability matrix for user stories | 26/11/2026 |
+| [6e031b4](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/6e031b4) | Lopez Torres, Leonardo Gabriel | docs(chapter-4): link class diagrams to their full resolution images | 26/11/2026 |
+| [646f209](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/646f209) | Lopez Torres, Leonardo Gabriel | docs(chapter-5): add sprint 3, deployment, collaboration and validation evidence | 26/11/2026 |
+| [75cd5b0](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/75cd5b0) | Lopez Torres, Leonardo Gabriel | docs(report): close AV1 findings, index evidence and declare pending deliverables | 26/11/2026 |
+| [a55d10f](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/a55d10f) | Lopez Torres, Leonardo Gabriel | docs(evidence): add backend test log and local persistence demo captures | 27/11/2026 |
+| [051d030](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/051d030) | Lopez Torres, Leonardo Gabriel | docs(report): record tests, product fixes and pending deliverables of November 27 | 27/11/2026 |
+| [c90af60](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/c90af60) | Lopez Torres, Leonardo Gabriel | docs(chapter-5): document the timeline of the about-the-product video | 27/11/2026 |
+| [9eb5c5e](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/9eb5c5e) | Lopez Torres, Leonardo Gabriel | docs(report): record the November 28 release, AV2 collaboration and video details | 28/11/2026 |
+| [195ee41](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/195ee41) | Lopez Torres, Leonardo Gabriel | docs(report): add AV2 collaboration insights of the report repository | 28/11/2026 |
+| [b8d8175](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/b8d8175) | Lopez Torres, Leonardo Gabriel | docs(report): record the Web Services release on Render | 28/11/2026 |
+| [687ae29](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/687ae29) | Lopez Torres, Leonardo Gabriel | docs(report): grade the AV2 performance report and link the sprint 3 navigation video | 28/11/2026 |
+| [df6cf94](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/df6cf94) | Lopez Torres, Leonardo Gabriel | docs(annexes): link the AV1 exposition video | 28/11/2026 |
+| [5b4efc6](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/5b4efc6) | Lopez Torres, Leonardo Gabriel | docs(report): record the landing page tasks closed after sprint 3 | 28/11/2026 |
+| [05bb309](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/05bb309) | Lopez Torres, Leonardo Gabriel | docs(chapter-5): update the individual validation interview links | 28/11/2026 |
+| [bcaa5bb](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/bcaa5bb) | Lopez Torres, Leonardo Gabriel | docs: add sprint 4 report, aggregate class diagrams and usability fix status | 28/11/2026 |
+| [5dadd84](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/5dadd84) | Lopez Torres, Leonardo Gabriel | docs: add sprint 4 board and GitHub insights evidence | 28/11/2026 |
+| [2b58be4](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/2b58be4) | Lopez Torres, Leonardo Gabriel | docs: keep the aggregate diagram titles inside the canvas | 28/11/2026 |
+| [ff551bf](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/ff551bf) | Lopez Torres, Leonardo Gabriel | docs: update validation status, annexes, bibliography and conclusions for TB2 | 28/11/2026 |
+| [174e387](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/174e387) | Lopez Torres, Leonardo Gabriel | docs: share the sprint 4 board through its invitation link | 28/11/2026 |
+| [a7f2e6a](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commit/a7f2e6a) | Lopez Torres, Leonardo Gabriel | docs: complete the TB2 student outcome, participation report and sprint 4 evidence | 28/11/2026 |
 
 GitHub Insights de cada producto, consultado el 28/11/2026 (rama principal, últimos tres meses, sin merges). Las cifras acumulan todos los Sprints; GitHub suma en `LeonardoLopez138` los commits hechos con el nombre `Deiko-138`.
 
@@ -1996,6 +2637,16 @@ GitHub Insights de cada producto, consultado el 28/11/2026 (rama principal, últ
 <p align="center"><img src="images/Chapter-V/sprint-4/insights-frontend.jpg" alt="Frontend Web Application: LeonardoLopez138 65 commits, u20241a195-cmd 17, nahiryn8 16 y joanfpp2-ai 10 entre los visibles." width="800"><br><sub>Frontend Web Application: LeonardoLopez138 65 commits, u20241a195-cmd 17, nahiryn8 16 y joanfpp2-ai 10 entre los visibles.</sub></p>
 
 <p align="center"><img src="images/Chapter-V/sprint-4/insights-landing.jpg" alt="Landing Page: LeonardoLopez138 17 commits, nahiryn8 3, u20241a195-cmd 1 y joanfpp2-ai 1." width="800"><br><sub>Landing Page: LeonardoLopez138 17 commits, nahiryn8 3, u20241a195-cmd 1 y joanfpp2-ai 1.</sub></p>
+
+No había Pull Requests abiertos en los cuatro repositorios al 01/12/2026.
+
+Historial de commits del 28/11/2026 en la rama estable de cada producto (consultado el 01/12/2026):
+
+<p align="center"><img src="images/Chapter-V/sprint-4/commits-frontend.jpg" alt="Frontend Web Application." width="800"><br><sub>Frontend Web Application.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/commits-backend.jpg" alt="RESTful Web Services." width="800"><br><sub>RESTful Web Services.</sub></p>
+
+<p align="center"><img src="images/Chapter-V/sprint-4/commits-landing.jpg" alt="Landing Page." width="800"><br><sub>Landing Page.</sub></p>
 
 ## 5.3. Validation Interviews
 
@@ -2124,7 +2775,7 @@ A continuación se registran las entrevistas de validación realizadas por segme
     </tr>
     <tr>
       <td style="padding: 7px 14px; border: 1px solid #cfd8dc;">
-        <strong>Entrevistador(a):</strong> Sofía Díaz Yurvilca
+        <strong>Entrevistador(a):</strong> Sofía Díaz Yurivilca
       </td>
       <td style="padding: 7px 14px; border: 1px solid #cfd8dc;">
         <strong>Distrito:</strong> San Martín de Porres
@@ -2192,7 +2843,7 @@ A continuación se registran las entrevistas de validación realizadas por segme
     </tr>
     <tr>
       <td style="padding: 7px 14px; border: 1px solid #cfd8dc;">
-        <strong>Entrevistador(a):</strong> Sofía Díaz Yurvilca
+        <strong>Entrevistador(a):</strong> Sofía Díaz Yurivilca
       </td>
       <td style="padding: 7px 14px; border: 1px solid #cfd8dc;">
         <strong>Distrito:</strong> San Miguel
@@ -2330,7 +2981,7 @@ A continuación se registran las entrevistas de validación realizadas por segme
     </tr>
     <tr>
       <td style="padding: 7px 14px; border: 1px solid #cfd8dc;">
-        <strong>Entrevistador(a):</strong> Ingrid Nahir Ruiz Villegas
+        <strong>Entrevistador(a):</strong> Yngrid Nahir Ruiz Villegas
       </td>
       <td style="padding: 7px 14px; border: 1px solid #cfd8dc;">
         <strong>Distrito:</strong> Miraflores
@@ -2398,7 +3049,7 @@ A continuación se registran las entrevistas de validación realizadas por segme
     </tr>
     <tr>
       <td style="padding: 7px 14px; border: 1px solid #cfd8dc;">
-        <strong>Entrevistador(a):</strong> Ingrid Nahir Ruiz Villegas
+        <strong>Entrevistador(a):</strong> Yngrid Nahir Ruiz Villegas
       </td>
       <td style="padding: 7px 14px; border: 1px solid #cfd8dc;">
         <strong>Distrito:</strong> Pueblo Libre
@@ -2466,7 +3117,7 @@ A continuación se registran las entrevistas de validación realizadas por segme
     </tr>
     <tr>
       <td style="padding: 7px 14px; border: 1px solid #cfd8dc;">
-        <strong>Entrevistador(a):</strong> Sofía Díaz Yurvilca
+        <strong>Entrevistador(a):</strong> Sofía Díaz Yurivilca
       </td>
       <td style="padding: 7px 14px; border: 1px solid #cfd8dc;">
         <strong>Distrito:</strong> El Callao
@@ -2539,7 +3190,6 @@ La tabla resume cuántos participantes de cada segmento completaron cada flujo, 
 |---|---|---|
 | 1. Personas autistas | Sebastián: 3; Diana: 4; Owen: 4 (promedio 3.7) | 0 |
 | 2. Padres de niños y adolescentes con autismo | Johan: 5 | Lizeth y Carmen no asignaron un valor |
-
 
 #### Matriz de trazabilidad de la validación
 
@@ -2989,7 +3639,6 @@ Los cuatro problemas se contrastaron con el código de la versión 1.2.0 de la W
 | B-3 | Vigente con una precisión | El botón «Compartir» registra el destinatario y confirma con qué persona se compartió; el mensaje «Copiado. Pégalo en WhatsApp o en un correo.» corresponde al botón «Copiar». En el backend no se encontró una biblioteca de envío de correo o mensajería. |
 | B-4 | Confirmado | Las rutas de la aplicación y el menú lateral no incluyen una sección de ayuda. |
 
-
 ##### Estado de las correcciones (28/11/2026)
 
 Las tablas anteriores describen lo observado antes del Sprint 4. Estado posterior (detalle en la sección [5.2.4](#524-sprint-4)):
@@ -3063,5 +3712,7 @@ En ese muestreo no se observan las escenas de testimonios ni de planes de la est
 | URL en Microsoft Stream | https://sl1nk.com/mu0ny5n                                         |
 | URL en YouTube (incrustado en el Landing Page) | https://www.youtube.com/watch?v=utaBaLFhlOQ (duración 4:16) |
 | Responsable | Leonardo Lopez                                                    |
-Captura de pantalla del video (`images/Chapter-V/about-the-product.png`).**
-![abouth the product.png](images/Chapter-V/abouth%20the%20product.png)
+
+<p align="center"><img src="images/Chapter-V/abouth%20the%20product.png" alt="Captura de pantalla del video About-the-Product" width="800"></p>
+
+*Captura de pantalla del video About-the-Product.*
