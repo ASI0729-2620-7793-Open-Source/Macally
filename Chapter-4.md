@@ -726,7 +726,15 @@ Los wireframes representan la distribución base de cada sección antes de aplic
 
 - **Versión Mobile Web Browser**
 
-  **Imagen pendiente:** el wireframe móvil no está en el repositorio y la página «Landing Page» de Figma solo contiene los marcos de escritorio (revisado el 28/11/2026).
+Wireframes móviles de baja fidelidad (viewport de 390 px), elaborados el 01/12/2026 a partir de la implementación publicada, en escala de grises y sin colores de marca:
+
+<p align="center"><img src="images/Chapter-IV/mobile/landing-wireframe-1.png" alt="Portada, Modo SOS y planes." width="800"><br><sub>Portada, Modo SOS y planes.</sub></p>
+
+<p align="center"><img src="images/Chapter-IV/mobile/landing-wireframe-2.png" alt="Perfil, autorregulación y tablero CAA." width="800"><br><sub>Perfil, autorregulación y tablero CAA.</sub></p>
+
+<p align="center"><img src="images/Chapter-IV/mobile/landing-wireframe-3.png" alt="Red de apoyo, equipo y footer." width="800"><br><sub>Red de apoyo, equipo y footer.</sub></p>
+
+
 
   Estructura prevista del wireframe del Landing Page para Mobile Web Browser. Mantiene el orden de lectura definido en la Arquitectura de Información: barra de navegación superior con el logo, bloque Hero con el llamado a la acción principal, sección del problema, los cuatro pasos de «Cómo funciona» y la primera sección de valor (Perfil y Personalización). La jerarquía visual del Hero y el contraste entre los bloques oscuros y los claros se conservan respecto de la versión Desktop.
 
@@ -838,7 +846,15 @@ Los mock-ups incorporan el Design System de la sección 4.1 sobre la estructura 
 
 - **Versión Mobile Web Browser**
 
-  **Imagen de diseño pendiente:** el mock-up móvil no está en el repositorio ni en la página «Landing Page» de Figma. Como referencia se muestra una captura del Landing Page publicado a 375 px de ancho; es la implementación, no el mock-up.
+Vista móvil con el Design System aplicado, capturada el 01/12/2026 del Landing Page publicado (viewport de 390 px):
+
+<p align="center"><img src="images/Chapter-IV/mobile/landing-mockup-1.png" alt="Portada, Modo SOS y planes." width="800"><br><sub>Portada, Modo SOS y planes.</sub></p>
+
+<p align="center"><img src="images/Chapter-IV/mobile/landing-mockup-2.png" alt="Perfil, autorregulación y tablero CAA." width="800"><br><sub>Perfil, autorregulación y tablero CAA.</sub></p>
+
+<p align="center"><img src="images/Chapter-IV/mobile/landing-mockup-3.png" alt="Red de apoyo, equipo y footer." width="800"><br><sub>Red de apoyo, equipo y footer.</sub></p>
+
+
 
   <p align="center">
     <img src="images/Chapter-IV/landing-mobile-implementation-375.png" alt="Captura del Landing Page publicado a 375 píxeles de ancho" width="360">
@@ -1004,6 +1020,16 @@ Segunda alternativa del tablero, con pictogramas de ícono de gran tamaño y la 
 
 Pantalla de foco único: un encabezado con el título, el estímulo con el que se continúa y la acción «Salir del temporizador», y en el centro un contador circular (03:47 restantes de 5:00). Debajo se ofrecen tres duraciones rápidas (3, 5 y 10 min) y el botón «Pausar». Un texto de apoyo anticipa que, al terminar, se preguntará cómo se siente Diana, lo que conecta esta vista con el registro del estado en el resumen del episodio.
 
+#### Wireframes para Mobile Web Browser
+
+Wireframes móviles de baja fidelidad (390 px), elaborados el 01/12/2026 a partir de la implementación publicada. La navegación pasa a una barra inferior con el Modo SOS siempre visible y el contenido se ordena en una columna.
+
+<p align="center"><img src="images/Chapter-IV/mobile/web-wireframe-1.png" alt="Inicio, Rincón de calma y Comunicación." width="800"><br><sub>Inicio, Rincón de calma y Comunicación.</sub></p>
+
+<p align="center"><img src="images/Chapter-IV/mobile/web-wireframe-2.png" alt="Rutina visual, Modo SOS y Red de apoyo." width="800"><br><sub>Rutina visual, Modo SOS y Red de apoyo.</sub></p>
+
+<p align="center"><img src="images/Chapter-IV/mobile/web-wireframe-3.png" alt="Perfil, Progreso y Ayuda." width="800"><br><sub>Perfil, Progreso y Ayuda.</sub></p>
+
 ### 4.4.2 Web Applications Wireflow Diagrams
 
 Los Wireflow Diagrams combinan los wireframes de la sección 4.4.1 con las transiciones entre pantallas, de modo que cada cambio de estado se representa agregando un paso con el wireframe de la nueva pantalla. Se presentan cinco wireflows, uno por cada User goal principal de los dos User Personas.
@@ -1149,6 +1175,16 @@ Tablero CAA — vista del usuario autista (variante iconográfica en azul): mism
 
 Temporizador de calma: cuenta regresiva circular (03:47 restantes de un total de 5:00) tras continuar con el estímulo «Burbujas flotantes», con opciones rápidas de duración (3, 5 o 10 min), botón de pausa y aviso de que al finalizar se preguntará cómo se siente Diana.
 
+#### Mock-ups para Mobile Web Browser
+
+Vistas móviles con el Design System aplicado, capturadas el 01/12/2026 de la Web Application publicada (390 px). Los botones grandes, el texto junto a cada ícono y la barra inferior reducen la carga cognitiva.
+
+<p align="center"><img src="images/Chapter-IV/mobile/web-mockup-1.png" alt="Inicio, Rincón de calma y Comunicación." width="800"><br><sub>Inicio, Rincón de calma y Comunicación.</sub></p>
+
+<p align="center"><img src="images/Chapter-IV/mobile/web-mockup-2.png" alt="Rutina visual, Modo SOS y Red de apoyo." width="800"><br><sub>Rutina visual, Modo SOS y Red de apoyo.</sub></p>
+
+<p align="center"><img src="images/Chapter-IV/mobile/web-mockup-3.png" alt="Perfil, Progreso y Ayuda." width="800"><br><sub>Perfil, Progreso y Ayuda.</sub></p>
+
 ### 4.4.4 Web Applications User Flow Diagrams
 
 El User Flow Diagram integra los flujos de los dos User Personas en un único diagrama con tres carriles: **Cuidador**, **Sistema Nubi** y **Usuario autista**. Es consistente con los wireflows de la sección 4.4.2 y distingue la ruta esperada (happy path, en línea continua) de las rutas alternativas (unhappy paths, en línea discontinua roja).
@@ -1173,6 +1209,40 @@ El User Flow Diagram integra los flujos de los dos User Personas en un único di
 | ¿Activa el modo de baja estimulación? | Sí: reduce el brillo y detiene las animaciones. | No: mantiene la interfaz estándar. |
 | ¿Usa el temporizador de calma? | Sí: selecciona 3, 5 o 10 minutos y pausa o reanuda la cuenta regresiva. | No: continúa con el estímulo hasta terminar la sesión. |
 
+#### User Flows por User goal
+
+Cada diagrama distingue la ruta esperada (línea verde continua) de las rutas alternativas (línea roja discontinua).
+
+**User Flow 1. User goal:** acompañar una crisis con el Modo SOS y dejar el episodio registrado.
+
+![User Flow 1](images/Chapter-IV/userflows/uf1-modo-sos.svg)
+
+En la ruta esperada el cuidador activa el Modo SOS, sigue la guía y revisa el resumen. Si es una emergencia médica se indica llamar al servicio local; si no completa la guía, el episodio se finaliza de forma anticipada y también se registra.
+
+**User Flow 2. User goal:** recuperar la calma con un estímulo.
+
+![User Flow 2](images/Chapter-IV/userflows/uf2-autorregulacion.svg)
+
+El usuario elige un estímulo, lo usa y termina con el temporizador. Como alternativas activa la baja estimulación o continúa sin temporizador.
+
+**User Flow 3. User goal:** comunicar una necesidad sin depender del habla.
+
+![User Flow 3](images/Chapter-IV/userflows/uf3-comunicacion.svg)
+
+El usuario selecciona un pictograma, el cuidador ve el aviso y lo confirma. Si no confirma, revisa el tablero; si el usuario no encuentra el pictograma, el cuidador configura el tablero.
+
+**User Flow 4. User goal:** crear y mantener el perfil del usuario.
+
+![User Flow 4](images/Chapter-IV/userflows/uf4-perfil.svg)
+
+El cuidador registra los datos, las sensibilidades y los cuidadores. Si faltan campos obligatorios, corrige el paso correspondiente.
+
+**User Flow 5. User goal:** revisar los episodios y compartir un reporte con la red de apoyo.
+
+![User Flow 5](images/Chapter-IV/userflows/uf5-seguimiento.svg)
+
+Desde Inicio el cuidador abre la Red de apoyo y crea y comparte un reporte. Si no hay episodios, la vista invita a usar el Modo SOS. Este flujo usa las vistas implementadas.
+
 ## 4.5. Web Applications Prototyping.
 
 Los prototipos de la Web Application simulan la interacción y la navegación de los User Flows de la sección 4.4.4, con las mismas pantallas de los mock-ups de la sección 4.4.3. Los criterios de interacción que guían el prototipo se derivan de la Arquitectura de Información (sección 4.2): la barra lateral persistente mantiene visible el acceso directo al Modo SOS (sistema de navegación global); el Modo SOS usa una navegación lineal guiada de Siguiente y Atrás; la galería de estímulos y el tablero CAA usan selección directa dentro de una cuadrícula, con retroalimentación inmediata mediante un aviso confirmatorio; y las vistas de mayor profundidad usan migas de pan para volver al nivel anterior. Estas decisiones buscan que el usuario alcance la ayuda inmediata en el menor número de acciones posible, incluso durante una crisis.
@@ -1189,10 +1259,12 @@ El siguiente video muestra y explica los principales flujos de interacción cubi
 El prototipo Mobile parte de las mismas decisiones de interacción y navegación del prototipo Desktop, aplicadas al Landing Page en una pantalla estrecha.
 
 <p align="center">
-  <img src="images/Chapter-IV/landing-mobile-implementation-375.png" alt="Captura del Landing Page publicado a 375 píxeles de ancho" width="360">
+  <img src="images/Chapter-IV/prototype-mobile-video.png" alt="Cuadro del video del prototipo móvil" width="800">
 </p>
 
-*Captura del Landing Page publicado (28/11/2026); la imagen del prototipo móvil no está en el repositorio.*
+*Cuadro del video del prototipo móvil (grabado el 19/09/2026), con el Landing Page en una pantalla estrecha.*
+
+<p align="center"><img src="images/Chapter-IV/mobile/web-mockup-1.png" alt="Vistas móviles de la Web Application implementada, como referencia del recorrido del prototipo." width="800"><br><sub>Vistas móviles de la Web Application implementada, como referencia del recorrido del prototipo.</sub></p>
 
 **Video del prototipo Mobile:** https://tinyurl.com/23solcwj
 
@@ -1314,6 +1386,14 @@ Los contextos se comunican mediante eventos de dominio y consultas al perfil del
 
 ---
 
+#### Acceso (IAM) y Rutina Visual
+
+Contextos incorporados en el Sprint 3. Sus tableros recogen los comandos, el Aggregate, los eventos del dominio y las consultas implementadas.
+
+![Event Storming de IAM](images/Chapter-IV/event-storming/dles-iam.svg)
+
+![Event Storming de Rutina Visual](images/Chapter-IV/event-storming/dles-routine.svg)
+
 ### 4.6.2. Software Architecture Context Diagram
 
 El diagrama de contexto muestra a NUBI como un solo sistema, rodeado de las personas que lo usan y de los sistemas externos con los que se comunica.
@@ -1360,6 +1440,12 @@ Cada componente corresponde a uno de los cinco Bounded Contexts del Design-Level
 
 La Web Application tiene un módulo por Bounded Context, de modo que el frontend refleja la estructura del backend. **Navegación** implementa la barra superior y las migas de pan de las Web Style Guidelines (4.1.2) y muestra el espacio del usuario autista o del cuidador según su rol. **Modo offline** mantiene la guía SOS y los recursos de calma disponibles sin conexión, y **Cliente HTTP** centraliza las llamadas al API agregando el token JWT. Los módulos de Comunicación Asistida y Autorregulación usan la síntesis de voz y el reproductor de audio del dispositivo, identificados en el Big Picture Event Storming.
 
+
+#### Componentes de IAM y Rutina Visual
+
+Estos componentes forman parte del contenedor RESTful API: Autenticación registra e inicia la sesión de las cuentas, y Rutina Visual administra los pasos del día de cada perfil.
+
+![Component Diagram de IAM y Rutina Visual](images/Chapter-IV/c4/components-iam-routine.svg)
 
 ## 4.7. Software Object-Oriented Design.
 
@@ -1576,9 +1662,41 @@ Los diagramas anteriores corresponden al diseño. Los 15 siguientes dividen el m
   <a href="images/Chapter-IV/class-diagrams/aggregates/visualroutine-RoutineStep.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/visualroutine-RoutineStep.svg" alt="Diagrama de clases del Aggregate RoutineStep" width="100%"></a><br><sub>Aggregate RoutineStep (Rutina Visual).</sub>
 </p>
 
+#### Class Diagrams de la Frontend Web Application
+
+Un diagrama por Bounded Context, generado el 01/12/2026 desde el código publicado (commit [158f234](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/158f234)). Muestran las interfaces y tipos del dominio, las clases de aplicación e infraestructura, su visibilidad (+ público, - privado) y sus relaciones.
+
+##### Frontend: Acceso (IAM)
+
+![Class Diagram del frontend: Acceso (IAM)](images/Chapter-IV/class-diagrams/frontend/fe-iam.svg)
+
+##### Frontend: Perfil y Personalización
+
+![Class Diagram del frontend: Perfil y Personalización](images/Chapter-IV/class-diagrams/frontend/fe-profile.svg)
+
+##### Frontend: Gestión de Crisis (Modo SOS)
+
+![Class Diagram del frontend: Gestión de Crisis (Modo SOS)](images/Chapter-IV/class-diagrams/frontend/fe-crisis.svg)
+
+##### Frontend: Autorregulación
+
+![Class Diagram del frontend: Autorregulación](images/Chapter-IV/class-diagrams/frontend/fe-self-regulation.svg)
+
+##### Frontend: Comunicación Asistida (CAA)
+
+![Class Diagram del frontend: Comunicación Asistida (CAA)](images/Chapter-IV/class-diagrams/frontend/fe-communication.svg)
+
+##### Frontend: Red de Apoyo y Seguimiento
+
+![Class Diagram del frontend: Red de Apoyo y Seguimiento](images/Chapter-IV/class-diagrams/frontend/fe-support-network.svg)
+
+##### Frontend: Rutina Visual
+
+![Class Diagram del frontend: Rutina Visual](images/Chapter-IV/class-diagrams/frontend/fe-routine.svg)
+
 ## 4.8. Database Design.
 
-En esta sección se presenta el diseño de la base de datos relacional de NUBI, implementada en PostgreSQL y mapeada desde el API mediante Spring Data JPA. Las decisiones principales son las siguientes:
+En esta sección se presenta el diseño de la base de datos relacional de NUBI, mapeada desde el API mediante Spring Data JPA, que se ejecuta en MySQL en local y en H2 en memoria en el despliegue. Las decisiones principales son las siguientes:
 
 - **Un esquema por Bounded Context:** los esquemas `profile`, `crisis`, `regulation`, `communication` y `support` reflejan la separación del monolito modular y se declaran en cada entidad con `@Table(schema = "...")`.
 - **Referencias entre contextos sin clave foránea:** una columna que apunta a otro contexto (por ejemplo, `profile_id` en el esquema `crisis`) es un identificador lógico y no tiene *constraint* de clave foránea, de modo que un contexto pueda evolucionar sin depender del esquema de otro. La integridad se garantiza mediante `ProfileContextFacade` y los eventos de dominio. Estas columnas se identifican con la anotación `logical ref` en los diagramas.
@@ -1594,6 +1712,40 @@ En esta sección se presenta el diseño de la base de datos relacional de NUBI, 
 A continuación se presenta el Database Diagram de NUBI, con las tablas de todos los Bounded Contexts, y luego se explica cómo se gestiona cada tabla dentro de su contexto: qué información guarda, con qué otras tablas se relaciona y qué reglas de integridad (*constraints*) aplica. Las líneas punteadas y las columnas marcadas como `logical ref` referencian a otro contexto sin clave foránea.
 
 ![DatabaseDiagram.png](images/Chapter-IV/DatabaseDiagram.png)
+
+#### Database Diagram por Bounded Context
+
+Diagramas generados el 01/12/2026 a partir del esquema que crea la versión publicada de los Web Services. PK es la clave primaria, FK una clave foránea y «ref» un identificador lógico sin constraint.
+
+**Acceso (IAM)**
+
+![Database Diagram: Acceso (IAM)](images/Chapter-IV/database/db-iam.svg)
+
+**Perfil y Personalización**
+
+![Database Diagram: Perfil y Personalización](images/Chapter-IV/database/db-profile.svg)
+
+**Gestión de Crisis (Modo SOS)**
+
+![Database Diagram: Gestión de Crisis (Modo SOS)](images/Chapter-IV/database/db-crisis.svg)
+
+**Autorregulación**
+
+![Database Diagram: Autorregulación](images/Chapter-IV/database/db-regulation.svg)
+
+**Comunicación Asistida (CAA)**
+
+![Database Diagram: Comunicación Asistida (CAA)](images/Chapter-IV/database/db-communication.svg)
+
+**Red de Apoyo y Seguimiento**
+
+![Database Diagram: Red de Apoyo y Seguimiento](images/Chapter-IV/database/db-support.svg)
+
+**Rutina Visual**
+
+![Database Diagram: Rutina Visual](images/Chapter-IV/database/db-routine.svg)
+
+El diagrama general y las descripciones siguientes corresponden al diseño; los diagramas anteriores muestran las tablas implementadas.
 
 #### Esquema profile: Perfil y Personalización
 
