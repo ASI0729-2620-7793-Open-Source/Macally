@@ -115,37 +115,3 @@ El equipo de Macally está formado por cinco estudiantes que desarrollan Nubi, u
 
 En esta versión no se observan las escenas de trabajo ni la retrospectiva del grupo. **Versión en YouTube.** El video «About the team» está publicado en YouTube (https://youtu.be/dgvrsCgmUmw, canal Deiko138, 720p, duración 6:51, revisado el 01/12/2026 con fotogramas y sin audio). Sus secuencias coinciden con las de la tabla anterior: portada y cinco testimonios, sin escenas de trabajo ni retrospectiva. El Landing Page reproduce un archivo `videos/About the team.mp4`, no la versión de YouTube.
 
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · Video About-the-Team**
-
-- Incluir las escenas de sesiones de trabajo y la retrospectiva del grupo (el Anexo C pide 5 minutos de retrospectiva y 1 por testimonio).
-- Rotular los testimonios de los cinco integrantes con su nombre.
-- Unificar la versión de Stream (8:51) con la de YouTube (6:51) y registrar el título `upc-pre-202620-1asi0729-7793-macally-about-the-team-sprint-4`.
-- Incrustar la versión de YouTube en el Landing Page.
-
-</div>
-
-**Retrospectiva del equipo.** Resumen de la retrospectiva del Sprint 3.
-
-- **Qué funcionó:**
-  - Repartir el trabajo por Bounded Context, con cada integrante en su propia rama, permitió implementar los Web Services entre el 4 y el 14 de noviembre de 2026.
-  - Integrar con GitFlow y publicar versiones etiquetadas (`v1.0.0` a `v1.2.0`) dejó los servicios y la aplicación desplegados y verificables.
-  - La documentación con OpenAPI (92 operaciones en 16 etiquetas) y las pruebas automáticas facilitaron revisar el trabajo de los demás.
-  - Las entrevistas de validación con seis participantes de los dos segmentos dieron hallazgos concretos de usabilidad, que se registraron con su severidad.
-**Problemas y decisiones del Sprint 3.**
-
-| Problema observado | Decisión del equipo para el siguiente Sprint | Evidencia de cumplimiento |
-|---|---|---|
-| La Frontend Web Application quedó en una persona y en dos días | Asignar cada tarea al inicio y que su responsable haga el commit | Pendiente |
-| Ramas con commits concentrados en un día | Revisar el avance a mitad del Sprint e integrar cada rama al terminarla | Pendiente |
-| Tareas del Landing Page sin cerrar (T-04, T-76, T-77) | Integrar por Pull Request y desplegar antes del cierre | [Pull Request #1 del Landing Page](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/pull/1) integrado y publicado el 27/11/2026: T-04 y T-77 cerradas; T-76 cerrada el 28/11/2026 |
-| Datos en memoria en el despliegue | Usar una base MySQL persistente | Pendiente |
-
-- **Qué mejorar:** la comunicación dentro del equipo. La Frontend Web Application quedó en una sola persona y en dos días, varias ramas concentraron sus commits en un solo día y las tareas del Landing Page quedaron sin cerrar. Para el siguiente Sprint el equipo acuerda al inicio quién hace cada tarea, revisa el avance a mitad del Sprint e integra cada rama al terminarla.
-- **Aprendizajes del equipo:**
-  - Organizar un servicio en capas (dominio, aplicación, infraestructura e interfaces) con Spring Boot y JPA, separando el dominio de la persistencia.
-  - Diseñar rutas REST con sustantivos y cambiar estados con `PATCH`.
-  - Desplegar los servicios en Render y la aplicación en Firebase Hosting, y reconocer los límites del plan gratuito (arranque lento y datos en memoria).
-  - Validar con usuarios reales: observar sin ayudar, registrar lo que ocurre y clasificar los problemas por severidad. Para personas autistas y sus padres pesan mucho el lenguaje claro y la baja carga sensorial.
-  - Coordinar a cinco integrantes con GitFlow y Conventional Commits.

@@ -3889,14 +3889,3 @@ La versión final del video About-the-Product se publicó en YouTube. Se revisó
 | 3:04 | Planes Standard, Premium e Instituciones |
 | 3:10 | Cierre con el logo de Nubi |
 
-<p align="center"><img src="images/Chapter-V/about-the-product-sprint-4.png" alt="Captura del video About-the-Product final en YouTube (0:15)." width="800"><br><sub>Captura del video About-the-Product final en YouTube (0:15).</sub></p>
-
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · 5.4 Video About-the-Product**
-
-- Incrustar la versión final de YouTube en el Landing Page: hoy se reproduce la versión de 4:16 con la interfaz del Sprint 2.
-- El primer testimonio está rotulado con un nombre que no figura entre los participantes de la sección 5.3.2; el enunciado pide al menos un testimonio de quien participó en las entrevistas de validación.
-- Dura 3:14; el Anexo C indica de 1 a 3 minutos.
-
-</div>
