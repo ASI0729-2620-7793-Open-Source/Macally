@@ -113,7 +113,18 @@ El equipo de Macally está formado por cinco estudiantes que desarrollan Nubi, u
 | 00:04:20 | Testimonio 4: Yngrid Ruiz (nombre rotulado en el video) |
 | 00:05:57 | Testimonio 5 |
 
-En esta versión no se observan las escenas de trabajo ni la retrospectiva del grupo. **Queda pendiente** rotular los testimonios, unificar la versión de Stream con la del Landing Page y publicar el video en YouTube.
+En esta versión no se observan las escenas de trabajo ni la retrospectiva del grupo. **Versión en YouTube.** El video «About the team» está publicado en YouTube (https://youtu.be/dgvrsCgmUmw, canal Deiko138, 720p, duración 6:51, revisado el 01/12/2026 con fotogramas y sin audio). Sus secuencias coinciden con las de la tabla anterior: portada y cinco testimonios, sin escenas de trabajo ni retrospectiva. El Landing Page reproduce un archivo `videos/About the team.mp4`, no la versión de YouTube.
+
+<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
+
+**🟩 FALTA · Video About-the-Team**
+
+- Incluir las escenas de sesiones de trabajo y la retrospectiva del grupo (el Anexo C pide 5 minutos de retrospectiva y 1 por testimonio).
+- Rotular los testimonios de los cinco integrantes con su nombre.
+- Unificar la versión de Stream (8:51) con la de YouTube (6:51) y registrar el título `upc-pre-202620-1asi0729-7793-macally-about-the-team-sprint-4`.
+- Incrustar la versión de YouTube en el Landing Page.
+
+</div>
 
 **Retrospectiva del equipo.** Resumen de la retrospectiva del Sprint 3.
 
