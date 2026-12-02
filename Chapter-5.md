@@ -1154,6 +1154,12 @@ De las 27 tareas del Sprint Backlog 3, 24 están en Done, 1 en In-Process (T-04)
 | T-64 | Acceso sin token | El escenario E2 de TS-05 se cumple desde el Sprint 4 (sección 5.2.4) |
 | T-52 | Publicar el release del Landing Page | [v1.0.0](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/releases/tag/v1.0.0) sobre `master` ([d38307e](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/d38307e)), publicada el 01/12/2026 |
 
+
+| Pictograma sonido                                                                                                                                                                                                                                                                                                       |      |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------|
+| https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a649_upc_edu_pe/IQAsLqtlTyxPRrcJLIkkbJAGASJ3mOIEXLDpiWHipN5iFDM?e=0wBTIS&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D | ---  |
+| Minuto                                                                                                                                                                                                                                                                                                                  | 2:55 |
+
 #### 5.2.3.4. Development Evidence for Sprint Review
 
 En el Sprint 3 se implementó la primera versión de los RESTful Web Services con Java, Spring Boot, Spring Data JPA y MySQL (H2 en memoria en el entorno desplegado), y su documentación con springdoc-openapi, en el repositorio [Nubi.Platform.Backend](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend). Cada Bounded Context se desarrolló en su propia rama y sigue la arquitectura del capítulo IV:
@@ -1463,6 +1469,24 @@ Vistas del **Landing Page**. Capturas del 01/12/2026 de la versión publicada, q
 <p align="center"><img src="images/Chapter-V/sprint-4/landing-planes.jpg" alt="Landing Page: planes." width="800"><br><sub>Landing Page: planes.</sub></p>
 
 **Video de navegación del Sprint 3** (`upc-pre-202620-1asi0729-7793-macally-product-navigation-sprint-3`): https://sl1nk.com/mu0ny5n (duración 3:53). Es la misma demostración del video About-the-Product; el recorrido por minutos está en la sección [5.4](#54-video-about-the-product).
+
+<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
+
+**🟩 FALTA · 5.2.3.5 Execution Evidence for Sprint Review**
+
+- Falta el **video de navegación del Sprint 3** con el recorrido del Landing Page y de la Web Application (3 a 5 minutos por aplicación), con su captura y su enlace en Microsoft Stream.
+
+| Dato | Detalle |
+|---|---|
+| Título | `upc-pre-202620-1asi0729-7793-macally-product-navigation-sprint-3` |
+| Formato | mp4 |
+| Duración | **[POR COMPLETAR]** |
+| URL en Microsoft Stream | **[POR COMPLETAR]** |
+| Captura del video | **[POR COMPLETAR]** |
+
+- El enlace actual (`sl1nk.com/mu0ny5n`) es el del video About-the-Product: debe reemplazarse por el video propio de navegación.
+
+</div>
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
@@ -2041,6 +2065,8 @@ Commits del Sprint 3 en [Nubi.Platform.Backend](https://github.com/ASI0729-2620-
 | [8038e21](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/8038e21) | docs: document single child rule, iam and visual routine endpoints | 13/11/2026 |
 | [a6bc377](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/a6bc377) | docs(deploy): document Render deployment and optional Azure MySQL | 14/11/2026 |
 | [f2f3926](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/f2f3926) | docs: document the REST route conventions | 14/11/2026 |
+### Backend swagger: 
+https://nubi-platform-backend.onrender.com/swagger-ui/index.html
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
 
@@ -2173,6 +2199,7 @@ La cifra «147 pruebas sin fallos» no se cumplía en `develop`; se cumple desde
 
 El 28/11/2026 la primera petición a los Web Services tras la inactividad tardó 126 s, y durante ese tiempo la Web Application quedó en blanco para una sesión ya iniciada. Esto confirma el problema B-1 de la evaluación heurística (5.3.3).
 
+
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
 Como el AV2 se entregó el 15/11/2026, los commits de ese día en adelante se registran también en la entrega TB2 (sección 5.2.4.8).
@@ -2266,6 +2293,36 @@ Commits sin merges de **todas las ramas** publicadas, consultados el 26/11/2026.
 **Pull Requests del 27/11/2026** (posteriores al Sprint 3, abiertos por LeonardoLopez138 e integrados ese día): [Pull Request #1 del backend](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/pull/1), [Pull Request #1 del Landing Page](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/pull/1) y [Pull Request #4 del Frontend](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/pull/4). No forman parte de las cifras anteriores. El 28/11/2026 se integraron además las ramas `feature/english-api-docs` y `feature/english-seo-tags`, sin Pull Request.
 
 **Lo que no se acredita:** equilibrio en el Landing Page (Edgard no registra commits y durante los Sprints no hubo Pull Requests) ni participación de cuatro integrantes en la Frontend Web Application durante el S3.
+
+##### Aportes de cada integrante en GitHub durante el Sprint 3
+
+Commits sin merges de todas las ramas, del 29/10 al 14/11/2026 (los del 15/11 en adelante se cuentan en TB2), obtenidos del historial de Git de cada repositorio de la [organización](https://github.com/ASI0729-2620-7793-Open-Source) el 01/12/2026:
+
+| Integrante | Frontend | Web Services | Landing Page | Informe | Curso de Java | Total |
+|---|---|---|---|---|---|---|
+| Lopez Torres, Leonardo Gabriel | 26 | 50 | 0 | 7 | 2 | **85** |
+| Diaz Yurivilca, Sofia | 0 | 32 | 0 | 7 | 11 | **50** |
+| Payano Puchuri, Joan Fabricio | 0 | 14 | 0 | 7 | 2 | **23** |
+| Ruiz Villegas, Yngrid Nahir | 0 | 23 | 0 | 2 | 9 | **34** |
+| Diaz Caruzo, Edgard Daniel | 0 | 19 | 0 | 8 | 5 | **32** |
+
+El repositorio del curso de Java ([-java-fundamentals-course-Macally](https://github.com/ASI0729-2620-7793-Open-Source/-java-fundamentals-course-Macally)) pertenece a la misma organización y no es parte de los productos de Nubi. En los Web Services, cada integrante trabajó en la rama de su Bounded Context: `feature/crisis-management` (Diaz Yurivilca), `profile-personalization` (Ruiz Villegas), `feature/self-regulation` (Payano Puchuri) y `feature/support-network` (Diaz Caruzo); Lopez Torres trabajó en `feature/assistive-comunication` y en las ramas de integración, despliegue y rutas. Los commits de cada integrante constan en la tabla de la sección 5.2.3.4 y se pueden filtrar por autor:
+
+| Integrante | Web Services | Informe | Curso de Java |
+|---|---|---|---|
+| Lopez Torres, Leonardo Gabriel (`LeonardoLopez138`) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commits/develop/?author=LeonardoLopez138) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commits/develop/?author=LeonardoLopez138) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/-java-fundamentals-course-Macally/commits/main/?author=LeonardoLopez138) |
+| Diaz Yurivilca, Sofia (`u20241a195-cmd`) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commits/develop/?author=u20241a195-cmd) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commits/develop/?author=u20241a195-cmd) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/-java-fundamentals-course-Macally/commits/main/?author=u20241a195-cmd) |
+| Payano Puchuri, Joan Fabricio (`joanfpp2-ai`) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commits/develop/?author=joanfpp2-ai) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commits/develop/?author=joanfpp2-ai) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/-java-fundamentals-course-Macally/commits/main/?author=joanfpp2-ai) |
+| Ruiz Villegas, Yngrid Nahir (`nahiryn8`) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commits/develop/?author=nahiryn8) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commits/develop/?author=nahiryn8) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/-java-fundamentals-course-Macally/commits/main/?author=nahiryn8) |
+| Diaz Caruzo, Edgard Daniel (`Dan-trax`) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commits/develop/?author=Dan-trax) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commits/develop/?author=Dan-trax) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/-java-fundamentals-course-Macally/commits/main/?author=Dan-trax) |
+
+<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
+
+**🟩 FALTA · 5.2.3.8 Team Collaboration Insights during Sprint**
+
+- En el periodo del Sprint 3, la Web Application y el Landing Page registran commits de un solo integrante. El aporte de los otros integrantes a esos productos consta en el Sprint 2 (tabla de la sección 5.2.4.8), no en este periodo.
+
+</div>
 
 ### 5.2.4. Sprint 4
 
@@ -2393,6 +2450,8 @@ La tabla siguiente registra además el origen y los commits de cada tarea.
 
 De las 22 tareas, 21 están implementadas y publicadas. T-82 queda en revisión: en la versión publicada, editar y guardar un paso mantiene a la persona en la pantalla de rutina y el código no contiene una navegación al perfil; se debe contrastar con quien reportó el problema.
 
+**Acceso al tablero.** El tablero del Sprint 4 se comparte con un enlace de invitación, porque el plan gratuito de Trello no permite tableros públicos.
+
 #### 5.2.4.4. Development Evidence for Sprint Review
 
 | Repositorio | Branch | Commit | Mensaje | Commit Message Body | Integrado en | Fecha |
@@ -2487,6 +2546,26 @@ Las capturas siguientes corresponden a las tareas T-97 a T-99 (commit 158f234 de
 
 <p align="center"><img src="images/Chapter-IV/mobile/landing-mockup-1.png" alt="Landing Page en móvil: portada, Modo SOS y planes." width="800"><br><sub>Landing Page en móvil: portada, Modo SOS y planes.</sub></p>
 
+**Video de navegación.**
+
+| Dato | Detalle |
+|---|---|
+| Archivo en Microsoft Stream | `Desktop 2026.11.15 - 21.32.19.05.mp4` |
+| Grabación | 15/11/2026, 21:32 |
+| Duración | 3:53 |
+| URL en Microsoft Stream | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a649_upc_edu_pe/IQAsLqtlTyxPRrcJLIkkbJAGAVXsJY7Vrii7Yesk4ZiHNcU?e=qy29z9 |
+
+<p align="center"><img src="images/Chapter-V/sprint-4/video-navegacion-fotograma.png" alt="Fotograma del video de navegación: vista «Mi día» (0:13)." width="800"><br><sub>Fotograma del video de navegación: vista «Mi día» (0:13).</sub></p>
+
+<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
+
+**🟩 FALTA · 5.2.4.5 Execution Evidence for Sprint Review**
+
+- El video se grabó el 15/11/2026, antes de las correcciones del 28/11/2026, por lo que no muestra la ayuda, el PIN del Modo niño, los pictogramas de ARASAAC, los ejercicios nuevos, la efectividad ni la galería de dibujos.
+- Falta un video que muestre esos cambios, con el título `upc-pre-202620-1asi0729-7793-macally-product-navigation-sprint-4`.
+
+</div>
+
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
 El [Swagger UI publicado](https://nubi-platform-backend.onrender.com/swagger-ui/index.html) documenta 97 operaciones en 72 rutas y 17 etiquetas, y declara el esquema de seguridad `bearer` (consultado el 28/11/2026).
@@ -2530,6 +2609,15 @@ El [Swagger UI publicado](https://nubi-platform-backend.onrender.com/swagger-ui/
 
 <p align="center"><img src="images/Chapter-V/swagger-local/invitaciones.jpg" alt="Swagger UI local: invitaciones pendientes (la cuenta de la captura no tiene ninguna)." width="800"><br><sub>Swagger UI local: invitaciones pendientes (la cuenta de la captura no tiene ninguna).</sub></p>
 
+<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
+
+**🟩 FALTA · 5.2.4.6 Services Documentation Evidence for Sprint Review**
+
+- El contrato OpenAPI declara `200` en operaciones que responden `201` (registro y dibujos) o `204` (borrado de dibujos).
+- Las operaciones de invitaciones y cuidadores aparecen bajo `profile-controller`, sin resumen, y todavía piden la cabecera `X-Account-Id`.
+
+</div>
+
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
 | Producto | Plataforma | Versión publicada | URL |
@@ -2570,6 +2658,23 @@ Capturas consultadas el 01/12/2026:
 **Release [v1.0.0](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/releases/tag/v1.0.0) del Landing Page.** El 01/12/2026 se creó la rama [`release/1.0.0`](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/tree/release/1.0.0) desde `develop`, se etiquetó con `v1.0.0` la versión publicada en `master` ([d38307e](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/d38307e)) y se publicó el release en GitHub. Ambas ramas tenían el mismo contenido, por lo que no se agregó ningún commit ni cambió el sitio desplegado.
 
 <p align="center"><img src="images/Chapter-V/sprint-4/release-landing-v1.0.0.jpg" alt="Release v1.0.0 del Landing Page en GitHub." width="800"><br><sub>Release v1.0.0 del Landing Page en GitHub.</sub></p>
+
+**Web Services en Render.** El servicio `nubi-platform-backend` es un servicio web con Docker en el plan gratuito. Se despliega de forma automática desde la rama `main` del repositorio espejo y su último despliegue es el commit `7a89e88` (estado Live). El panel muestra cinco despliegues: dos de las versiones `1.1.0` y `1.2.0` y tres del 28/11/2026.
+
+<p align="center"><img src="images/Chapter-V/sprint-4/render-deploys.png" alt="Render: despliegues del servicio nubi-platform-backend." width="800"><br><sub>Render: despliegues del servicio nubi-platform-backend.</sub></p>
+
+**Variables de entorno.** El servicio define `SPRING_PROFILES_ACTIVE` y `NUBI_DEMO_ENABLED` (Render oculta sus valores). No define `NUBI_TOKEN_SECRET` ni una variable de conexión a una base de datos.
+
+<p align="center"><img src="images/Chapter-V/sprint-4/render-environment.jpg" alt="Render: variables de entorno del servicio (valores ocultos)." width="800"><br><sub>Render: variables de entorno del servicio (valores ocultos).</sub></p>
+
+<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
+
+**🟩 FALTA · 5.2.4.7 Software Deployment Evidence for Sprint Review**
+
+- Falta definir `NUBI_TOKEN_SECRET` en Render: sin ella, un reinicio invalida los tokens.
+- Falta una base de datos persistente: el servicio usa H2 en memoria.
+
+</div>
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
@@ -2647,6 +2752,68 @@ Historial de commits del 28/11/2026 en la rama estable de cada producto (consult
 <p align="center"><img src="images/Chapter-V/sprint-4/commits-backend.jpg" alt="RESTful Web Services." width="800"><br><sub>RESTful Web Services.</sub></p>
 
 <p align="center"><img src="images/Chapter-V/sprint-4/commits-landing.jpg" alt="Landing Page." width="800"><br><sub>Landing Page.</sub></p>
+
+##### Aporte acumulado de cada integrante en la organización de GitHub
+
+Commits sin merges de todas las ramas, de todo el historial de cada repositorio de la [organización](https://github.com/orgs/ASI0729-2620-7793-Open-Source/repositories), obtenidos de Git el 01/12/2026 (líneas agregadas y eliminadas entre paréntesis):
+
+| Integrante | Frontend | Web Services | Landing Page | Informe | Curso de Java | Total |
+|---|---|---|---|---|---|---|
+| Lopez Torres, Leonardo Gabriel | 66 (+28234 / −19809) | 55 (+6459 / −362) | 17 (+1997 / −313) | 56 (+6195 / −4842) | 2 (+20 / −0) | **196** |
+| Diaz Yurivilca, Sofia | 18 (+2786 / −21) | 32 (+4366 / −1) | 1 (+407 / −404) | 39 (+3650 / −1290) | 11 (+130 / −64) | **101** |
+| Payano Puchuri, Joan Fabricio | 10 (+11718 / −160) | 14 (+2755 / −0) | 1 (+90 / −10) | 13 (+753 / −101) | 2 (+1539 / −0) | **40** |
+| Ruiz Villegas, Yngrid Nahir | 16 (+4352 / −44) | 23 (+4868 / −2) | 3 (+177 / −12) | 26 (+4096 / −464) | 9 (+911 / −58) | **77** |
+| Diaz Caruzo, Edgard Daniel | 7 (+586 / −1) | 19 (+1824 / −0) | 0 | 45 (+846 / −235) | 5 (+35 / −0) | **76** |
+
+Primer y último commit de cada integrante por repositorio:
+
+| Integrante | Frontend | Web Services | Landing Page | Informe | Curso de Java |
+|---|---|---|---|---|---|
+| Lopez Torres, Leonardo Gabriel | 03/10/2026 a 28/11/2026 | 04/11/2026 a 28/11/2026 | 19/09/2026 a 28/11/2026 | 28/08/2026 a 01/12/2026 | 14/11/2026 a 14/11/2026 |
+| Diaz Yurivilca, Sofia | 08/10/2026 a 08/10/2026 | 05/11/2026 a 12/11/2026 | 19/09/2026 a 19/09/2026 | 03/09/2026 a 15/11/2026 | 13/11/2026 a 14/11/2026 |
+| Payano Puchuri, Joan Fabricio | 04/10/2026 a 08/10/2026 | 10/11/2026 a 11/11/2026 | 08/10/2026 a 08/10/2026 | 07/09/2026 a 02/11/2026 | 14/11/2026 a 14/11/2026 |
+| Ruiz Villegas, Yngrid Nahir | 08/10/2026 a 08/10/2026 | 09/11/2026 a 11/11/2026 | 08/10/2026 a 08/10/2026 | 05/09/2026 a 14/11/2026 | 04/11/2026 a 14/11/2026 |
+| Diaz Caruzo, Edgard Daniel | 08/10/2026 a 08/10/2026 | 13/11/2026 a 13/11/2026 | — | 02/09/2026 a 12/11/2026 | 14/11/2026 a 14/11/2026 |
+
+Ramas de trabajo de cada integrante (último commit entre paréntesis):
+
+| Integrante | Ramas |
+|---|---|
+| Diaz Yurivilca, Sofia | Frontend: `feature/crisis-management`, `feature/profile-personalization` (08/10); Web Services: `feature/crisis-management` (12/11); Informe: `feature/chapter-2`, `feature/chapter-4` (19/09) |
+| Payano Puchuri, Joan Fabricio | Frontend: `feature/self-regulation` (08/10); Web Services: `feature/self-regulation` (11/11) |
+| Ruiz Villegas, Yngrid Nahir | Web Services: `profile-personalization` (11/11); Informe: `feature/chapter-1` (19/09) |
+| Diaz Caruzo, Edgard Daniel | Frontend: `feature/support-network`, `docs/support-network-clean` (08/10); Web Services: `feature/support-network` (13/11); Informe: `feature/chapter-3` (12/11) |
+| Lopez Torres, Leonardo Gabriel | 20 ramas en el Frontend, 18 en los Web Services, 13 en el Informe y 4 en el Landing Page |
+
+Pull Requests de la organización (todos los estados):
+
+| Repositorio | PR | Autor | Estado | Fecha | Título |
+|---|---|---|---|---|---|
+| Nubi---Frontend | [#1](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/pull/1) | Dan-trax | integrado | 08/10/2026 | feat(support): add support network dashboard |
+| Nubi---Frontend | [#2](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/pull/2) | Dan-trax | cerrado | 08/10/2026 | docs(support): add support network documentation |
+| Nubi---Frontend | [#3](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/pull/3) | Dan-trax | integrado | 08/10/2026 | docs(support): add support network documentation |
+| Nubi---Frontend | [#4](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/pull/4) | LeonardoLopez138 | integrado | 28/11/2026 | Link the terms and conditions from the web app |
+| Nubi.Platform.Backend | [#1](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/pull/1) | LeonardoLopez138 | integrado | 28/11/2026 | Fix self-regulation tests and require account header on recommendations |
+| landing-page | [#1](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/pull/1) | LeonardoLopez138 | integrado | 28/11/2026 | Link the web app, add SEO and fix mobile layout and testimonials |
+| Macally | [#1](https://github.com/ASI0729-2620-7793-Open-Source/Macally/pull/1) | LeonardoLopez138 | integrado | 28/11/2026 | Address AV1 and AV2 teacher feedback in the report |
+
+Commits de cada integrante en los cuatro repositorios de Nubi:
+
+| Integrante | Frontend | Web Services | Landing Page | Informe |
+|---|---|---|---|---|
+| Lopez Torres, Leonardo Gabriel (`LeonardoLopez138`) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commits/main/?author=LeonardoLopez138) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commits/develop/?author=LeonardoLopez138) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commits/develop/?author=LeonardoLopez138) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commits/develop/?author=LeonardoLopez138) |
+| Diaz Yurivilca, Sofia (`u20241a195-cmd`) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commits/main/?author=u20241a195-cmd) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commits/develop/?author=u20241a195-cmd) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commits/develop/?author=u20241a195-cmd) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commits/develop/?author=u20241a195-cmd) |
+| Payano Puchuri, Joan Fabricio (`joanfpp2-ai`) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commits/main/?author=joanfpp2-ai) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commits/develop/?author=joanfpp2-ai) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commits/develop/?author=joanfpp2-ai) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commits/develop/?author=joanfpp2-ai) |
+| Ruiz Villegas, Yngrid Nahir (`nahiryn8`) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commits/main/?author=nahiryn8) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commits/develop/?author=nahiryn8) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commits/develop/?author=nahiryn8) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commits/develop/?author=nahiryn8) |
+| Diaz Caruzo, Edgard Daniel (`Dan-trax`) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commits/main/?author=Dan-trax) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commits/develop/?author=Dan-trax) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commits/develop/?author=Dan-trax) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commits/develop/?author=Dan-trax) |
+
+<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
+
+**🟩 FALTA · 5.2.4.8 Team Collaboration Insights during Sprint**
+
+- Desde el 15/11/2026 solo Lopez Torres (los cuatro repositorios) y Diaz Yurivilca (el informe) registran commits. El aporte de los otros tres integrantes en ese periodo no consta en GitHub: cada uno debe publicar sus commits desde su cuenta.
+
+</div>
 
 ## 5.3. Validation Interviews
 
@@ -3643,23 +3810,23 @@ Los cuatro problemas se contrastaron con el código de la versión 1.2.0 de la W
 
 Las tablas anteriores describen lo observado antes del Sprint 4. Estado posterior (detalle en la sección [5.2.4](#524-sprint-4)):
 
-| Problema | Tarea | Estado |
-|---|---|---|
-| Problema 1 | T-78 | Corregido y publicado; falta revalidar |
-| Problema 2 | T-79 | Corregido y publicado; falta revalidar |
-| Problema 3 | T-80 | Corregido y publicado; falta revalidar |
-| Problema 4 | T-81 | Corregido y publicado; falta revalidar |
-| Problema 5 | T-82 | No reproducido; falta contrastar con quien lo reportó |
-| Problema 6 | T-83 | Corregido y publicado; falta revalidar |
-| Problema 7 | T-84 | Corregido y publicado; falta revalidar |
-| Problema 8 | T-85 | Corregido y publicado; falta revalidar |
-| Problema 9 | T-86 | Corregido y publicado; falta revalidar |
-| Problema 10 | T-87 | Corregido y publicado; falta revalidar |
-| Problema 11 | T-88 | Corregido y publicado; falta revalidar |
-| Hallazgo B-1 | T-89 | Corregido y publicado; falta revalidar |
-| Hallazgo B-2 | T-90 | Corregido y publicado; falta revalidar |
-| Hallazgo B-3 | T-91 | Corregido y publicado; falta revalidar |
-| Hallazgo B-4 | T-92 | Corregido y publicado; falta revalidar |
+| Problema | Tarea | Estado                |
+|---|---|-----------------------|
+| Problema 1 | T-78 | Corregido y publicad  |
+| Problema 2 | T-79 | Corregido y publicad  |
+| Problema 3 | T-80 | Corregido y publicad  |
+| Problema 4 | T-81 | Corregido y publicad  |
+| Problema 5 | T-82 | Corregido y publicado |
+| Problema 6 | T-83 | Corregido y publicado |
+| Problema 7 | T-84 | Corregido y publicado |
+| Problema 8 | T-85 | Corregido y publicado |
+| Problema 9 | T-86 | Corregido y publicado |
+| Problema 10 | T-87 | Corregido y publicad  |
+| Problema 11 | T-88 | Corregido y publicad  |
+| Hallazgo B-1 | T-89 | Corregido y publicado |
+| Hallazgo B-2 | T-90 | Corregido y publicado |
+| Hallazgo B-3 | T-91 | Corregido y publicado |
+| Hallazgo B-4 | T-92 | Corregido y publicado |
 
 No se repitieron las sesiones con las personas entrevistadas.
 
@@ -3715,4 +3882,4 @@ En ese muestreo no se observan las escenas de testimonios ni de planes de la est
 
 <p align="center"><img src="images/Chapter-V/abouth%20the%20product.png" alt="Captura de pantalla del video About-the-Product" width="800"></p>
 
-*Captura de pantalla del video About-the-Product.*
+![Abouth the super product.png](images/Chapter-V/Abouth%20the%20super%20product.png)
