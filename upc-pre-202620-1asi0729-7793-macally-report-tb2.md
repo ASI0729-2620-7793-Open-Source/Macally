@@ -1,5 +1,7 @@
+<style>img{max-width:100%;height:auto;}table img{max-width:250px;}</style>
+
 <div align="center">
-<img src="https://i.postimg.cc/KcDBBqHP/logo-upc-png-transparente-1.png" alt="Logo UPC">
+<img style="max-width:100%;height:auto" src="https://i.postimg.cc/KcDBBqHP/logo-upc-png-transparente-1.png" alt="Logo UPC">
 
 # Universidad Peruana de Ciencias Aplicadas
 
@@ -59,12 +61,12 @@
 
 | Producto | URL |
 |---|---|
-| API (Swagger UI) | https://nubi-platform-backend.onrender.com/swagger-ui/index.html |
-| Web Application (desplegada) | https://nubi-frontend-7793.web.app |
-| Landing Page (desplegado) | https://asi0729-2620-7793-open-source.github.io/landing-page/ |
-| Repositorio del Landing Page | https://github.com/ASI0729-2620-7793-Open-Source/landing-page |
-| Repositorio del Informe del Proyecto | https://github.com/ASI0729-2620-7793-Open-Source/Macally |
-| Diseño en Figma | https://www.figma.com/design/WGr7DojMDH0m122pRirLJw/NUBI |
+| API (Swagger UI) | [API (Swagger UI)](https://nubi-platform-backend.onrender.com/swagger-ui/index.html) |
+| Web Application (desplegada) | [Web Application (desplegada)](https://nubi-frontend-7793.web.app) |
+| Landing Page (desplegado) | [Landing Page (desplegado)](https://asi0729-2620-7793-open-source.github.io/landing-page/) |
+| Repositorio del Landing Page | [Repositorio del Landing Page](https://github.com/ASI0729-2620-7793-Open-Source/landing-page) |
+| Repositorio del Informe del Proyecto | [Repositorio del Informe del Proyecto](https://github.com/ASI0729-2620-7793-Open-Source/Macally) |
+| Diseño en Figma | [Diseño en Figma](https://www.figma.com/design/WGr7DojMDH0m122pRirLJw/NUBI) |
 
 ---
 # Registro de Versiones del Informe
@@ -109,7 +111,7 @@
 
 ### AV1 
 
-El informe se elabora de forma colaborativa en Markdown en el repositorio https://github.com/ASI0729-2620-7793-Open-Source/Macally, aplicando GitFlow (ramas `main`, `develop` y `feature/chapter-N`) y Conventional Commits. Cada capítulo se redactó en su propia rama `feature/chapter-N` y se integró en `develop` y luego en `main`. GitHub Insights registra cinco contribuidores en la rama `main`, uno por integrante: Dan-trax (Diaz Caruzo, Edgard Daniel), nahiryn8 (Ruiz Villegas, Yngrid Nahir), u20241a195-cmd (Diaz Yurivilca, Sofia), Deiko-138 (Lopez Torres, Leonardo Gabriel) y joanfpp2-ai (Payano Puchuri, Joan Fabricio).
+El informe se elabora de forma colaborativa en Markdown en el repositorio [Repositorio del informe](https://github.com/ASI0729-2620-7793-Open-Source/Macally), aplicando GitFlow (ramas `main`, `develop` y `feature/chapter-N`) y Conventional Commits. Cada capítulo se redactó en su propia rama `feature/chapter-N` y se integró en `develop` y luego en `main`. GitHub Insights registra cinco contribuidores en la rama `main`, uno por integrante: Dan-trax (Diaz Caruzo, Edgard Daniel), nahiryn8 (Ruiz Villegas, Yngrid Nahir), u20241a195-cmd (Diaz Yurivilca, Sofia), Deiko-138 (Lopez Torres, Leonardo Gabriel) y joanfpp2-ai (Payano Puchuri, Joan Fabricio).
 
 ![Contributors del repositorio del informe](images/Chapter-V/configuration%20%284%29.png)
 
@@ -188,9 +190,9 @@ El detalle de la colaboración en los Web Services, en la Frontend Web Applicati
 
 Además, Ruiz Villegas, Yngrid Nahir registró el 14 de noviembre en `main` la evaluación heurística por inspección (integrada en `develop` el 26/11/2026). Entre el 26 y el 28 de noviembre las correcciones posteriores a la retroalimentación del docente las registró Lopez Torres, Leonardo Gabriel.
 
-<p align="center"><img src="images/Chapter-V/av2-report-contributors-1.jpg" alt="Commits por semana del repositorio del informe en GitHub Insights" width="800"></p>
+![Commits por semana del repositorio del informe en GitHub Insights](images/Chapter-V/av2-report-contributors-1.jpg)
 
-<p align="center"><img src="images/Chapter-V/av2-report-contributors-2.jpg" alt="Commits de cada integrante en el repositorio del informe" width="800"></p>
+![Commits de cada integrante en el repositorio del informe](images/Chapter-V/av2-report-contributors-2.jpg)
 
 *GitHub Insights del repositorio del informe, consultado el 28/11/2026 (rama `main`, últimos tres meses, sin merges): LeonardoLopez138 41 commits, u20241a195-cmd 39, Dan-trax 37, nahiryn8 26 y joanfpp2-ai 13.*
 
@@ -211,11 +213,17 @@ El AV2 se entregó el 15/11/2026, por lo que la entrega TB2 cuenta los commits d
 
 La colaboración en los productos se detalla en la sección [5.2.4.8](#5248-team-collaboration-insights-during-sprint).
 
-<p align="center"><img src="images/Chapter-V/sprint-4/insights-tb2-informe.jpg" alt="Repositorio del informe desde el 15/11/2026, consultado el 01/12/2026." width="800"><br><sub>Repositorio del informe desde el 15/11/2026, consultado el 01/12/2026.</sub></p>
+![Repositorio del informe desde el 15/11/2026, consultado el 01/12/2026.](images/Chapter-V/sprint-4/insights-tb2-informe.jpg)
 
-<p align="center"><img src="images/Chapter-V/sprint-4/insights-informe-1.jpg" alt="Commits por semana del repositorio del informe en GitHub Insights." width="800"><br><sub>Commits por semana del repositorio del informe en GitHub Insights.</sub></p>
+*Repositorio del informe desde el 15/11/2026, consultado el 01/12/2026.*
 
-<p align="center"><img src="images/Chapter-V/sprint-4/insights-informe-2.jpg" alt="Repositorio del informe: LeonardoLopez138 48 commits, Dan-trax 45, u20241a195-cmd 39, nahiryn8 26 y joanfpp2-ai 13." width="800"><br><sub>Repositorio del informe: LeonardoLopez138 48 commits, Dan-trax 45, u20241a195-cmd 39, nahiryn8 26 y joanfpp2-ai 13.</sub></p>
+![Commits por semana del repositorio del informe en GitHub Insights.](images/Chapter-V/sprint-4/insights-informe-1.jpg)
+
+*Commits por semana del repositorio del informe en GitHub Insights.*
+
+![Repositorio del informe: LeonardoLopez138 48 commits, Dan-trax 45, u20241a195-cmd 39, nahiryn8 26 y joanfpp2-ai 13.](images/Chapter-V/sprint-4/insights-informe-2.jpg)
+
+*Repositorio del informe: LeonardoLopez138 48 commits, Dan-trax 45, u20241a195-cmd 39, nahiryn8 26 y joanfpp2-ai 13.*
 
 ---
 
@@ -486,11 +494,11 @@ Los cinco integrantes de Macally son estudiantes del quinto ciclo de la carrera 
 
 | Foto del Estudiante | Perfil |
 |---|---|
-| <img src="./images/Chapter-I/leo.jpeg" alt="Leo" width="250"> | **Leonardo Gabriel Lopez Torres** (U20241A649)<br/>Mi nombre es Lopez Torres Leonardo Gabriel, mi código es U20241A649, estoy estudiando en la universidad UPC, estoy en mi 5to ciclo de la carrera, me gusta jugar videojuegos, salir y ayudar a mis compañeros, y una de mis mayores cualidades es la responsabilidad. Mi objetivo en este grupo es aportar siempre ayuda al equipo, además de una comunicación ágil, y conseguir más experiencia para proyectos futuros.<br/><br/>**Carrera:** Ingeniería de Software. **Conocimientos y habilidades que aporta:** Angular y TypeScript, Java con Spring Boot, internacionalización, Git con GitFlow y despliegue en Firebase Hosting y Render. |
-| <img src="./images/Chapter-I/Sofia.png" alt="Sofia" width="250"> | **Sofia Diaz Yurivilca** (U20241A195)<br/>Soy estudiante de quinto ciclo de la carrera de Ingeniería de Software y estoy en esta carrera porque me entusiasma la programación. Soy una persona dedicada y cumplo con mis deberes; me gusta más el frontend. Mi objetivo con mi grupo es salir adelante y dar toda mi ayuda.<br/><br/>**Carrera:** Ingeniería de Software. **Conocimientos y habilidades que aporta:** desarrollo frontend con Angular, Web Services con Java y Spring Boot, pruebas unitarias e integración de ramas con Git. |
-| <img src="./images/Chapter-I/Foto_Daniel.jpeg" alt="Daniel" width="250"> | **Edgard Daniel Diaz Caruzo** (U202323911)<br/>Estoy estudiando en la universidad UPC, estoy en mi 5to ciclo de la carrera, me gusta hacer deporte en general, escuchar música y pasear por algunos lugares turísticos. Una de mis cualidades es la responsabilidad y la puntualidad. Mi objetivo es apoyar en cualquier cosa a mis compañeros.<br/><br/>**Carrera:** Ingeniería de Software. **Conocimientos y habilidades que aporta:** artefactos de UX (User Task Matrix, Journey Maps e Impact Mapping), Angular, Java con Spring Boot y documentación en GitHub. |
-| <img src="./images/Chapter-I/Yngrid_Ruiz.jpg" alt="Yngrid Ruiz" width="250"> | **Yngrid Nahir Ruiz Villegas** (U20241G022)<br/>Soy estudiante de quinto ciclo de la carrera de Ingeniería de Software en la UPC. Me considero una persona comprometida, responsable y enfocada en el aprendizaje constante. Mi objetivo en el equipo es aportar de manera activa al desarrollo del proyecto, mantener una comunicación fluida y cumplir eficientemente con los entregables del grupo.<br/><br/>**Carrera:** Ingeniería de Software. **Conocimientos y habilidades que aporta:** diseño y registro de entrevistas, Style Guidelines, Angular y Web Services con Java y Spring Boot. |
-| <img src="./images/Chapter-I/JoanFT.png" alt="Joan Fabricio Payano Puchuri" width="250"> | **Joan Fabricio Payano Puchuri** (U202318620)<br/> Soy estudiante de quinto ciclo de Ingeniería de Software en la UPC, con sólidos conocimientos en C++, Python, JavaScript, HTML y CSS. Me apasiona el desarrollo de software y la búsqueda constante de nuevas formas de mejorar mis habilidades. Destaco por mi capacidad para trabajar en equipo, asumir nuevos retos y adaptarme a diferentes situaciones, siempre con la disposición de aprender, aportar soluciones y dar lo mejor de mí en cada proyecto. |
+| <img style="max-width:100%;height:auto" src="./images/Chapter-I/leo.jpeg" alt="Leo" width="250"> | **Leonardo Gabriel Lopez Torres** (U20241A649)<br/>Mi nombre es Lopez Torres Leonardo Gabriel, mi código es U20241A649, estoy estudiando en la universidad UPC, estoy en mi 5to ciclo de la carrera, me gusta jugar videojuegos, salir y ayudar a mis compañeros, y una de mis mayores cualidades es la responsabilidad. Mi objetivo en este grupo es aportar siempre ayuda al equipo, además de una comunicación ágil, y conseguir más experiencia para proyectos futuros.<br/><br/>**Carrera:** Ingeniería de Software. **Conocimientos y habilidades que aporta:** Angular y TypeScript, Java con Spring Boot, internacionalización, Git con GitFlow y despliegue en Firebase Hosting y Render. |
+| <img style="max-width:100%;height:auto" src="./images/Chapter-I/Sofia.png" alt="Sofia" width="250"> | **Sofia Diaz Yurivilca** (U20241A195)<br/>Soy estudiante de quinto ciclo de la carrera de Ingeniería de Software y estoy en esta carrera porque me entusiasma la programación. Soy una persona dedicada y cumplo con mis deberes; me gusta más el frontend. Mi objetivo con mi grupo es salir adelante y dar toda mi ayuda.<br/><br/>**Carrera:** Ingeniería de Software. **Conocimientos y habilidades que aporta:** desarrollo frontend con Angular, Web Services con Java y Spring Boot, pruebas unitarias e integración de ramas con Git. |
+| <img style="max-width:100%;height:auto" src="./images/Chapter-I/Foto_Daniel.jpeg" alt="Daniel" width="250"> | **Edgard Daniel Diaz Caruzo** (U202323911)<br/>Estoy estudiando en la universidad UPC, estoy en mi 5to ciclo de la carrera, me gusta hacer deporte en general, escuchar música y pasear por algunos lugares turísticos. Una de mis cualidades es la responsabilidad y la puntualidad. Mi objetivo es apoyar en cualquier cosa a mis compañeros.<br/><br/>**Carrera:** Ingeniería de Software. **Conocimientos y habilidades que aporta:** artefactos de UX (User Task Matrix, Journey Maps e Impact Mapping), Angular, Java con Spring Boot y documentación en GitHub. |
+| <img style="max-width:100%;height:auto" src="./images/Chapter-I/Yngrid_Ruiz.jpg" alt="Yngrid Ruiz" width="250"> | **Yngrid Nahir Ruiz Villegas** (U20241G022)<br/>Soy estudiante de quinto ciclo de la carrera de Ingeniería de Software en la UPC. Me considero una persona comprometida, responsable y enfocada en el aprendizaje constante. Mi objetivo en el equipo es aportar de manera activa al desarrollo del proyecto, mantener una comunicación fluida y cumplir eficientemente con los entregables del grupo.<br/><br/>**Carrera:** Ingeniería de Software. **Conocimientos y habilidades que aporta:** diseño y registro de entrevistas, Style Guidelines, Angular y Web Services con Java y Spring Boot. |
+| <img style="max-width:100%;height:auto" src="./images/Chapter-I/JoanFT.png" alt="Joan Fabricio Payano Puchuri" width="250"> | **Joan Fabricio Payano Puchuri** (U202318620)<br/> Soy estudiante de quinto ciclo de Ingeniería de Software en la UPC, con sólidos conocimientos en C++, Python, JavaScript, HTML y CSS. Me apasiona el desarrollo de software y la búsqueda constante de nuevas formas de mejorar mis habilidades. Destaco por mi capacidad para trabajar en equipo, asumir nuevos retos y adaptarme a diferentes situaciones, siempre con la disposición de aprender, aportar soluciones y dar lo mejor de mí en cada proyecto. |
 
 ### 1.2. Solution Profile
 
@@ -919,7 +927,7 @@ Estas preguntas se aplican a todos los participantes antes de iniciar la secció
 
 ### 2.2.2. Registro de entrevistas
 
-**Needfinding Interviews Link:** https://tinyurl.com/24nd48rs
+**[Needfinding Interviews](https://tinyurl.com/24nd48rs)**
 
 El video consolidado dura 45:54. Los inicios de cada entrevista dentro de él se verificaron el 01/12/2026 revisando sus fotogramas, con una precisión de pocos segundos.
 
@@ -933,8 +941,8 @@ El video consolidado dura 45:54. Los inicios de cada entrevista dentro de él se
 | **Apellidos** | Suarez                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | **Edad** | 17 años                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | **Distrito** | San Martín de Porres                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| **Evidencia** | <img src="images/Chapter-II/Segmentos/Segmento%202/entrevista%201.png" alt="Evidencia Entrevista 1" width="180">                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| **Link** | https://tinyurl.com/23nqvk4x                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| **Evidencia** | <img style="max-width:100%;height:auto" src="images/Chapter-II/Segmentos/Segmento%202/entrevista%201.png" alt="Evidencia Entrevista 1" width="180">                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| **Link** | [Ver video de la entrevista](https://tinyurl.com/23nqvk4x)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | **Timing donde inicia** | 0:05                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | **Inicio en el video consolidado** | 0:05 (aproximado) |
 | **Duración** | 7:25                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
@@ -946,8 +954,8 @@ El video consolidado dura 45:54. Los inicios de cada entrevista dentro de él se
 | **Apellidos** | Lopez                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | **Edad** | 15 años                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | **Distrito** | San Miguel                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-| **Evidencia** | <img src="images/Chapter-II/Segmentos/Segmento%202/entrevista%203.png" alt="Evidencia Entrevista 2" width="180">                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| **Link** | https://tinyurl.com/29s5b5ls                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| **Evidencia** | <img style="max-width:100%;height:auto" src="images/Chapter-II/Segmentos/Segmento%202/entrevista%203.png" alt="Evidencia Entrevista 2" width="180">                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| **Link** | [Ver video de la entrevista](https://tinyurl.com/29s5b5ls)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | **Timing donde inicia** | 0:05                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | **Inicio en el video consolidado** | 7:27 (aproximado) |
 | **Duración** | 4:30                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
@@ -959,8 +967,8 @@ El video consolidado dura 45:54. Los inicios de cada entrevista dentro de él se
 | **Apellidos** | Aguirre                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 | **Edad** | 17 años                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 | **Distrito** | San Martin                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| **Evidencia** | <img src="images/Chapter-II/Segmentos/Segmento%202/entrevista%202.png" alt="Evidencia Entrevista 3" width="180">                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| **Link** | https://tinyurl.com/28kx7gea                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| **Evidencia** | <img style="max-width:100%;height:auto" src="images/Chapter-II/Segmentos/Segmento%202/entrevista%202.png" alt="Evidencia Entrevista 3" width="180">                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| **Link** | [Ver video de la entrevista](https://tinyurl.com/28kx7gea)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | **Timing donde inicia** | 0:05                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | **Inicio en el video consolidado** | 11:55 (aproximado) |
 | **Duración** | 4:31                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
@@ -976,8 +984,8 @@ El video consolidado dura 45:54. Los inicios de cada entrevista dentro de él se
 | **Apellidos** | Contreras Granados |
 | **Edad** | 22 años |
 | **Distrito** | Pucusana |
-| **Evidencia** | <img src="images/Chapter-II/Segmentos/Segmento%201/Entrevista%20%283%29.png" alt="Evidencia Entrevista 1" width="180"> |
-| **Link** | https://tinyurl.com/2a2xmpsk |
+| **Evidencia** | <img style="max-width:100%;height:auto" src="images/Chapter-II/Segmentos/Segmento%201/Entrevista%20%283%29.png" alt="Evidencia Entrevista 1" width="180"> |
+| **Link** | [Ver video de la entrevista](https://tinyurl.com/2a2xmpsk) |
 | **Timing donde inicia** | 0:05 |
 | **Inicio en el video consolidado** | 16:25 (aproximado) |
 | **Duración** | 9:06 |
@@ -989,8 +997,8 @@ El video consolidado dura 45:54. Los inicios de cada entrevista dentro de él se
 | **Apellidos** | Poma |
 | **Edad** | 20 años |
 | **Distrito** | San Miguel |
-| **Evidencia** | <img src="images/Chapter-II/Segmentos/Segmento%201/Entrevista%20%282%29.png" alt="Evidencia Entrevista 2" width="180"> |
-| **Link** | https://tinyurl.com/28x2cuup |
+| **Evidencia** | <img style="max-width:100%;height:auto" src="images/Chapter-II/Segmentos/Segmento%201/Entrevista%20%282%29.png" alt="Evidencia Entrevista 2" width="180"> |
+| **Link** | [Ver video de la entrevista](https://tinyurl.com/28x2cuup) |
 | **Timing donde inicia** | 0:05 |
 | **Inicio en el video consolidado** | 25:25 (aproximado) |
 | **Duración** | 6:29 |
@@ -1002,8 +1010,8 @@ El video consolidado dura 45:54. Los inicios de cada entrevista dentro de él se
 | **Apellidos** | Torres |
 | **Edad** | 32 años |
 | **Distrito** | Comas |
-| **Evidencia** | <img src="images/Chapter-II/Segmentos/Segmento%201/Entrevista%20%281%29.png" alt="Evidencia Entrevista 3" width="180"> |
-| **Link** | https://tinyurl.com/2an7vtjk |
+| **Evidencia** | <img style="max-width:100%;height:auto" src="images/Chapter-II/Segmentos/Segmento%201/Entrevista%20%281%29.png" alt="Evidencia Entrevista 3" width="180"> |
+| **Link** | [Ver video de la entrevista](https://tinyurl.com/2an7vtjk) |
 | **Timing donde inicia** | 0:05 |
 | **Inicio en el video consolidado** | 31:50 (aproximado) |
 | **Duración** | 14:10 |
@@ -1044,9 +1052,7 @@ Nota. Los tres adolescentes entrevistados tienen autismo, por lo que los hallazg
 | Sobreestimulación visual / luces intensas | Diana, Sebastián | 67% |
 | Cambios repentinos de planes o rutina | Sebastián | 33% |
 
-<p align="center">
-  <img src="images/Chapter-II/graficos/graf_detonantesJovenes.png" alt="Principales detonantes sensoriales del Segmento 1" width="700">
-</p>
+![Principales detonantes sensoriales del Segmento 1](images/Chapter-II/graficos/graf_detonantesJovenes.png)
 
 Nota. Principales detonantes sensoriales del Segmento 1 (Niños y adolescentes, n = 3), expresado como porcentaje de entrevistados. Fuente: entrevistas de needfinding (sección 2.2.2).
 
@@ -1061,9 +1067,7 @@ Los ruidos fuertes y las aglomeraciones son detonantes universales en este segme
 | Ejercicios de respiración | Diana, Sebastián | 67% |
 | Interacción con el celular como distractor | Owen, Diana | 67% |
 
-<p align="center">
-  <img src="images/Chapter-II/graficos/graf_autorregulacionJovenes.png" alt="Estrategias de autorregulación del Segmento 1" width="700">
-</p>
+![Estrategias de autorregulación del Segmento 1](images/Chapter-II/graficos/graf_autorregulacionJovenes.png)
 
 Nota. Estrategias de autorregulación del Segmento 1 (Niños y adolescentes, n = 3), expresado como porcentaje de entrevistados. Fuente: entrevistas de needfinding (sección 2.2.2).
 
@@ -1076,9 +1080,7 @@ El aislamiento físico es la estrategia unánime del segmento (100%), lo que ind
 | Mensajes de texto o comunicación escrita | Owen, Diana, Sebastián | 100% |
 | Gestos o comunicación no verbal complementaria | Diana | 33% |
 
-<p align="center">
-  <img src="images/Chapter-II/graficos/graf_comunicacionJovenes.png" alt="Canal de comunicación durante una crisis del Segmento 1" width="700">
-</p>
+![Canal de comunicación durante una crisis del Segmento 1](images/Chapter-II/graficos/graf_comunicacionJovenes.png)
 
 Nota. Canal de comunicación durante una crisis del Segmento 1 (Niños y adolescentes, n = 3), expresado como porcentaje de entrevistados. Fuente: entrevistas de needfinding (sección 2.2.2).
 
@@ -1096,9 +1098,7 @@ La totalidad del segmento evita la comunicación verbal directa en momentos de m
 | Funcionamiento offline | Diana | 33% |
 | Lienzo o espacio de dibujo/garabateo libre | Owen | 33% |
 
-<p align="center">
-  <img src="images/Chapter-II/graficos/graf_requerimientosJovenes.png" alt="Requisitos funcionales solicitados por el Segmento 1" width="700">
-</p>
+![Requisitos funcionales solicitados por el Segmento 1](images/Chapter-II/graficos/graf_requerimientosJovenes.png)
 
 Nota. Requisitos funcionales solicitados por el Segmento 1 (Niños y adolescentes, n = 3), expresado como porcentaje de entrevistados. Fuente: entrevistas de needfinding (sección 2.2.2).
 
@@ -1138,9 +1138,7 @@ Nota. Los tres cuidadores acompañan a personas con TEA, por lo que los hallazgo
 | Estímulos sensoriales (ruidos, luces, aglomeraciones, cambios de rutina) | Mateo, Johan | 67% |
 | Imposición de límites o incertidumbre en la etapa adolescente | Ingrid | 33% |
 
-<p align="center">
-  <img src="images/Chapter-II/graficos/graf_detonantesCuidadores.png" alt="Principales detonantes de crisis del Segmento 2" width="700">
-</p>
+![Principales detonantes de crisis del Segmento 2](images/Chapter-II/graficos/graf_detonantesCuidadores.png)
 
 Nota. Principales detonantes de crisis del Segmento 2 (Padres y cuidadores, n = 3), expresado como porcentaje de entrevistados. Fuente: entrevistas de needfinding (sección 2.2.2).
 
@@ -1155,9 +1153,7 @@ Los estímulos sensoriales concentran la mayoría de los detonantes reportados p
 | Validación afectiva (abrazos, afirmaciones verbales) | Ingrid | 33% |
 | Búsqueda de apoyo externo (foros, grupos, blogs) | Ingrid | 33% |
 
-<p align="center">
-  <img src="images/Chapter-II/graficos/graf_estrategiasCuidadores.png" alt="Estrategias de contención del cuidador del Segmento 2" width="700">
-</p>
+![Estrategias de contención del cuidador del Segmento 2](images/Chapter-II/graficos/graf_estrategiasCuidadores.png)
 
 Nota. Estrategias de contención del cuidador del Segmento 2 (Padres y cuidadores, n = 3), expresado como porcentaje de entrevistados. Fuente: entrevistas de needfinding (sección 2.2.2).
 
@@ -1170,9 +1166,7 @@ El retiro a espacios de bajo estímulo y la comunicación simplificada son las e
 | Rechazo por ser poco prácticas, infantiles o complejas | Mateo, Johan | 67% |
 | No utiliza ninguna herramienta digital en momentos críticos | Ingrid | 33% |
 
-<p align="center">
-  <img src="images/Chapter-II/graficos/graf_percepcionAppsCuidadores.png" alt="Percepción de las herramientas digitales actuales del Segmento 2" width="700">
-</p>
+![Percepción de las herramientas digitales actuales del Segmento 2](images/Chapter-II/graficos/graf_percepcionAppsCuidadores.png)
 
 Nota. Percepción de las herramientas digitales actuales del Segmento 2 (Padres y cuidadores, n = 3), expresado como porcentaje de entrevistados. Fuente: entrevistas de needfinding (sección 2.2.2).
 
@@ -1188,9 +1182,7 @@ La totalidad del segmento (100%) evidenció una relación insatisfactoria o inex
 | Funcionamiento offline | Johan | 33% |
 | Comunidad de testimonios entre cuidadores (en lugar de botón de crisis) | Ingrid | 33% |
 
-<p align="center">
-  <img src="images/Chapter-II/graficos/graf_requerimientosCuidadores.png" alt="Requisitos para la propuesta digital del Segmento 2" width="700">
-</p>
+![Requisitos para la propuesta digital del Segmento 2](images/Chapter-II/graficos/graf_requerimientosCuidadores.png)
 
 Nota. Requisitos para la propuesta digital del Segmento 2 (Padres y cuidadores, n = 3), expresado como porcentaje de entrevistados. Fuente: entrevistas de needfinding (sección 2.2.2).
 
@@ -1211,18 +1203,14 @@ Las fichas de User Persona se elaboraron en UXPressia, una por cada segmento obj
 
 La finalidad de la elaboración de este user persona es representar a niños y adolescentes autistas que experimentan sobrecarga sensorial y bloqueos comunicativos en entornos saturados, precisando herramientas digitales de calma y tableros de comunicación accesibles.
 
-<p align="center">
-  <img src="images/Chapter-II/User-persona-Diana.png" alt="User Personas Niños y Adolescentes Autistas" width="600">
-</p>
+![User Personas Niños y Adolescentes Autistas](images/Chapter-II/User-persona-Diana.png)
 Nota. User Persona correspondiente a Diana (Idealist), representando el arquetipo del segmento de niños y adolescentes autistas, enfocado en sus necesidades de autorregulación emocional y comunicación alternativa.
 
 ### Segmento objetivo #2: Padres de niños y adolescentes con autismo
 
 La finalidad de la elaboración de este user persona es representar a los padres de niños y adolescentes con autismo que asumen el acompañamiento cotidiano de un hijo autista, buscando pautas claras y soporte estructurado para gestionar episodios de crisis con serenidad.
 
-<p align="center">
-  <img src="images/Chapter-II/User-persona-Mateo.png" alt="User Personas Padres" width="600">
-</p>
+![User Personas Padres](images/Chapter-II/User-persona-Mateo.png)
 Nota. User Persona correspondiente a Mateo (Guardian), representando el arquetipo del segmento de padres (Mateo es hermano mayor y cuidador, por lo que se usa como arquetipo provisional hasta validar con padres en la sección 5.3), enfocado en sus requisitos de guías de contención rápida, comunidad y herramientas de bajo esfuerzo cognitivo.
 
 
@@ -1359,18 +1347,14 @@ El User Journey Mapping permite representar de manera visual la experiencia que 
 
 El recorrido representa la experiencia del usuario autista desde la aparición de un estímulo que genera malestar hasta la autorregulación, la solicitud de ayuda y la posterior recuperación.
 
-<p align="center">
-  <img src="images/Chapter-II/User-Journey-Mapping-segmento1.png" alt="User Journey Mapping Diana" width="600">
-</p>
+![User Journey Mapping Diana](images/Chapter-II/User-Journey-Mapping-segmento1.png)
 Nota. User Journey Map (As-Is) correspondiente a Diana, detallando las deficiencias actuales en los mecanismos de autorregulación sensorial y la dificultad para comunicar sus necesidades sin depender de la expresión verbal directa.
 
 **Segmento 2 – Padres de niños y adolescentes con autismo (Mateo – Hermano mayor y cuidador)**
 
 El recorrido representa la experiencia de los padres desde la identificación de las primeras señales de desregulación hasta la intervención, estabilización y recuperación del niño o adolescente.
 
-<p align="center">
-  <img src="images/Chapter-II/User-Journey-Mapping-segmento2.png" alt="User Journey Mapping Mateo" width="600">
-</p>
+![User Journey Mapping Mateo](images/Chapter-II/User-Journey-Mapping-segmento2.png)
 Nota. User Journey Map (As-Is) correspondiente a Mateo, detallando las deficiencias actuales en el acceso a guías rápidas de contención y la falta de herramientas inmediatas para la gestión de crisis.
 
 
@@ -1380,9 +1364,7 @@ Nota. User Journey Map (As-Is) correspondiente a Mateo, detallando las deficienc
 
 Mapa de empatía que sintetiza los pensamientos, percepciones sensoriales, frustraciones y necesidades de niños y adolescentes autistas de 6 a 17 años que experimentan episodios de sobrecarga o desregulación emocional.
 
-<p align="center">
-  <img src="images/Chapter-II/Empathy-Mapping-Diana.png" alt="Empathy Mapping Diana" width="600">
-</p>
+![Empathy Mapping Diana](images/Chapter-II/Empathy-Mapping-Diana.png)
 Nota. Empathy Map correspondiente al Segmento 1 (Niños y Adolescentes Autistas), reflejando sus barreras de comunicación, estímulos del entorno y oportunidades de valor para la autorregulación guiada.
 
 
@@ -1390,9 +1372,7 @@ Nota. Empathy Map correspondiente al Segmento 1 (Niños y Adolescentes Autistas)
 
 Mapa de empatía que analiza los pensamientos, preocupaciones, entornos de presión social y necesidades de los padres de niños y adolescentes con autismo frente a momentos de desregulación emocional o sensorial de sus hijos autistas.
 
-<p align="center">
-  <img src="images/Chapter-II/Empathy-Mapping-Mateo.jpeg" alt="Empathy Mapping Padres" width="600">
-</p>
+![Empathy Mapping Padres](images/Chapter-II/Empathy-Mapping-Mateo.jpeg)
 Nota. Empathy Map correspondiente al Segmento 2 (Padres de niños y adolescentes con autismo), visibilizando sus desafíos emocionales, la búsqueda de guías de contención rápida y la necesidad de herramientas intuitivas respaldadas por profesionales.
 
 
@@ -1704,7 +1684,7 @@ Distribución: G1 38, G2 15, G3 7 y G4 4 historias (total 64).
 
 A continuación se presenta el Product Backlog de Nubi. Para su elaboración y gestión se utilizó **Trello**, organizando las User Stories, Technical Stories y Landing Page Stories definidas en la sección 3.1 en una única lista priorizada llamada "Product Backlog", en la que cada tarjeta corresponde a una historia con su identificador, título y los Story Points asignados como etiqueta. El orden de las tarjetas dentro del tablero refleja la prioridad de desarrollo definida por el equipo.
 
-**URL del Product Backlog en Trello:** https://trello.com/b/RXbizW2t (lista «Product Backlog - User Stories»)
+**[Product Backlog en Trello](https://trello.com/b/RXbizW2t)** (lista «Product Backlog - User Stories»)
 
 ![Product Backlog en Trello](images/Chapter-III/product-backlog-user-stories.jpg)
 
@@ -1940,9 +1920,7 @@ Toda la interfaz de Nubi usa una única familia tipográfica: **Bricolage Grotes
 
 La identidad visual de **Nubi** se construyó para transmitir calma y acompañamiento cercano, evitando cualquier lectura clínica o corporativa fría:
 
-<p align="center">
-  <img src="images/Chapter-IV/LogoNubi.png" alt="Logo de Nubi" width="300">
-</p>
+![Logo de Nubi](images/Chapter-IV/LogoNubi.png)
 
 *Ilustración — Logo de Nubi*
 
@@ -2428,9 +2406,9 @@ La navegación superior usa anclas (*anchor scroll*) y las mismas etiquetas del 
 
 El wireframe y el mock-up se construyeron directamente en HTML/CSS, tomando como referencia el template de la comunidad de Figma *"Solus – Mental Health & Wellness Website Template"*. De ese template se extrajeron los valores de color y tipografía desde el modo Dev de Figma y se aplicaron al Design System de la sección 4.1. El resultado se importó a Figma con un plugin de conversión de HTML a Figma, para su documentación y edición visual.
 
-El diseño está disponible en el Figma "NUBI": https://tinyurl.com/29blmdp6
+El diseño está disponible en el Figma "NUBI": [Diseño en Figma](https://tinyurl.com/29blmdp6)
 
-El código fuente se encuentra en el repositorio [ASI0729-2620-7793-Open-Source/landing-page](https://tinyurl.com/28o2kj4u) y el sitio desplegado está disponible en https://tinyurl.com/27e6ugke.
+El código fuente se encuentra en el repositorio [ASI0729-2620-7793-Open-Source/landing-page](https://tinyurl.com/28o2kj4u) y el sitio desplegado está disponible en [Landing Page](https://tinyurl.com/27e6ugke).
 
 ### 4.3.1 Landing Page Wireframe
 
@@ -2438,115 +2416,87 @@ Los wireframes representan la distribución base de cada sección antes de aplic
 
 - **Header (Navbar)**
 
-  <p align="center">
-    <img src="images/Chapter-IV/navbarWireframe.png" alt="Wireframe Header Navbar" width="800">
-  </p>
+  ![Wireframe Header Navbar](images/Chapter-IV/navbarWireframe.png)
 
 - **Hero section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/HeroSectionWireframe.png" alt="Wireframe Hero Section" width="800">
-  </p>
+  ![Wireframe Hero Section](images/Chapter-IV/HeroSectionWireframe.png)
 
 - **Problema section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/problemaWireframe.png" alt="Wireframe Problema Section" width="800">
-  </p>
+  ![Wireframe Problema Section](images/Chapter-IV/problemaWireframe.png)
 
 - **Cómo funciona section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/FuncionalidadWireframe.png" alt="Wireframe Cómo Funciona Section" width="800">
-  </p>
+  ![Wireframe Cómo Funciona Section](images/Chapter-IV/FuncionalidadWireframe.png)
 
 - **Perfil y Personalización section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/PerfilyPersonalizacionWireframe.png" alt="Wireframe Perfil y Personalización Section" width="800">
-  </p>
+  ![Wireframe Perfil y Personalización Section](images/Chapter-IV/PerfilyPersonalizacionWireframe.png)
 
 - **Modo SOS section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/ModoSosWireframe.png" alt="Wireframe Modo SOS Section" width="800">
-  </p>
+  ![Wireframe Modo SOS Section](images/Chapter-IV/ModoSosWireframe.png)
 
 - **Autorregulación section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/AutorregulaciónWireframe.png" alt="Wireframe Autorregulación Section" width="800">
-  </p>
+  ![Wireframe Autorregulación Section](images/Chapter-IV/AutorregulaciónWireframe.png)
 
 - **Comunicación CAA section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/ComunicacionCAAWireframe.png" alt="Wireframe Comunicación CAA Section" width="800">
-  </p>
+  ![Wireframe Comunicación CAA Section](images/Chapter-IV/ComunicacionCAAWireframe.png)
 
 - **Red de Apoyo section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/RedDeApoyoWireframe.png" alt="Wireframe Red de Apoyo Section" width="800">
-  </p>
+  ![Wireframe Red de Apoyo Section](images/Chapter-IV/RedDeApoyoWireframe.png)
 
 - **Planes section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/PlanesWireframe.png" alt="Wireframe Planes Section" width="800">
-  </p>
+  ![Wireframe Planes Section](images/Chapter-IV/PlanesWireframe.png)
 
 - **Testimonios section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/TestimoniosWireframe.png" alt="Wireframe Testimonios Section" width="800">
-  </p>
+  ![Wireframe Testimonios Section](images/Chapter-IV/TestimoniosWireframe.png)
 
 - **FAQ section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/FAQWireframe.png" alt="Wireframe FAQ Section" width="800">
-  </p>
+  ![Wireframe FAQ Section](images/Chapter-IV/FAQWireframe.png)
 
 - **Beneficios section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/BeneficiosWireframe.png" alt="Wireframe Beneficios Section" width="800">
-  </p>
+  ![Wireframe Beneficios Section](images/Chapter-IV/BeneficiosWireframe.png)
 
 - **Conoce al equipo section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/ConoceAlEquipoWireframe.png" alt="Wireframe Conoce al Equipo Section" width="800">
-  </p>
+  ![Wireframe Conoce al Equipo Section](images/Chapter-IV/ConoceAlEquipoWireframe.png)
 
 - **CTA final section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/CTAWireframe.png" alt="Wireframe CTA Final Section" width="800">
-  </p>
+  ![Wireframe CTA Final Section](images/Chapter-IV/CTAWireframe.png)
 
 - **Formulario de Contacto section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/FormularioWireframe.png" alt="Wireframe Formulario de Contacto Section" width="800">
-  </p>
+  ![Wireframe Formulario de Contacto Section](images/Chapter-IV/FormularioWireframe.png)
 
 - **Footer section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/FooterWireframe.png" alt="Wireframe Footer Section" width="800">
-  </p>
+  ![Wireframe Footer Section](images/Chapter-IV/FooterWireframe.png)
 
 - **Versión Mobile Web Browser**
 
 Wireframes móviles de baja fidelidad (viewport de 390 px), elaborados el 01/12/2026 a partir de la implementación publicada, en escala de grises y sin colores de marca:
 
-<p align="center"><img src="images/Chapter-IV/mobile/landing-wireframe-1.png" alt="Portada, Modo SOS y planes." width="800"><br><sub>Portada, Modo SOS y planes.</sub></p>
+![Portada, Modo SOS y planes.](images/Chapter-IV/mobile/landing-wireframe-1.png)
 
-<p align="center"><img src="images/Chapter-IV/mobile/landing-wireframe-2.png" alt="Perfil, autorregulación y tablero CAA." width="800"><br><sub>Perfil, autorregulación y tablero CAA.</sub></p>
+*Portada, Modo SOS y planes.*
 
-<p align="center"><img src="images/Chapter-IV/mobile/landing-wireframe-3.png" alt="Red de apoyo, equipo y footer." width="800"><br><sub>Red de apoyo, equipo y footer.</sub></p>
+![Perfil, autorregulación y tablero CAA.](images/Chapter-IV/mobile/landing-wireframe-2.png)
+
+*Perfil, autorregulación y tablero CAA.*
+
+![Red de apoyo, equipo y footer.](images/Chapter-IV/mobile/landing-wireframe-3.png)
+
+*Red de apoyo, equipo y footer.*
 
 
 
@@ -2558,121 +2508,91 @@ Los mock-ups incorporan el Design System de la sección 4.1 sobre la estructura 
 
 - **Header (Navbar)**
 
-  <p align="center">
-    <img src="images/Chapter-IV/navbarMockup.png" alt="Mockup Header Navbar" width="800">
-  </p>
+  ![Mockup Header Navbar](images/Chapter-IV/navbarMockup.png)
 
 - **Hero section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/HeroSectionMockup.png" alt="Mockup Hero Section" width="800">
-  </p>
+  ![Mockup Hero Section](images/Chapter-IV/HeroSectionMockup.png)
 
 - **Problema section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/problemaMockup.png" alt="Mockup Problema Section" width="800">
-  </p>
+  ![Mockup Problema Section](images/Chapter-IV/problemaMockup.png)
 
 - **Cómo funciona section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/FuncionalidadMockup.png" alt="Mockup Cómo Funciona Section" width="800">
-  </p>
+  ![Mockup Cómo Funciona Section](images/Chapter-IV/FuncionalidadMockup.png)
 
 - **Perfil y Personalización section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/PerfilyPersonalizacionMockup.png" alt="Mockup Perfil y Personalización Section" width="800">
-  </p>
+  ![Mockup Perfil y Personalización Section](images/Chapter-IV/PerfilyPersonalizacionMockup.png)
 
 - **Modo SOS section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/ModoSosMockup.png" alt="Mockup Modo SOS Section" width="800">
-  </p>
+  ![Mockup Modo SOS Section](images/Chapter-IV/ModoSosMockup.png)
 
 - **Autorregulación section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/AutorregulaciónMockup.png" alt="Mockup Autorregulación Section" width="800">
-  </p>
+  ![Mockup Autorregulación Section](images/Chapter-IV/AutorregulaciónMockup.png)
 
 - **Comunicación CAA section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/ComunicacionCAAMockup.png" alt="Mockup Comunicación CAA Section" width="800">
-  </p>
+  ![Mockup Comunicación CAA Section](images/Chapter-IV/ComunicacionCAAMockup.png)
 
 - **Red de Apoyo section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/RedDeApoyoMockup.png" alt="Mockup Red de Apoyo Section" width="800">
-  </p>
+  ![Mockup Red de Apoyo Section](images/Chapter-IV/RedDeApoyoMockup.png)
 
 - **Planes section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/PlanesMockup.png" alt="Mockup Planes Section" width="800">
-  </p>
+  ![Mockup Planes Section](images/Chapter-IV/PlanesMockup.png)
 
 - **Testimonios section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/TestimoniosMockup.png" alt="Mockup Testimonios Section" width="800">
-  </p>
+  ![Mockup Testimonios Section](images/Chapter-IV/TestimoniosMockup.png)
 
 - **FAQ section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/FAQMockup.png" alt="Mockup FAQ Section" width="800">
-  </p>
+  ![Mockup FAQ Section](images/Chapter-IV/FAQMockup.png)
 
 - **Beneficios section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/BeneficiosMockup.png" alt="Mockup Beneficios Section" width="800">
-  </p>
+  ![Mockup Beneficios Section](images/Chapter-IV/BeneficiosMockup.png)
 
 - **Conoce al equipo section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/ConoceAlEquipoMockup.png" alt="Mockup Conoce al Equipo Section" width="800">
-  </p>
+  ![Mockup Conoce al Equipo Section](images/Chapter-IV/ConoceAlEquipoMockup.png)
 
 - **CTA final section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/CTAMockup.png" alt="Mockup CTA Final Section" width="800">
-  </p>
+  ![Mockup CTA Final Section](images/Chapter-IV/CTAMockup.png)
 
 - **Formulario de Contacto section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/FormularioMockup.png" alt="Mockup Formulario de Contacto Section" width="800">
-  </p>
+  ![Mockup Formulario de Contacto Section](images/Chapter-IV/FormularioMockup.png)
 
 - **Footer section**
 
-  <p align="center">
-    <img src="images/Chapter-IV/FooterMockup.png" alt="Mockup Footer Section" width="800">
-  </p>
+  ![Mockup Footer Section](images/Chapter-IV/FooterMockup.png)
 
 - **Versión Mobile Web Browser**
 
 Vista móvil con el Design System aplicado, capturada el 01/12/2026 del Landing Page publicado (viewport de 390 px):
 
-<p align="center"><img src="images/Chapter-IV/mobile/landing-mockup-1.png" alt="Portada, Modo SOS y planes." width="800"><br><sub>Portada, Modo SOS y planes.</sub></p>
+![Portada, Modo SOS y planes.](images/Chapter-IV/mobile/landing-mockup-1.png)
 
-<p align="center"><img src="images/Chapter-IV/mobile/landing-mockup-2.png" alt="Perfil, autorregulación y tablero CAA." width="800"><br><sub>Perfil, autorregulación y tablero CAA.</sub></p>
+*Portada, Modo SOS y planes.*
 
-<p align="center"><img src="images/Chapter-IV/mobile/landing-mockup-3.png" alt="Red de apoyo, equipo y footer." width="800"><br><sub>Red de apoyo, equipo y footer.</sub></p>
+![Perfil, autorregulación y tablero CAA.](images/Chapter-IV/mobile/landing-mockup-2.png)
+
+*Perfil, autorregulación y tablero CAA.*
+
+![Red de apoyo, equipo y footer.](images/Chapter-IV/mobile/landing-mockup-3.png)
+
+*Red de apoyo, equipo y footer.*
 
 
 
-  <p align="center">
-    <img src="images/Chapter-IV/landing-mobile-implementation-375.png" alt="Captura del Landing Page publicado a 375 píxeles de ancho" width="360">
-  </p>
+  ![Captura del Landing Page publicado a 375 píxeles de ancho](images/Chapter-IV/landing-mobile-implementation-375.png)
 
   Diseño previsto del Landing Page para Mobile Web Browser, con el Design System de la sección 4.1: paleta de Deep Teal y Cream, tipografía Bricolage Grotesque, botones de esquinas redondeadas y las ilustraciones de la marca. Muestra la barra de navegación con las mismas etiquetas del Labeling System (Perfil, Modo SOS, Autocuidado, Planes, Comunicación y Apoyo), el Hero con el llamado a la acción «Comenzar Ahora», la sección «El problema», los cuatro pasos de «Cómo funciona» y el inicio de la sección de Perfil y Personalización.
 
@@ -2686,9 +2606,7 @@ Los wireframes de la Web Application se elaboraron en escala de grises, sin colo
 
 #### Wireframes: Modo SOS: pantalla de activación
 
-<p align="center">
-  <img src="images/Chapter-IV/wireframes/wireframe%20%281%29.png" alt="Wireframe Modo SOS: pantalla de activación" width="800">
-</p>
+![Wireframe Modo SOS: pantalla de activación](images/Chapter-IV/wireframes/wireframe%20%281%29.png)
 
 *Ilustración del Web Application Wireframe: Modo SOS: pantalla de activación*
 
@@ -2696,9 +2614,7 @@ La pantalla adopta la estructura de tres zonas de la sección 4.1.2: barra later
 
 #### Wireframes: Configurar tablero CAA: variante con imágenes
 
-<p align="center">
-  <img src="images/Chapter-IV/wireframes/wireframe%20%282%29.png" alt="Wireframe Configurar tablero CAA: variante con imágenes" width="800">
-</p>
+![Wireframe Configurar tablero CAA: variante con imágenes](images/Chapter-IV/wireframes/wireframe%20%282%29.png)
 
 *Ilustración del Web Application Wireframe: Configurar tablero CAA: variante con imágenes*
 
@@ -2706,9 +2622,7 @@ Esta vista permite al cuidador organizar los pictogramas que usará Diana. Se co
 
 #### Wireframes: Configurar tablero CAA: variante con íconos
 
-<p align="center">
-  <img src="images/Chapter-IV/wireframes/wireframe%20%283%29.png" alt="Wireframe Configurar tablero CAA: variante con íconos" width="800">
-</p>
+![Wireframe Configurar tablero CAA: variante con íconos](images/Chapter-IV/wireframes/wireframe%20%283%29.png)
 
 *Ilustración – Web Application Wireframe: Configurar tablero CAA: variante con íconos*
 
@@ -2716,9 +2630,7 @@ Segunda alternativa de la misma pantalla, donde cada tarjeta muestra un ícono l
 
 #### Wireframes: Crear nuevo perfil: datos básicos
 
-<p align="center">
-  <img src="images/Chapter-IV/wireframes/wireframe%20%284%29.png" alt="Wireframe Crear nuevo perfil: datos básicos" width="800">
-</p>
+![Wireframe Crear nuevo perfil: datos básicos](images/Chapter-IV/wireframes/wireframe%20%284%29.png)
 
 *Ilustración del Web Application Wireframe: Crear nuevo perfil: datos básicos*
 
@@ -2726,9 +2638,7 @@ El registro de un perfil se divide en un flujo de tres pasos (Datos básicos, Di
 
 #### Wireframes: Cuidadores asociados e invitación
 
-<p align="center">
-  <img src="images/Chapter-IV/wireframes/wireframe%20%285%29.png" alt="Wireframe Cuidadores asociados e invitación" width="800">
-</p>
+![Wireframe Cuidadores asociados e invitación](images/Chapter-IV/wireframes/wireframe%20%285%29.png)
 
 *Ilustración del Web Application Wireframe: Cuidadores asociados e invitación*
 
@@ -2736,9 +2646,7 @@ La vista gestiona el círculo de confianza de Diana Ríos. En la parte superior 
 
 #### Wireframes: Galería de estímulos de Autocuidado
 
-<p align="center">
-  <img src="images/Chapter-IV/wireframes/wireframe%20%286%29.png" alt="Wireframe Galería de estímulos de Autocuidado" width="800">
-</p>
+![Wireframe Galería de estímulos de Autocuidado](images/Chapter-IV/wireframes/wireframe%20%286%29.png)
 
 *Ilustración del Web Application Wireframe: Galería de estímulos de Autocuidado*
 
@@ -2746,9 +2654,7 @@ La galería presenta los estímulos de autorregulación en una cuadrícula de 3 
 
 #### Wireframes: Modo SOS: paso 5 de 6, calma y respiración
 
-<p align="center">
-  <img src="images/Chapter-IV/wireframes/wireframe%20%287%29.png" alt="Wireframe Modo SOS: paso 5 de 6, calma y respiración" width="800">
-</p>
+![Wireframe Modo SOS: paso 5 de 6, calma y respiración](images/Chapter-IV/wireframes/wireframe%20%287%29.png)
 
 *Ilustración – Web Application Wireframe: Modo SOS: paso 5 de 6, calma y respiración*
 
@@ -2756,9 +2662,7 @@ Durante la guía se elimina la barra lateral para reducir la carga cognitiva y s
 
 #### Wireframes: Panel de inicio del cuidador: variante 1
 
-<p align="center">
-  <img src="images/Chapter-IV/wireframes/wireframe%20%288%29.png" alt="Wireframe Panel de inicio del cuidador: variante 1" width="800">
-</p>
+![Wireframe Panel de inicio del cuidador: variante 1](images/Chapter-IV/wireframes/wireframe%20%288%29.png)
 
 *Ilustración – Web Application Wireframe: Panel de inicio del cuidador: variante 1*
 
@@ -2766,9 +2670,7 @@ El panel de inicio prioriza lo que el cuidador necesita saber de inmediato, en t
 
 #### Wireframes: Panel de inicio del cuidador: variante 2
 
-<p align="center">
-  <img src="images/Chapter-IV/wireframes/wireframe%20%289%29.png" alt="Wireframe Panel de inicio del cuidador: variante 2" width="800">
-</p>
+![Wireframe Panel de inicio del cuidador: variante 2](images/Chapter-IV/wireframes/wireframe%20%289%29.png)
 
 *Ilustración – Web Application Wireframe: Panel de inicio del cuidador: variante 2*
 
@@ -2776,9 +2678,7 @@ Alternativa con distribución en dos columnas. En la columna principal, la tarje
 
 #### Wireframes: Perfil de usuario: pestaña Sensibilidades
 
-<p align="center">
-  <img src="images/Chapter-IV/wireframes/wireframe%20%2810%29.png" alt="Wireframe Perfil de usuario: pestaña Sensibilidades" width="800">
-</p>
+![Wireframe Perfil de usuario: pestaña Sensibilidades](images/Chapter-IV/wireframes/wireframe%20%2810%29.png)
 
 *Ilustración del Web Application Wireframe: Perfil de usuario: pestaña sensibilidades*
 
@@ -2786,9 +2686,7 @@ La ficha del perfil se organiza con una cabecera que reúne el avatar, el nombre
 
 #### Wireframes: Estímulo en uso: burbujas flotantes
 
-<p align="center">
-  <img src="images/Chapter-IV/wireframes/wireframe%20%2811%29.png" alt="Wireframe Estímulo en uso: burbujas flotantes" width="800">
-</p>
+![Wireframe Estímulo en uso: burbujas flotantes](images/Chapter-IV/wireframes/wireframe%20%2811%29.png)
 
 *Ilustración del Web Application Wireframe: Estímulo en uso: burbujas flotantes*
 
@@ -2796,9 +2694,7 @@ La pantalla asigna la mayor parte del espacio al área de visualización del est
 
 #### Wireframes: Resumen del episodio
 
-<p align="center">
-  <img src="images/Chapter-IV/wireframes/wireframe%20%2812%29.png" alt="Wireframe Resumen del episodio" width="800">
-</p>
+![Wireframe Resumen del episodio](images/Chapter-IV/wireframes/wireframe%20%2812%29.png)
 
 *Ilustración del Web Application Wireframe: Resumen del episodio*
 
@@ -2806,9 +2702,7 @@ Pantalla de cierre del Modo SOS, centrada y sin barra lateral. Comienza con un �
 
 #### Wireframes: Tablero CAA del usuario: variante con imágenes
 
-<p align="center">
-  <img src="images/Chapter-IV/wireframes/wireframe%20%2813%29.png" alt="Wireframe Tablero CAA del usuario: variante con imágenes" width="800">
-</p>
+![Wireframe Tablero CAA del usuario: variante con imágenes](images/Chapter-IV/wireframes/wireframe%20%2813%29.png)
 
 *Ilustración – Web Application Wireframe: Tablero CAA del usuario: variante con imágenes*
 
@@ -2816,9 +2710,7 @@ Vista destinada al usuario autista, sin barra lateral para reducir estímulos. E
 
 #### Wireframes: Tablero CAA del usuario: variante con íconos
 
-<p align="center">
-  <img src="images/Chapter-IV/wireframes/wireframe%20%2814%29.png" alt="Wireframe Tablero CAA del usuario: variante con íconos" width="800">
-</p>
+![Wireframe Tablero CAA del usuario: variante con íconos](images/Chapter-IV/wireframes/wireframe%20%2814%29.png)
 
 *Ilustración – Web Application Wireframe: Tablero CAA del usuario: variante con íconos*
 
@@ -2826,9 +2718,7 @@ Segunda alternativa del tablero, con pictogramas de ícono de gran tamaño y la 
 
 #### Wireframes: Temporizador de calma
 
-<p align="center">
-  <img src="images/Chapter-IV/wireframes/wireframe%20%2815%29.png" alt="Wireframe Temporizador de calma" width="800">
-</p>
+![Wireframe Temporizador de calma](images/Chapter-IV/wireframes/wireframe%20%2815%29.png)
 
 *Ilustración – Web Application Wireframe: Temporizador de calma*
 
@@ -2838,11 +2728,17 @@ Pantalla de foco único: un encabezado con el título, el estímulo con el que s
 
 Wireframes móviles de baja fidelidad (390 px), elaborados el 01/12/2026 a partir de la implementación publicada. La navegación pasa a una barra inferior con el Modo SOS siempre visible y el contenido se ordena en una columna.
 
-<p align="center"><img src="images/Chapter-IV/mobile/web-wireframe-1.png" alt="Inicio, Rincón de calma y Comunicación." width="800"><br><sub>Inicio, Rincón de calma y Comunicación.</sub></p>
+![Inicio, Rincón de calma y Comunicación.](images/Chapter-IV/mobile/web-wireframe-1.png)
 
-<p align="center"><img src="images/Chapter-IV/mobile/web-wireframe-2.png" alt="Rutina visual, Modo SOS y Red de apoyo." width="800"><br><sub>Rutina visual, Modo SOS y Red de apoyo.</sub></p>
+*Inicio, Rincón de calma y Comunicación.*
 
-<p align="center"><img src="images/Chapter-IV/mobile/web-wireframe-3.png" alt="Perfil, Progreso y Ayuda." width="800"><br><sub>Perfil, Progreso y Ayuda.</sub></p>
+![Rutina visual, Modo SOS y Red de apoyo.](images/Chapter-IV/mobile/web-wireframe-2.png)
+
+*Rutina visual, Modo SOS y Red de apoyo.*
+
+![Perfil, Progreso y Ayuda.](images/Chapter-IV/mobile/web-wireframe-3.png)
+
+*Perfil, Progreso y Ayuda.*
 
 ### 4.4.2 Web Applications Wireflow Diagrams
 
@@ -2993,11 +2889,17 @@ Temporizador de calma: cuenta regresiva circular (03:47 restantes de un total de
 
 Vistas móviles con el Design System aplicado, capturadas el 01/12/2026 de la Web Application publicada (390 px). Los botones grandes, el texto junto a cada ícono y la barra inferior reducen la carga cognitiva.
 
-<p align="center"><img src="images/Chapter-IV/mobile/web-mockup-1.png" alt="Inicio, Rincón de calma y Comunicación." width="800"><br><sub>Inicio, Rincón de calma y Comunicación.</sub></p>
+![Inicio, Rincón de calma y Comunicación.](images/Chapter-IV/mobile/web-mockup-1.png)
 
-<p align="center"><img src="images/Chapter-IV/mobile/web-mockup-2.png" alt="Rutina visual, Modo SOS y Red de apoyo." width="800"><br><sub>Rutina visual, Modo SOS y Red de apoyo.</sub></p>
+*Inicio, Rincón de calma y Comunicación.*
 
-<p align="center"><img src="images/Chapter-IV/mobile/web-mockup-3.png" alt="Perfil, Progreso y Ayuda." width="800"><br><sub>Perfil, Progreso y Ayuda.</sub></p>
+![Rutina visual, Modo SOS y Red de apoyo.](images/Chapter-IV/mobile/web-mockup-2.png)
+
+*Rutina visual, Modo SOS y Red de apoyo.*
+
+![Perfil, Progreso y Ayuda.](images/Chapter-IV/mobile/web-mockup-3.png)
+
+*Perfil, Progreso y Ayuda.*
 
 ### 4.4.4 Web Applications User Flow Diagrams
 
@@ -3066,21 +2968,21 @@ El siguiente video muestra y explica los principales flujos de interacción cubi
 
 |![prototype.png](images/Chapter-IV/prototype.png)                                                                                                                                                                                                                                                                                                                                |
 |--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| link: https://tinyurl.com/2d4rjrop  |
+| link: [Ver prototipo](https://tinyurl.com/2d4rjrop)  |
 
 **Prototipo para Mobile Web Browser**
 
 El prototipo Mobile parte de las mismas decisiones de interacción y navegación del prototipo Desktop, aplicadas al Landing Page en una pantalla estrecha.
 
-<p align="center">
-  <img src="images/Chapter-IV/prototype-mobile-video.png" alt="Cuadro del video del prototipo móvil" width="800">
-</p>
+![Cuadro del video del prototipo móvil](images/Chapter-IV/prototype-mobile-video.png)
 
 *Cuadro del video del prototipo móvil (grabado el 19/09/2026), con el Landing Page en una pantalla estrecha.*
 
-<p align="center"><img src="images/Chapter-IV/mobile/web-mockup-1.png" alt="Vistas móviles de la Web Application implementada, como referencia del recorrido del prototipo." width="800"><br><sub>Vistas móviles de la Web Application implementada, como referencia del recorrido del prototipo.</sub></p>
+![Vistas móviles de la Web Application implementada, como referencia del recorrido del prototipo.](images/Chapter-IV/mobile/web-mockup-1.png)
 
-**Video del prototipo Mobile:** https://tinyurl.com/23solcwj
+*Vistas móviles de la Web Application implementada, como referencia del recorrido del prototipo.*
+
+**[Video del prototipo Mobile](https://tinyurl.com/23solcwj)**
 
 ## 4.6. Domain-Driven Software Architecture
 
@@ -3269,9 +3171,9 @@ Estos componentes forman parte del contenedor RESTful API: Autenticación regist
 
 Este diagrama cubre la gestión del perfil del usuario autista: sus datos básicos, el perfil sensorial, el diagnóstico declarado, los cuidadores asociados y los contactos de confianza.
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/ProfileClassDiagram.png"><img src="images/Chapter-IV/class-diagrams/ProfileClassDiagram.png" alt="Class Diagram Perfil y Personalización: perfil del usuario y cuidadores" width="100%"></a><br><sub>Seleccionar el diagrama para abrirlo en resolución completa.</sub>
-</p>
+[![Class Diagram Perfil y Personalización: perfil del usuario y cuidadores](images/Chapter-IV/class-diagrams/ProfileClassDiagram.png)](images/Chapter-IV/class-diagrams/ProfileClassDiagram.png)
+
+*Seleccionar el diagrama para abrirlo en resolución completa.*
 
 *Ilustración — Class Diagram: Perfil del usuario y cuidadores*
 
@@ -3281,9 +3183,9 @@ Este diagrama cubre la gestión del perfil del usuario autista: sus datos básic
 
 Este diagrama cubre el acceso a NUBI: la cuenta del cuidador, docente o administrador institucional, su suscripción y pagos, la institución y los reportes de soporte técnico.
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/SubscriptionClassDiagram.png"><img src="images/Chapter-IV/class-diagrams/SubscriptionClassDiagram.png" alt="Class Diagram Perfil y Personalización: cuenta, suscripción e institución" width="100%"></a><br><sub>Seleccionar el diagrama para abrirlo en resolución completa.</sub>
-</p>
+[![Class Diagram Perfil y Personalización: cuenta, suscripción e institución](images/Chapter-IV/class-diagrams/SubscriptionClassDiagram.png)](images/Chapter-IV/class-diagrams/SubscriptionClassDiagram.png)
+
+*Seleccionar el diagrama para abrirlo en resolución completa.*
 
 *Ilustración — Class Diagram: Cuenta, suscripción e institución*
 
@@ -3293,9 +3195,9 @@ Este diagrama cubre el acceso a NUBI: la cuenta del cuidador, docente o administ
 
 Este diagrama cubre la sesión SOS que guía al cuidador paso a paso durante una crisis y la guía de actuación que la sustenta.
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/SosModeClassDiagram.png"><img src="images/Chapter-IV/class-diagrams/SosModeClassDiagram.png" alt="Class Diagram Gestión de Crisis: Modo SOS y guías de actuación" width="100%"></a><br><sub>Seleccionar el diagrama para abrirlo en resolución completa.</sub>
-</p>
+[![Class Diagram Gestión de Crisis: Modo SOS y guías de actuación](images/Chapter-IV/class-diagrams/SosModeClassDiagram.png)](images/Chapter-IV/class-diagrams/SosModeClassDiagram.png)
+
+*Seleccionar el diagrama para abrirlo en resolución completa.*
 
 *Ilustración — Class Diagram: Modo SOS y guías de actuación*
 
@@ -3305,9 +3207,9 @@ Este diagrama cubre la sesión SOS que guía al cuidador paso a paso durante una
 
 Este diagrama cubre las recomendaciones personalizadas, que se generan según el perfil del usuario y se actualizan cada vez que se registra un nuevo episodio.
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/RecommendationsClassDiagram.png"><img src="images/Chapter-IV/class-diagrams/RecommendationsClassDiagram.png" alt="Class Diagram Gestión de Crisis: recomendaciones" width="100%"></a><br><sub>Seleccionar el diagrama para abrirlo en resolución completa.</sub>
-</p>
+[![Class Diagram Gestión de Crisis: recomendaciones](images/Chapter-IV/class-diagrams/RecommendationsClassDiagram.png)](images/Chapter-IV/class-diagrams/RecommendationsClassDiagram.png)
+
+*Seleccionar el diagrama para abrirlo en resolución completa.*
 
 *Ilustración — Class Diagram: Recomendaciones*
 
@@ -3317,9 +3219,9 @@ Este diagrama cubre las recomendaciones personalizadas, que se generan según el
 
 Este diagrama cubre las sesiones de calma del usuario autista, los recursos de calma disponibles, los favoritos y el temporizador.
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/SelfRegulationClassDiagram.png"><img src="images/Chapter-IV/class-diagrams/SelfRegulationClassDiagram.png" alt="Class Diagram Autorregulación" width="100%"></a><br><sub>Seleccionar el diagrama para abrirlo en resolución completa.</sub>
-</p>
+[![Class Diagram Autorregulación](images/Chapter-IV/class-diagrams/SelfRegulationClassDiagram.png)](images/Chapter-IV/class-diagrams/SelfRegulationClassDiagram.png)
+
+*Seleccionar el diagrama para abrirlo en resolución completa.*
 
 *Ilustración — Class Diagram: Autorregulación*
 
@@ -3329,9 +3231,9 @@ Este diagrama cubre las sesiones de calma del usuario autista, los recursos de c
 
 Este diagrama cubre el tablero de pictogramas, las selecciones que el usuario realiza para comunicar una necesidad, la confirmación de comprensión del acompañante y el check-in emocional.
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/CommunicationClassDiagram.png"><img src="images/Chapter-IV/class-diagrams/CommunicationClassDiagram.png" alt="Class Diagram Comunicación Asistida (CAA)" width="100%"></a><br><sub>Seleccionar el diagrama para abrirlo en resolución completa.</sub>
-</p>
+[![Class Diagram Comunicación Asistida (CAA)](images/Chapter-IV/class-diagrams/CommunicationClassDiagram.png)](images/Chapter-IV/class-diagrams/CommunicationClassDiagram.png)
+
+*Seleccionar el diagrama para abrirlo en resolución completa.*
 
 *Ilustración — Class Diagram: Comunicación Asistida (CAA)*
 
@@ -3341,9 +3243,9 @@ Este diagrama cubre el tablero de pictogramas, las selecciones que el usuario re
 
 Este diagrama cubre las solicitudes de ayuda y la entrega de alertas a los contactos de confianza por notificación push, SMS o WhatsApp.
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/HelpRequestsClassDiagram.png"><img src="images/Chapter-IV/class-diagrams/HelpRequestsClassDiagram.png" alt="Class Diagram Red de Apoyo y Seguimiento: solicitudes de ayuda" width="100%"></a><br><sub>Seleccionar el diagrama para abrirlo en resolución completa.</sub>
-</p>
+[![Class Diagram Red de Apoyo y Seguimiento: solicitudes de ayuda](images/Chapter-IV/class-diagrams/HelpRequestsClassDiagram.png)](images/Chapter-IV/class-diagrams/HelpRequestsClassDiagram.png)
+
+*Seleccionar el diagrama para abrirlo en resolución completa.*
 
 *Ilustración — Class Diagram: Solicitudes de ayuda*
 
@@ -3353,9 +3255,9 @@ Este diagrama cubre las solicitudes de ayuda y la entrega de alertas a los conta
 
 Este diagrama cubre el registro automático de episodios al finalizar el Modo SOS, las notas y estrategias efectivas, los reportes para el profesional de salud y el panel de inicio del cuidador.
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/EpisodesClassDiagram.png"><img src="images/Chapter-IV/class-diagrams/EpisodesClassDiagram.png" alt="Class Diagram Red de Apoyo y Seguimiento: episodios, reportes y panel del cuidador" width="100%"></a><br><sub>Seleccionar el diagrama para abrirlo en resolución completa.</sub>
-</p>
+[![Class Diagram Red de Apoyo y Seguimiento: episodios, reportes y panel del cuidador](images/Chapter-IV/class-diagrams/EpisodesClassDiagram.png)](images/Chapter-IV/class-diagrams/EpisodesClassDiagram.png)
+
+*Seleccionar el diagrama para abrirlo en resolución completa.*
 
 *Ilustración — Class Diagram: Episodios, reportes y panel del cuidador*
 
@@ -3365,9 +3267,9 @@ Este diagrama cubre el registro automático de episodios al finalizar el Modo SO
 
 Este diagrama muestra cómo se implementan en código las dos formas de integración entre contextos: las consultas síncronas al perfil mediante `ProfileContextFacade` y los eventos de dominio mediante `DomainEventPublisher`.
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/CollaborationClassDiagram.png"><img src="images/Chapter-IV/class-diagrams/CollaborationClassDiagram.png" alt="Class Diagram Colaboración entre Bounded Contexts" width="100%"></a><br><sub>Seleccionar el diagrama para abrirlo en resolución completa.</sub>
-</p>
+[![Class Diagram Colaboración entre Bounded Contexts](images/Chapter-IV/class-diagrams/CollaborationClassDiagram.png)](images/Chapter-IV/class-diagrams/CollaborationClassDiagram.png)
+
+*Seleccionar el diagrama para abrirlo en resolución completa.*
 
 *Ilustración — Class Diagram: Colaboración entre Bounded Contexts*
 
@@ -3388,93 +3290,93 @@ Los diagramas anteriores corresponden al diseño. Los 15 siguientes dividen el m
 
 ##### Perfil y Personalización: NeurodivergentProfile
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/aggregates/profile-NeurodivergentProfile.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/profile-NeurodivergentProfile.svg" alt="Diagrama de clases del Aggregate NeurodivergentProfile" width="100%"></a><br><sub>Aggregate NeurodivergentProfile (Perfil y Personalización).</sub>
-</p>
+[![Diagrama de clases del Aggregate NeurodivergentProfile](images/Chapter-IV/class-diagrams/aggregates/profile-NeurodivergentProfile.svg)](images/Chapter-IV/class-diagrams/aggregates/profile-NeurodivergentProfile.svg)
+
+*Aggregate NeurodivergentProfile (Perfil y Personalización).*
 
 ##### Perfil y Personalización: Subscription
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/aggregates/profile-Subscription.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/profile-Subscription.svg" alt="Diagrama de clases del Aggregate Subscription" width="100%"></a><br><sub>Aggregate Subscription (Perfil y Personalización).</sub>
-</p>
+[![Diagrama de clases del Aggregate Subscription](images/Chapter-IV/class-diagrams/aggregates/profile-Subscription.svg)](images/Chapter-IV/class-diagrams/aggregates/profile-Subscription.svg)
+
+*Aggregate Subscription (Perfil y Personalización).*
 
 ##### Acceso (IAM): UserAccount
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/aggregates/iam-UserAccount.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/iam-UserAccount.svg" alt="Diagrama de clases del Aggregate UserAccount" width="100%"></a><br><sub>Aggregate UserAccount (Acceso (IAM)).</sub>
-</p>
+[![Diagrama de clases del Aggregate UserAccount](images/Chapter-IV/class-diagrams/aggregates/iam-UserAccount.svg)](images/Chapter-IV/class-diagrams/aggregates/iam-UserAccount.svg)
+
+*Aggregate UserAccount (Acceso (IAM)).*
 
 ##### Gestión de Crisis: ActionGuide
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/aggregates/crisismanagement-ActionGuide.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/crisismanagement-ActionGuide.svg" alt="Diagrama de clases del Aggregate ActionGuide" width="100%"></a><br><sub>Aggregate ActionGuide (Gestión de Crisis).</sub>
-</p>
+[![Diagrama de clases del Aggregate ActionGuide](images/Chapter-IV/class-diagrams/aggregates/crisismanagement-ActionGuide.svg)](images/Chapter-IV/class-diagrams/aggregates/crisismanagement-ActionGuide.svg)
+
+*Aggregate ActionGuide (Gestión de Crisis).*
 
 ##### Gestión de Crisis: Recommendation
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/aggregates/crisismanagement-Recommendation.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/crisismanagement-Recommendation.svg" alt="Diagrama de clases del Aggregate Recommendation" width="100%"></a><br><sub>Aggregate Recommendation (Gestión de Crisis).</sub>
-</p>
+[![Diagrama de clases del Aggregate Recommendation](images/Chapter-IV/class-diagrams/aggregates/crisismanagement-Recommendation.svg)](images/Chapter-IV/class-diagrams/aggregates/crisismanagement-Recommendation.svg)
+
+*Aggregate Recommendation (Gestión de Crisis).*
 
 ##### Gestión de Crisis: SosSession
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/aggregates/crisismanagement-SosSession.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/crisismanagement-SosSession.svg" alt="Diagrama de clases del Aggregate SosSession" width="100%"></a><br><sub>Aggregate SosSession (Gestión de Crisis).</sub>
-</p>
+[![Diagrama de clases del Aggregate SosSession](images/Chapter-IV/class-diagrams/aggregates/crisismanagement-SosSession.svg)](images/Chapter-IV/class-diagrams/aggregates/crisismanagement-SosSession.svg)
+
+*Aggregate SosSession (Gestión de Crisis).*
 
 ##### Autorregulación: CalmSession
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/aggregates/selfregulation-CalmSession.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/selfregulation-CalmSession.svg" alt="Diagrama de clases del Aggregate CalmSession" width="100%"></a><br><sub>Aggregate CalmSession (Autorregulación).</sub>
-</p>
+[![Diagrama de clases del Aggregate CalmSession](images/Chapter-IV/class-diagrams/aggregates/selfregulation-CalmSession.svg)](images/Chapter-IV/class-diagrams/aggregates/selfregulation-CalmSession.svg)
+
+*Aggregate CalmSession (Autorregulación).*
 
 ##### Autorregulación: CalmingResource
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/aggregates/selfregulation-CalmingResource.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/selfregulation-CalmingResource.svg" alt="Diagrama de clases del Aggregate CalmingResource" width="100%"></a><br><sub>Aggregate CalmingResource (Autorregulación).</sub>
-</p>
+[![Diagrama de clases del Aggregate CalmingResource](images/Chapter-IV/class-diagrams/aggregates/selfregulation-CalmingResource.svg)](images/Chapter-IV/class-diagrams/aggregates/selfregulation-CalmingResource.svg)
+
+*Aggregate CalmingResource (Autorregulación).*
 
 ##### Comunicación Asistida: CommunicationBoard
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/aggregates/assistivecomunication-CommunicationBoard.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/assistivecomunication-CommunicationBoard.svg" alt="Diagrama de clases del Aggregate CommunicationBoard" width="100%"></a><br><sub>Aggregate CommunicationBoard (Comunicación Asistida).</sub>
-</p>
+[![Diagrama de clases del Aggregate CommunicationBoard](images/Chapter-IV/class-diagrams/aggregates/assistivecomunication-CommunicationBoard.svg)](images/Chapter-IV/class-diagrams/aggregates/assistivecomunication-CommunicationBoard.svg)
+
+*Aggregate CommunicationBoard (Comunicación Asistida).*
 
 ##### Comunicación Asistida: Pictogram
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/aggregates/assistivecomunication-Pictogram.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/assistivecomunication-Pictogram.svg" alt="Diagrama de clases del Aggregate Pictogram" width="100%"></a><br><sub>Aggregate Pictogram (Comunicación Asistida).</sub>
-</p>
+[![Diagrama de clases del Aggregate Pictogram](images/Chapter-IV/class-diagrams/aggregates/assistivecomunication-Pictogram.svg)](images/Chapter-IV/class-diagrams/aggregates/assistivecomunication-Pictogram.svg)
+
+*Aggregate Pictogram (Comunicación Asistida).*
 
 ##### Red de Apoyo y Seguimiento: EpisodeRecord
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/aggregates/supportnetwork-EpisodeRecord.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/supportnetwork-EpisodeRecord.svg" alt="Diagrama de clases del Aggregate EpisodeRecord" width="100%"></a><br><sub>Aggregate EpisodeRecord (Red de Apoyo y Seguimiento).</sub>
-</p>
+[![Diagrama de clases del Aggregate EpisodeRecord](images/Chapter-IV/class-diagrams/aggregates/supportnetwork-EpisodeRecord.svg)](images/Chapter-IV/class-diagrams/aggregates/supportnetwork-EpisodeRecord.svg)
+
+*Aggregate EpisodeRecord (Red de Apoyo y Seguimiento).*
 
 ##### Red de Apoyo y Seguimiento: EpisodeReport
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/aggregates/supportnetwork-EpisodeReport.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/supportnetwork-EpisodeReport.svg" alt="Diagrama de clases del Aggregate EpisodeReport" width="100%"></a><br><sub>Aggregate EpisodeReport (Red de Apoyo y Seguimiento).</sub>
-</p>
+[![Diagrama de clases del Aggregate EpisodeReport](images/Chapter-IV/class-diagrams/aggregates/supportnetwork-EpisodeReport.svg)](images/Chapter-IV/class-diagrams/aggregates/supportnetwork-EpisodeReport.svg)
+
+*Aggregate EpisodeReport (Red de Apoyo y Seguimiento).*
 
 ##### Red de Apoyo y Seguimiento: HelpRequest
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/aggregates/supportnetwork-HelpRequest.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/supportnetwork-HelpRequest.svg" alt="Diagrama de clases del Aggregate HelpRequest" width="100%"></a><br><sub>Aggregate HelpRequest (Red de Apoyo y Seguimiento).</sub>
-</p>
+[![Diagrama de clases del Aggregate HelpRequest](images/Chapter-IV/class-diagrams/aggregates/supportnetwork-HelpRequest.svg)](images/Chapter-IV/class-diagrams/aggregates/supportnetwork-HelpRequest.svg)
+
+*Aggregate HelpRequest (Red de Apoyo y Seguimiento).*
 
 ##### Red de Apoyo y Seguimiento: Recommendation
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/aggregates/supportnetwork-Recommendation.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/supportnetwork-Recommendation.svg" alt="Diagrama de clases del Aggregate Recommendation" width="100%"></a><br><sub>Aggregate Recommendation (Red de Apoyo y Seguimiento).</sub>
-</p>
+[![Diagrama de clases del Aggregate Recommendation](images/Chapter-IV/class-diagrams/aggregates/supportnetwork-Recommendation.svg)](images/Chapter-IV/class-diagrams/aggregates/supportnetwork-Recommendation.svg)
+
+*Aggregate Recommendation (Red de Apoyo y Seguimiento).*
 
 ##### Rutina Visual: RoutineStep
 
-<p align="center">
-  <a href="images/Chapter-IV/class-diagrams/aggregates/visualroutine-RoutineStep.svg"><img src="images/Chapter-IV/class-diagrams/aggregates/visualroutine-RoutineStep.svg" alt="Diagrama de clases del Aggregate RoutineStep" width="100%"></a><br><sub>Aggregate RoutineStep (Rutina Visual).</sub>
-</p>
+[![Diagrama de clases del Aggregate RoutineStep](images/Chapter-IV/class-diagrams/aggregates/visualroutine-RoutineStep.svg)](images/Chapter-IV/class-diagrams/aggregates/visualroutine-RoutineStep.svg)
+
+*Aggregate RoutineStep (Rutina Visual).*
 
 #### Class Diagrams de la Frontend Web Application
 
@@ -3635,33 +3537,33 @@ Las herramientas seleccionadas permiten que los integrantes del equipo trabajen 
 
 | Área | Producto / Herramienta | Propósito de uso en NUBI                                                                                                                          | Referencia |
 |---|------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|---|
-| Project Management | Trello                 | Gestionar y priorizar el Product Backlog, organizar las User Stories y dar seguimiento a las actividades del equipo.                              | https://tinyurl.com/67v8umj |
-| Requirements Management | GitHub                 | Mantener de forma colaborativa la documentación del proyecto, User Stories, Product Backlog y demás artefactos desarrollados en formato Markdown. | https://tinyurl.com/2cu3vhdy |
-| UX Research | UXPressia              | Elaborar y documentar artefactos UX como User Personas, User Journey Maps, Empathy Maps e Impact Mapping.                                         | https://tinyurl.com/msh5wht |
-| UX/UI Design | Figma                  | Diseñar Wireframes, Mock-ups y Prototypes correspondientes al Landing Page y la Web Application de NUBI.                                          | https://tinyurl.com/gmabjuv |
-| Software Development | WebStorm |  Editar y desarrollar el código fuente correspondiente a los diferentes productos de software de NUBI.                                            | https://tinyurl.com/2ld4q5re |
-| Software Development | IntelliJ IDEA | Editar, ejecutar y probar los RESTful Web Services en Java. | https://www.jetbrains.com/idea/ |
-| Landing Page Development | HTML5                  | Definir la estructura semántica del Landing Page.                                                                                                 | https://tinyurl.com/m8qyg6l |
-| Landing Page Development | CSS3                   | Implementar los estilos visuales y el Responsive Web Design del Landing Page.                                                                     | https://tinyurl.com/kja33aj |
-| Landing Page Development | JavaScript             | Implementar las interacciones y comportamiento dinámico del Landing Page.                                                                         | https://tinyurl.com/m9lqjhu |
-| Frontend Web Application | Angular                | Framework utilizado para desarrollar la Frontend Web Application de NUBI.                                                                         | https://tinyurl.com/2ytawroy |
-| Frontend Web Application | TypeScript             | Lenguaje de programación utilizado para desarrollar la lógica de la aplicación Angular.                                                           | https://tinyurl.com/j6laat4 |
-| Frontend Web Application | Angular Material       | Biblioteca de componentes UI basada en Material Design utilizada para mantener consistencia visual en la Web Application.                         | https://tinyurl.com/2yn53adk |
-| RESTful Web Services | Java                   | Lenguaje de programación utilizado para desarrollar la lógica del lado servidor.                                                                  | https://tinyurl.com/mqdmvce |
-| RESTful Web Services | Spring Boot            | Framework utilizado para desarrollar los RESTful Web Services de NUBI.                                                                            | https://tinyurl.com/y5b5fo8d |
-| Data Persistence | Spring Data JPA        | Facilitar el acceso y persistencia de información desde los RESTful Web Services.                                                                 | https://tinyurl.com/224lz3hm |
-| API Documentation | OpenAPI / Swagger      | Documentar y visualizar los endpoints expuestos por el RESTful API.                                                                               | https://tinyurl.com/yah8y7dn |
-| Source Code Management | Git                    | Gestionar el historial de cambios realizado sobre el código fuente de los diferentes productos.                                                   | https://tinyurl.com/pgkw6f7 |
-| Source Code Management | GitHub                 | Alojar los repositorios del Landing Page, Frontend Web Application y RESTful Web Services, facilitando la colaboración del equipo.                | https://tinyurl.com/4dyt6b |
-| Software Architecture | Mermaid                | Elaborar como código los diagramas de Event Storming y de arquitectura de software (C4 Model).                                                    | https://tinyurl.com/2yz5mw6k |
-| Software Deployment | GitHub Pages           | Publicar el Landing Page como sitio web estático a partir del repositorio.                                                                        | https://tinyurl.com/ktgj8xw |
-| Communication & Video | Microsoft Stream       | Publicar los videos de entrevistas, prototipos y exposiciones del proyecto.                                                                       | https://tinyurl.com/29w46hsb |
-| Frontend Web Application | PrimeNG | Biblioteca de componentes UI complementaria a Angular Material en la Web Application. | https://primeng.org |
-| Frontend Web Application | ngx-translate | Internacionalización de la Web Application en English y Latin American Spanish. | https://github.com/ngx-translate/core |
-| Mock API | json-server | API simulada que consume la Frontend Web Application mientras se implementan los RESTful Web Services. | https://github.com/typicode/json-server |
-| Software Deployment | Firebase Hosting | Publicar la Frontend Web Application como sitio estático. | https://firebase.google.com/docs/hosting |
-| Software Deployment | Render | Publicar la API simulada (json-server) como servicio web de Node.js. | https://render.com |
-| Data Persistence (Mock API) | Cloud Firestore | Guardar el estado de json-server para que los datos no se pierdan al reiniciar el servicio en Render. | https://firebase.google.com/docs/firestore |
+| Project Management | Trello                 | Gestionar y priorizar el Product Backlog, organizar las User Stories y dar seguimiento a las actividades del equipo.                              | [Sitio de Trello](https://tinyurl.com/67v8umj) |
+| Requirements Management | GitHub                 | Mantener de forma colaborativa la documentación del proyecto, User Stories, Product Backlog y demás artefactos desarrollados en formato Markdown. | [Sitio de GitHub](https://tinyurl.com/2cu3vhdy) |
+| UX Research | UXPressia              | Elaborar y documentar artefactos UX como User Personas, User Journey Maps, Empathy Maps e Impact Mapping.                                         | [Sitio de UXPressia](https://tinyurl.com/msh5wht) |
+| UX/UI Design | Figma                  | Diseñar Wireframes, Mock-ups y Prototypes correspondientes al Landing Page y la Web Application de NUBI.                                          | [Sitio de Figma](https://tinyurl.com/gmabjuv) |
+| Software Development | WebStorm |  Editar y desarrollar el código fuente correspondiente a los diferentes productos de software de NUBI.                                            | [Sitio de WebStorm](https://tinyurl.com/2ld4q5re) |
+| Software Development | IntelliJ IDEA | Editar, ejecutar y probar los RESTful Web Services en Java. | [Sitio de IntelliJ IDEA](https://www.jetbrains.com/idea/) |
+| Landing Page Development | HTML5                  | Definir la estructura semántica del Landing Page.                                                                                                 | [Sitio de HTML5](https://tinyurl.com/m8qyg6l) |
+| Landing Page Development | CSS3                   | Implementar los estilos visuales y el Responsive Web Design del Landing Page.                                                                     | [Sitio de CSS3](https://tinyurl.com/kja33aj) |
+| Landing Page Development | JavaScript             | Implementar las interacciones y comportamiento dinámico del Landing Page.                                                                         | [Sitio de JavaScript](https://tinyurl.com/m9lqjhu) |
+| Frontend Web Application | Angular                | Framework utilizado para desarrollar la Frontend Web Application de NUBI.                                                                         | [Sitio de Angular](https://tinyurl.com/2ytawroy) |
+| Frontend Web Application | TypeScript             | Lenguaje de programación utilizado para desarrollar la lógica de la aplicación Angular.                                                           | [Sitio de TypeScript](https://tinyurl.com/j6laat4) |
+| Frontend Web Application | Angular Material       | Biblioteca de componentes UI basada en Material Design utilizada para mantener consistencia visual en la Web Application.                         | [Sitio de Angular Material](https://tinyurl.com/2yn53adk) |
+| RESTful Web Services | Java                   | Lenguaje de programación utilizado para desarrollar la lógica del lado servidor.                                                                  | [Sitio de Java](https://tinyurl.com/mqdmvce) |
+| RESTful Web Services | Spring Boot            | Framework utilizado para desarrollar los RESTful Web Services de NUBI.                                                                            | [Sitio de Spring Boot](https://tinyurl.com/y5b5fo8d) |
+| Data Persistence | Spring Data JPA        | Facilitar el acceso y persistencia de información desde los RESTful Web Services.                                                                 | [Sitio de Spring Data JPA](https://tinyurl.com/224lz3hm) |
+| API Documentation | OpenAPI / Swagger      | Documentar y visualizar los endpoints expuestos por el RESTful API.                                                                               | [Sitio de OpenAPI / Swagger](https://tinyurl.com/yah8y7dn) |
+| Source Code Management | Git                    | Gestionar el historial de cambios realizado sobre el código fuente de los diferentes productos.                                                   | [Sitio de Git](https://tinyurl.com/pgkw6f7) |
+| Source Code Management | GitHub                 | Alojar los repositorios del Landing Page, Frontend Web Application y RESTful Web Services, facilitando la colaboración del equipo.                | [Sitio de GitHub](https://tinyurl.com/4dyt6b) |
+| Software Architecture | Mermaid                | Elaborar como código los diagramas de Event Storming y de arquitectura de software (C4 Model).                                                    | [Sitio de Mermaid](https://tinyurl.com/2yz5mw6k) |
+| Software Deployment | GitHub Pages           | Publicar el Landing Page como sitio web estático a partir del repositorio.                                                                        | [Sitio de GitHub Pages](https://tinyurl.com/ktgj8xw) |
+| Communication & Video | Microsoft Stream       | Publicar los videos de entrevistas, prototipos y exposiciones del proyecto.                                                                       | [Sitio de Microsoft Stream](https://tinyurl.com/29w46hsb) |
+| Frontend Web Application | PrimeNG | Biblioteca de componentes UI complementaria a Angular Material en la Web Application. | [Sitio de PrimeNG](https://primeng.org) |
+| Frontend Web Application | ngx-translate | Internacionalización de la Web Application en English y Latin American Spanish. | [Sitio de ngx-translate](https://github.com/ngx-translate/core) |
+| Mock API | json-server | API simulada que consume la Frontend Web Application mientras se implementan los RESTful Web Services. | [Sitio de json-server](https://github.com/typicode/json-server) |
+| Software Deployment | Firebase Hosting | Publicar la Frontend Web Application como sitio estático. | [Sitio de Firebase Hosting](https://firebase.google.com/docs/hosting) |
+| Software Deployment | Render | Publicar la API simulada (json-server) como servicio web de Node.js. | [Sitio de Render](https://render.com) |
+| Data Persistence (Mock API) | Cloud Firestore | Guardar el estado de json-server para que los datos no se pierdan al reiniciar el servicio en Render. | [Sitio de Cloud Firestore](https://firebase.google.com/docs/firestore) |
 
 La selección de estas herramientas responde a los lineamientos tecnológicos establecidos para el proyecto y permite mantener un entorno de trabajo común entre los integrantes del equipo. Git y GitHub permiten gestionar los cambios realizados durante el desarrollo, mientras que Trello facilita la organización del Product Backlog. UXPressia y Figma son utilizados para la elaboración de los artefactos UX/UI, y WebStorm constituye el entorno principal para la edición del código fuente.
 
@@ -3675,10 +3577,10 @@ Los repositorios correspondientes a los productos de software de NUBI son los si
 
 | Producto                 | Repositorio                |
 |--------------------------|----------------------------|
-| Landing Page             | https://tinyurl.com/28o2kj4u |
-| Frontend Web Application | https://tinyurl.com/2cxsdvov (Nubi---Frontend) |
-| RESTful Web Services     | https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend |
-| Project Report (documentación) | https://tinyurl.com/2cu3vhdy |
+| Landing Page             | [Landing Page](https://tinyurl.com/28o2kj4u) |
+| Frontend Web Application | [Frontend Web Application](https://tinyurl.com/2cxsdvov) (Nubi---Frontend) |
+| RESTful Web Services     | [RESTful Web Services](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend) |
+| Project Report (documentación) | [Project Report (documentación)](https://tinyurl.com/2cu3vhdy) |
 
 En el caso de los RESTful Web Services, el repositorio contendrá tanto el código fuente de los servicios como los archivos correspondientes a las pruebas unitarias y de integración.
 
@@ -3932,7 +3834,7 @@ El Landing Page se publica con **GitHub Pages**, configurado para servir la carp
 
 La URL correspondiente al Landing Page desplegado es:
 
-**Landing Page URL:** https://tinyurl.com/27e6ugke
+**[Landing Page](https://tinyurl.com/27e6ugke)**
 
 #### Frontend Web Application Deployment
 
@@ -3950,7 +3852,7 @@ El proceso considerado es el siguiente:
 
 La dirección de los RESTful Web Services debe mantenerse como una configuración dependiente del entorno, evitando almacenar directamente direcciones específicas de desarrollo o producción dentro de los componentes de la aplicación.
 
-**Frontend Web Application URL:** https://nubi-frontend-7793.web.app (enlace corto anterior: https://tinyurl.com/2xu8w6kb)
+**[Frontend Web Application](https://nubi-frontend-7793.web.app)** (enlace corto anterior: [enlace corto](https://tinyurl.com/2xu8w6kb))
 
 En producción la aplicación lee la dirección de los Web Services de `environment.ts` (`apiBaseUrl`), mientras que en desarrollo (`environment.development.ts`) un proxy (`proxy.conf.cjs`) reenvía `/api` a `http://localhost:8080`.
 
@@ -3982,9 +3884,9 @@ La URL base correspondiente a los RESTful Web Services será:
 
 Los Web Services se publican en **Render** como un servicio Docker del plan gratuito, a partir de un espejo del repositorio (`LeonardoLopez138/nubi-platform-backend`, remoto `render`). Se activa el perfil de Spring `render` (`SPRING_PROFILES_ACTIVE=render`), que usa una base de datos **H2 en memoria en modo MySQL**: los datos de demostración se reinician cuando el servicio se reinicia y el plan gratuito tarda cerca de un minuto en despertar tras un periodo sin uso. Para una base de datos persistente el repositorio incluye el script `docs/deploy/azure-mysql-setup.sql` y las variables `DB_URL`, `DB_USERNAME` y `DB_PASSWORD`. Las credenciales de los servicios externos (Brevo para los correos, PayPal para los pagos y Gotenberg para los reportes en PDF) también se definen como variables de entorno en Render; la configuración de Brevo se detalla en la sección 5.2.4.7.
 
-**RESTful Web Services URL:** https://nubi-platform-backend.onrender.com
+**[RESTful Web Services](https://nubi-platform-backend.onrender.com)**
 
-**Swagger UI:** https://nubi-platform-backend.onrender.com/swagger-ui/index.html
+**[Swagger UI](https://nubi-platform-backend.onrender.com/swagger-ui/index.html)**
 
 #### Deployment Environments
 
@@ -4047,7 +3949,7 @@ Los aspectos considerados en el Sprint 1 corresponden a las secciones del Landin
 
 El objetivo del Sprint 1 es entregar y desplegar la primera versión del Landing Page, con las cinco secciones de valor (LS-01 a LS-05), los planes, las preguntas frecuentes, la presentación del equipo, el formulario de contacto y los enlaces legales, en versión responsive y en dos idiomas.
 
-**URL del Sprint Backlog 1 en Trello:** https://tinyurl.com/25y7b883
+**[Sprint Backlog 1 en Trello](https://tinyurl.com/25y7b883)**
 
 ![Sprint 1.png](images/Chapter-V/Sprint%201.png)
 
@@ -4086,11 +3988,11 @@ En el Sprint 1 se implementó la primera versión del Landing Page como sitio es
 
 El Landing Page desplegado presenta, en una sola página, la propuesta de valor de Nubi (Hero, problema y cómo funciona), las cinco secciones de valor asociadas a los Bounded Contexts (Perfil y Personalización, Modo SOS, Autorregulación, Comunicación CAA y Red de Apoyo y Seguimiento), los planes Free, Premium e Instituciones, las preguntas frecuentes, la presentación del equipo, el formulario de contacto y el footer con los enlaces legales. La navegación superior usa las mismas etiquetas del Labeling System (sección 4.2.2) y, en pantallas pequeñas, se reemplaza por un menú desplegable. El sitio está disponible en English (predeterminado) y Latin American Spanish.
 
-**Landing Page URL:** https://tinyurl.com/27e6ugke
+**[Landing Page](https://tinyurl.com/27e6ugke)**
 
 ![landing-page.png](images/Chapter-V/landing-page.png)
 
-**Video de navegación del Sprint 1:** https://tinyurl.com/2dfst868
+**[Video de navegación del Sprint 1](https://tinyurl.com/2dfst868)**
 
 #### 5.2.1.6. Services Documentation Evidence for Sprint Review
 
@@ -4221,7 +4123,7 @@ Cada aspecto agrupa el siguiente trabajo:
 
 El objetivo del Sprint 2 es entregar y desplegar la primera versión de la Frontend Web Application de Nubi, con los flujos principales de sus cinco Bounded Contexts (Perfil y Personalización, Gestión de Crisis, Autorregulación, Comunicación Asistida y Red de Apoyo y Seguimiento), en versión responsive, en English y Latin American Spanish, y consumiendo una API simulada con json-server. El Sprint Backlog 2 descompone las User Stories US-01 a US-29 en tareas asignadas según la Leadership-and-Collaboration Matrix de la sección 5.2.2.2, y agrega las tareas generales que no dependen de una User Story en particular.
 
-**URL del Sprint Backlog 2 en Trello:** https://tinyurl.com/2afdpsnp
+**[Sprint Backlog 2 en Trello](https://tinyurl.com/2afdpsnp)**
 
 ![Sprint-Backlog2.png](images/Chapter-V/Sprint-Backlog2.png)
 
@@ -4391,7 +4293,7 @@ Al cierre del Sprint 2, la Frontend Web Application está desplegada y permite a
 
 De las 29 User Stories comprometidas, 23 quedaron completas (62 de 77 Story Points). Quedan en proceso US-25, US-26 y US-29, porque el panel de Red de Apoyo y Seguimiento todavía muestra datos de muestra, y pendientes US-22, US-24 y US-28.
 
-**Frontend Web Application URL:** https://tinyurl.com/2xu8w6kb
+**[Frontend Web Application](https://tinyurl.com/2xu8w6kb)**
 
 ![front-end_screenshots (1).png](images/Chapter-V/front-end_screenshots%20%281%29.png)
 
@@ -4417,7 +4319,7 @@ De las 29 User Stories comprometidas, 23 quedaron completas (62 de 77 Story Poin
 
 *Figura 12. Inicio (Vista General).* Pantalla `/inicio` que recibe al cuidador con la última necesidad comunicada desde el tablero CAA ("Estoy triste"), las acciones Ver tablero completo y Confirmar recepción, el estado actual de Diana (Calma) y la Red de Apoyo rápida con sus contactos. La barra lateral permite navegar a Perfil, Autocuidado, Comunicación y Red de apoyo, y mantiene visible el botón MODO SOS.
 
-**Video de navegación del Sprint 2:** https://tinyurl.com/25gquv7o 
+**[Video de navegación del Sprint 2](https://tinyurl.com/25gquv7o)** 
 
 #### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
@@ -4427,15 +4329,15 @@ Como referencia para ese trabajo, la tabla lista los recursos de la API simulada
 
 | Bounded Context | Recurso | URL |
 |---|---|---|
-| Perfil y Personalización | `profiles` | https://tinyurl.com/25nm9zeg |
-| Perfil y Personalización | `caregivers` | https://tinyurl.com/25k83ork |
-| Gestión de Crisis (Modo SOS) | `actionGuides` | https://tinyurl.com/22gbrzp8 |
-| Gestión de Crisis (Modo SOS) | `sosSessions` | https://tinyurl.com/2xzu2lkg |
-| Autorregulación | `calmingResources` | https://tinyurl.com/2df5tkaf |
-| Autorregulación | `favoriteResources` | https://tinyurl.com/2ab9ke83 |
-| Autorregulación | `calmSessions` | https://tinyurl.com/2a7sekl7 |
-| Comunicación Asistida (CAA) | `communicationRequests` | https://tinyurl.com/276zyzxp |
-| Cuenta y suscripción | `accounts`, `institutions`, `subscriptions`, `payments`, `tickets` | https://tinyurl.com/253vhdw6 |
+| Perfil y Personalización | `profiles` | [Recurso profiles](https://tinyurl.com/25nm9zeg) |
+| Perfil y Personalización | `caregivers` | [Recurso caregivers](https://tinyurl.com/25k83ork) |
+| Gestión de Crisis (Modo SOS) | `actionGuides` | [Recurso actionGuides](https://tinyurl.com/22gbrzp8) |
+| Gestión de Crisis (Modo SOS) | `sosSessions` | [Recurso sosSessions](https://tinyurl.com/2xzu2lkg) |
+| Autorregulación | `calmingResources` | [Recurso calmingResources](https://tinyurl.com/2df5tkaf) |
+| Autorregulación | `favoriteResources` | [Recurso favoriteResources](https://tinyurl.com/2ab9ke83) |
+| Autorregulación | `calmSessions` | [Recurso calmSessions](https://tinyurl.com/2a7sekl7) |
+| Comunicación Asistida (CAA) | `communicationRequests` | [Recurso communicationRequests](https://tinyurl.com/276zyzxp) |
+| Cuenta y suscripción | `accounts`, `institutions`, `subscriptions`, `payments`, `tickets` | [Recursos de cuenta y suscripción](https://tinyurl.com/253vhdw6) |
 
 **Acciones soportadas por cada recurso.** json-server genera para cada recurso un conjunto uniforme de acciones REST. La tabla indica, para cada acción, el verbo HTTP, la sintaxis de llamada, los parámetros y el código de respuesta. Todas las rutas se escriben relativas a la URL base `https://nubi-api-x7sz.onrender.com/api`, y `<recurso>` se reemplaza por uno de los recursos de la tabla anterior.
 
@@ -4520,9 +4422,9 @@ En el Sprint 2 se desplegó la primera versión de la Frontend Web Application. 
 
 | Producto | Plataforma | URL |
 |---|---|---|
-| Landing Page | GitHub Pages | https://tinyurl.com/27e6ugke |
-| Frontend Web Application | Firebase Hosting | https://tinyurl.com/2xu8w6kb |
-| API simulada (json-server) | Render, con datos en Cloud Firestore | https://tinyurl.com/27r43cly |
+| Landing Page | GitHub Pages | [Landing Page](https://tinyurl.com/27e6ugke) |
+| Frontend Web Application | Firebase Hosting | [Frontend Web Application](https://tinyurl.com/2xu8w6kb) |
+| API simulada (json-server) | Render, con datos en Cloud Firestore | [API simulada (json-server)](https://tinyurl.com/27r43cly) |
 
 Los pasos realizados para la Frontend Web Application fueron:
 
@@ -4671,7 +4573,7 @@ Cada aspecto agrupa el siguiente trabajo:
 
 El objetivo del Sprint 3 es entregar la primera versión de los Web Services con los cinco Bounded Contexts, conectar la Frontend Web Application a ellos, completar las User Stories pendientes del Sprint 2 y publicar la nueva versión del Landing Page. Las tareas continúan la numeración del Sprint Backlog 2 (T-53 en adelante), se estiman entre 4 y 8 horas y se asignan según la matriz de la sección 5.2.3.2.
 
-**URL del Sprint Backlog 3 en Trello:** https://trello.com/b/HCIZ8lA6/sprint-3-nubi
+**[Sprint Backlog 3 en Trello](https://trello.com/b/HCIZ8lA6/sprint-3-nubi)**
 
 ![Sprint-Backlog3.jpg](images/Chapter-V/Sprint-Backlog3.jpg)
 
@@ -4775,7 +4677,7 @@ De las 27 tareas del Sprint Backlog 3, 24 están en Done, 1 en In-Process (T-04)
 
 | Pictograma sonido                                                                                                                                                                                                                                                                                                       |      |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------|
-| https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a649_upc_edu_pe/IQAsLqtlTyxPRrcJLIkkbJAGASJ3mOIEXLDpiWHipN5iFDM?e=0wBTIS&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D | ---  |
+| [Ver video](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a649_upc_edu_pe/IQAsLqtlTyxPRrcJLIkkbJAGASJ3mOIEXLDpiWHipN5iFDM?e=0wBTIS&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | ---  |
 | Minuto                                                                                                                                                                                                                                                                                                                  | 2:55 |
 
 #### 5.2.3.4. Development Evidence for Sprint Review
@@ -5000,7 +4902,7 @@ Al cierre del Sprint, la tarea T-76 (testimonios reales y accesibilidad) seguía
 
 En el Sprint 3 quedaron operativos los Web Services de los cinco Bounded Contexts, más Autenticación y Rutina Visual, documentados con Swagger UI y desplegados en Render, y la Frontend Web Application pasó a consumirlos desde Firebase Hosting, en escritorio y en móvil. Los cambios del Landing Page preparados en el Sprint se publicaron el 27/11/2026, después del cierre.
 
-Los Web Services se ejecutan de dos maneras: en local con `./mvnw spring-boot:run`, conectados a MySQL mediante las variables de entorno `DB_URL`, `DB_USERNAME` y `DB_PASSWORD`; y desplegados en Render con el perfil `render` (H2 en memoria), en https://nubi-platform-backend.onrender.com. Al iniciar, el contexto de Gestión de Crisis registra la guía de acción de seis pasos, el de Autorregulación el catálogo de ocho recursos de calma, el de Comunicación Asistida el catálogo de pictogramas básicos y el de IAM la cuenta de demostración. Los endpoints se exploran desde Swagger UI; las pruebas automáticas usan H2 y ejecutan 147 pruebas sin fallos (`./mvnw test`).
+Los Web Services se ejecutan de dos maneras: en local con `./mvnw spring-boot:run`, conectados a MySQL mediante las variables de entorno `DB_URL`, `DB_USERNAME` y `DB_PASSWORD`; y desplegados en Render con el perfil `render` (H2 en memoria), en [RESTful Web Services en Render](https://nubi-platform-backend.onrender.com). Al iniciar, el contexto de Gestión de Crisis registra la guía de acción de seis pasos, el de Autorregulación el catálogo de ocho recursos de calma, el de Comunicación Asistida el catálogo de pictogramas básicos y el de IAM la cuenta de demostración. Los endpoints se exploran desde Swagger UI; las pruebas automáticas usan H2 y ejecutan 147 pruebas sin fallos (`./mvnw test`).
 
 Un recorrido del Modo SOS contra los Web Services desplegados, ejecutado el 14 de noviembre de 2026 con la cuenta de demostración, es el siguiente. Todas las operaciones envían la cabecera `X-Account-Id` con el `id` de la cuenta que devuelve `POST /authentication/sign-in`:
 
@@ -5063,16 +4965,15 @@ La Frontend Web Application desplegada en Firebase Hosting (`https://nubi-fronte
 
 En la versión móvil (390 px de ancho) la aplicación adapta el diseño:
 
-<p align="center">
-  <img src="images/Chapter-V/sprint-3/sprint-3-frontend-inicio-mobile.png" alt="Inicio en versión móvil" width="260">
-  <img src="images/Chapter-V/sprint-3/sprint-3-frontend-sos-mobile.png" alt="Modo SOS en versión móvil" width="260">
-</p>
+![Inicio en versión móvil](images/Chapter-V/sprint-3/sprint-3-frontend-inicio-mobile.png)
+
+![Modo SOS en versión móvil](images/Chapter-V/sprint-3/sprint-3-frontend-sos-mobile.png)
 
 *Figura. Inicio y Modo SOS en un navegador móvil.*
 
 Swagger UI también permite ejecutar las operaciones desde el navegador con la opción «Try it out». La siguiente captura, tomada el 15 de noviembre de 2026 en los Web Services desplegados, muestra la consulta de la guía de acción activa (`GET /api/v1/action-guides/active`): el servidor responde `200 OK` con la guía de seis pasos y sus técnicas alternativas, junto con el comando `curl` equivalente. Se ejecutó una operación de solo lectura para no modificar los datos de demostración.
 
-<p align="center"><img src="images/Chapter-V/sprint-3/sprint-3-swagger-try-it-out.jpg" alt="Swagger UI ejecutando GET action-guides/active" width="800"></p>
+![Swagger UI ejecutando GET action-guides/active](images/Chapter-V/sprint-3/sprint-3-swagger-try-it-out.jpg)
 
 *Figura. Swagger UI: operación `GET /api/v1/action-guides/active` ejecutada con «Try it out» en los Web Services desplegados en Render.*
 
@@ -5080,13 +4981,19 @@ El perfil `render` usa una base H2 en memoria y no expone su consola, por lo que
 
 Vistas del **Landing Page**. Capturas del 01/12/2026 de la versión publicada, que incluye las correcciones posteriores al Sprint 3 (enlaces, testimonios y contraste).
 
-<p align="center"><img src="images/Chapter-V/sprint-4/landing-hero.jpg" alt="Landing Page: portada y navegación." width="800"><br><sub>Landing Page: portada y navegación.</sub></p>
+![Landing Page: portada y navegación.](images/Chapter-V/sprint-4/landing-hero.jpg)
 
-<p align="center"><img src="images/Chapter-V/sprint-4/landing-sos.jpg" alt="Landing Page: Modo SOS y autorregulación." width="800"><br><sub>Landing Page: Modo SOS y autorregulación.</sub></p>
+*Landing Page: portada y navegación.*
 
-<p align="center"><img src="images/Chapter-V/sprint-4/landing-planes.jpg" alt="Landing Page: planes." width="800"><br><sub>Landing Page: planes.</sub></p>
+![Landing Page: Modo SOS y autorregulación.](images/Chapter-V/sprint-4/landing-sos.jpg)
 
-**Video de navegación del Sprint 3** (`upc-pre-202620-1asi0729-7793-macally-product-navigation-sprint-3`): https://sl1nk.com/mu0ny5n (duración 3:53). Es la misma demostración del video About-the-Product; el recorrido por minutos está en la sección [5.4](#54-video-about-the-product).
+*Landing Page: Modo SOS y autorregulación.*
+
+![Landing Page: planes.](images/Chapter-V/sprint-4/landing-planes.jpg)
+
+*Landing Page: planes.*
+
+**Video de navegación del Sprint 3** (`upc-pre-202620-1asi0729-7793-macally-product-navigation-sprint-3`): [video en Microsoft Stream](https://sl1nk.com/mu0ny5n) (duración 3:53). Es la misma demostración del video About-the-Product; el recorrido por minutos está en la sección [5.4](#54-video-about-the-product).
 
 | Dato | Detalle |
 |---|---|
@@ -5094,19 +5001,21 @@ Vistas del **Landing Page**. Capturas del 01/12/2026 de la versión publicada, q
 | Archivo en Microsoft Stream | `Desktop 2026.11.15 - 21.32.19.05.mp4` |
 | Grabación | 15/11/2026, 21:32 |
 | Duración | 3:53 |
-| URL en Microsoft Stream | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a649_upc_edu_pe/IQAsLqtlTyxPRrcJLIkkbJAGAVXsJY7Vrii7Yesk4ZiHNcU?e=qy29z9 |
+| URL en Microsoft Stream | [Ver video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a649_upc_edu_pe/IQAsLqtlTyxPRrcJLIkkbJAGAVXsJY7Vrii7Yesk4ZiHNcU?e=qy29z9) |
 
-<p align="center"><img src="images/Chapter-V/sprint-4/video-navegacion-fotograma.png" alt="Fotograma del video de navegación: vista «Mi día» (0:13)." width="800"><br><sub>Fotograma del video de navegación: vista «Mi día» (0:13).</sub></p>
+![Fotograma del video de navegación: vista «Mi día» (0:13).](images/Chapter-V/sprint-4/video-navegacion-fotograma.png)
+
+*Fotograma del video de navegación: vista «Mi día» (0:13).*
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
 Los Web Services documentan sus endpoints con OpenAPI mediante springdoc. Swagger UI se publica en `/swagger-ui/index.html` y el contrato en `/v3/api-docs`. Todas las rutas cuelgan de `/api/v1`, se nombran con sustantivos (los cambios de estado usan `PATCH` sobre el recurso en lugar de verbos en la ruta), aceptan y devuelven JSON y responden los errores en formato `application/problem+json` (RFC 9457) con las propiedades `title`, `detail` y `code`. Los códigos HTTP comunes son `200 OK`, `201 Created`, `400 Bad Request` (dato inválido), `404 Not Found` (no existe) y `409 Conflict` (regla de negocio, por ejemplo un límite de plan o un segundo perfil en la misma cuenta).
 
-**URL de Swagger UI:** https://nubi-platform-backend.onrender.com/swagger-ui/index.html
+**[Swagger UI](https://nubi-platform-backend.onrender.com/swagger-ui/index.html)**
 
-**URL del contrato OpenAPI:** https://nubi-platform-backend.onrender.com/v3/api-docs
+**[contrato OpenAPI](https://nubi-platform-backend.onrender.com/v3/api-docs)**
 
-**Repositorio de los Web Services:** https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend
+**[Repositorio de los Web Services](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend)**
 
 Las tablas siguientes resumen las 92 operaciones que publica Swagger UI en los siete Bounded Contexts. Las rutas son relativas a `/api/v1`. Al integrar las ramas se resolvió el conflicto de rutas de las recomendaciones: las de Gestión de Crisis cuelgan de `/profiles/{profileId}/recommendations` y `/recommendations/{recommendationId}`, y las de Red de Apoyo y Seguimiento de `/support-network/recommendations`.
 
@@ -5649,19 +5558,33 @@ Respuestas obtenidas el 01/12/2026 al ejecutar las 92 operaciones del Sprint 3 c
 
 Operaciones ejecutadas el 01/12/2026 con «Try it out» en Swagger UI local, con datos de prueba. El token se ocultó en las capturas.
 
-<p align="center"><img src="images/Chapter-V/swagger-local/iam.jpg" alt="Autenticación: consulta de la cuenta de la sesión." width="800"><br><sub>Autenticación: consulta de la cuenta de la sesión.</sub></p>
+![Autenticación: consulta de la cuenta de la sesión.](images/Chapter-V/swagger-local/iam.jpg)
 
-<p align="center"><img src="images/Chapter-V/swagger-local/perfil.jpg" alt="Perfil y Personalización: consulta de un perfil con su perfil sensorial y diagnóstico." width="800"><br><sub>Perfil y Personalización: consulta de un perfil con su perfil sensorial y diagnóstico.</sub></p>
+*Autenticación: consulta de la cuenta de la sesión.*
 
-<p align="center"><img src="images/Chapter-V/swagger-local/sos.jpg" alt="Gestión de Crisis: sesión SOS en curso." width="800"><br><sub>Gestión de Crisis: sesión SOS en curso.</sub></p>
+![Perfil y Personalización: consulta de un perfil con su perfil sensorial y diagnóstico.](images/Chapter-V/swagger-local/perfil.jpg)
 
-<p align="center"><img src="images/Chapter-V/swagger-local/autorregulacion.jpg" alt="Autorregulación: catálogo de recursos de calma de un perfil." width="800"><br><sub>Autorregulación: catálogo de recursos de calma de un perfil.</sub></p>
+*Perfil y Personalización: consulta de un perfil con su perfil sensorial y diagnóstico.*
 
-<p align="center"><img src="images/Chapter-V/swagger-local/comunicacion.jpg" alt="Comunicación Asistida: tablero de pictogramas." width="800"><br><sub>Comunicación Asistida: tablero de pictogramas.</sub></p>
+![Gestión de Crisis: sesión SOS en curso.](images/Chapter-V/swagger-local/sos.jpg)
 
-<p align="center"><img src="images/Chapter-V/swagger-local/red-apoyo.jpg" alt="Red de Apoyo y Seguimiento: solicitudes de ayuda." width="800"><br><sub>Red de Apoyo y Seguimiento: solicitudes de ayuda.</sub></p>
+*Gestión de Crisis: sesión SOS en curso.*
 
-<p align="center"><img src="images/Chapter-V/swagger-local/rutina.jpg" alt="Rutina Visual: pasos del día." width="800"><br><sub>Rutina Visual: pasos del día.</sub></p>
+![Autorregulación: catálogo de recursos de calma de un perfil.](images/Chapter-V/swagger-local/autorregulacion.jpg)
+
+*Autorregulación: catálogo de recursos de calma de un perfil.*
+
+![Comunicación Asistida: tablero de pictogramas.](images/Chapter-V/swagger-local/comunicacion.jpg)
+
+*Comunicación Asistida: tablero de pictogramas.*
+
+![Red de Apoyo y Seguimiento: solicitudes de ayuda.](images/Chapter-V/swagger-local/red-apoyo.jpg)
+
+*Red de Apoyo y Seguimiento: solicitudes de ayuda.*
+
+![Rutina Visual: pasos del día.](images/Chapter-V/swagger-local/rutina.jpg)
+
+*Rutina Visual: pasos del día.*
 
 ##### Commits relacionados con la documentación
 
@@ -5676,7 +5599,7 @@ Commits del Sprint 3 en [Nubi.Platform.Backend](https://github.com/ASI0729-2620-
 | [a6bc377](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/a6bc377) | docs(deploy): document Render deployment and optional Azure MySQL | 14/11/2026 |
 | [f2f3926](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/f2f3926) | docs: document the REST route conventions | 14/11/2026 |
 ### Backend swagger: 
-https://nubi-platform-backend.onrender.com/swagger-ui/index.html
+[Swagger UI](https://nubi-platform-backend.onrender.com/swagger-ui/index.html)
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
 
@@ -5684,11 +5607,11 @@ En el Sprint 3 se desplegaron los Web Services y se actualizó la Frontend Web A
 
 | Producto | Plataforma | URL |
 |---|---|---|
-| Landing Page | GitHub Pages | https://tinyurl.com/27e6ugke |
-| Frontend Web Application | Firebase Hosting (proyecto `nubi-frontend-7793`) | https://nubi-frontend-7793.web.app |
-| RESTful Web Services (Spring Boot, Docker) | Render, plan gratuito (`nubi-platform-backend`) | https://nubi-platform-backend.onrender.com |
+| Landing Page | GitHub Pages | [Landing Page](https://tinyurl.com/27e6ugke) |
+| Frontend Web Application | Firebase Hosting (proyecto `nubi-frontend-7793`) | [Frontend Web Application](https://nubi-frontend-7793.web.app) |
+| RESTful Web Services (Spring Boot, Docker) | Render, plan gratuito (`nubi-platform-backend`) | [RESTful Web Services (Spring Boot, Docker)](https://nubi-platform-backend.onrender.com) |
 | Base de datos | H2 en memoria en modo MySQL (perfil `render`) | No se publica |
-| Swagger UI | Los Web Services desplegados | https://nubi-platform-backend.onrender.com/swagger-ui/index.html |
+| Swagger UI | Los Web Services desplegados | [Swagger UI](https://nubi-platform-backend.onrender.com/swagger-ui/index.html) |
 
 Los pasos ejecutados para los Web Services fueron:
 
@@ -5700,7 +5623,9 @@ Los pasos ejecutados para los Web Services fueron:
 
 **Landing Page (GitHub Pages).** (1) El sitio se mantiene en la carpeta `/docs` del repositorio `landing-page`; (2) en *Settings → Pages* la fuente es *Deploy from a branch*, rama `master`, carpeta `/docs`; (3) cada integración en `master` ejecuta el flujo *pages build and deployment*; (4) se verifica la URL publicada. La nueva versión con los cambios del Sprint 3 se publicó el 27/11/2026, después del cierre.
 
-<p align="center"><img src="images/Chapter-V/sprint-4/deploy-github-pages.jpg" alt="Configuración de GitHub Pages del Landing Page (captura del 01/12/2026)." width="800"><br><sub>Configuración de GitHub Pages del Landing Page (captura del 01/12/2026).</sub></p>
+![Configuración de GitHub Pages del Landing Page (captura del 01/12/2026).](images/Chapter-V/sprint-4/deploy-github-pages.jpg)
+
+*Configuración de GitHub Pages del Landing Page (captura del 01/12/2026).*
 
 **Frontend Web Application (Firebase Hosting).** El archivo `firebase.json` publica la carpeta `dist/Nubi/browser` del proyecto `nubi-frontend-7793` y redirige todas las rutas a `index.html`, para que funcione la navegación de la aplicación Angular. La publicación se hace compilando para producción y ejecutando `firebase deploy`.
 
@@ -5708,25 +5633,25 @@ Los pasos ejecutados para los Web Services fueron:
 
 Las siguientes capturas se tomaron el 15 de noviembre de 2026 en los paneles de las plataformas. En Render, el proyecto `Nubi` agrupa el servicio `nubi-platform-backend` (Docker, región Oregon, estado Deployed) y el servicio `nubi-api` de la API simulada del Sprint 2:
 
-<p align="center"><img src="images/Chapter-V/sprint-3/sprint-3-render-proyecto.jpg" alt="Proyecto Nubi en Render" width="800"></p>
+![Proyecto Nubi en Render](images/Chapter-V/sprint-3/sprint-3-render-proyecto.jpg)
 
 *Figura. Render: proyecto `Nubi` con los servicios `nubi-platform-backend` y `nubi-api`.*
 
-El servicio de los Web Services está publicado en https://nubi-platform-backend.onrender.com, se despliega desde la rama `main` y su despliegue activo corresponde al commit `e9d7d36` (`merge release/1.2.0 into main`). El panel advierte que la instancia gratuita se apaga por inactividad y que las solicitudes pueden demorar 50 segundos o más:
+El servicio de los Web Services está publicado en [RESTful Web Services en Render](https://nubi-platform-backend.onrender.com), se despliega desde la rama `main` y su despliegue activo corresponde al commit `e9d7d36` (`merge release/1.2.0 into main`). El panel advierte que la instancia gratuita se apaga por inactividad y que las solicitudes pueden demorar 50 segundos o más:
 
-<p align="center"><img src="images/Chapter-V/sprint-3/sprint-3-render-servicio.jpg" alt="Servicio nubi-platform-backend en Render" width="800"></p>
+![Servicio nubi-platform-backend en Render](images/Chapter-V/sprint-3/sprint-3-render-servicio.jpg)
 
 *Figura. Render: servicio `nubi-platform-backend` en estado Live, con los despliegues de las versiones 1.2.0 y 1.1.0.*
 
 En Firebase Hosting, el proyecto `nubi-frontend-7793` publica la Frontend Web Application en `nubi-frontend-7793.web.app` y `nubi-frontend-7793.firebaseapp.com`. El panel muestra la versión actual y las versiones anteriores publicadas el 14 de noviembre de 2026 (se ocultaron las cuentas de correo de quienes publicaron):
 
-<p align="center"><img src="images/Chapter-V/sprint-3/sprint-3-firebase-hosting.jpg" alt="Firebase Hosting del proyecto nubi-frontend-7793" width="800"></p>
+![Firebase Hosting del proyecto nubi-frontend-7793](images/Chapter-V/sprint-3/sprint-3-firebase-hosting.jpg)
 
 *Figura. Firebase Hosting: versión actual, versiones anteriores y dominios del sitio.*
 
 ##### Verificación de los productos publicados (26/11/2026)
 
-**Web Services.** Solicitudes de solo lectura (`GET`) a https://nubi-platform-backend.onrender.com. La primera solicitud tras la inactividad tardó 80.7 s; las siguientes, menos de 1 s. Se pueden repetir con `curl -i <URL>`.
+**Web Services.** Solicitudes de solo lectura (`GET`) a [RESTful Web Services en Render](https://nubi-platform-backend.onrender.com). La primera solicitud tras la inactividad tardó 80.7 s; las siguientes, menos de 1 s. Se pueden repetir con `curl -i <URL>`.
 
 | Ruta | Código | Tipo de contenido / resultado |
 |---|---|---|
@@ -5742,7 +5667,7 @@ En Firebase Hosting, el proyecto `nubi-frontend-7793` publica la Frontend Web Ap
 
 Las tres últimas filas son **diferencias pendientes** respecto del contrato descrito (errores `problem+json`, `401` sin autenticación y `404` para recursos inexistentes).
 
-**Landing Page.** Prueba en el navegador de https://asi0729-2620-7793-open-source.github.io/landing-page/ (versión publicada el 09/10/2026).
+**Landing Page.** Prueba en el navegador de [Landing Page](https://asi0729-2620-7793-open-source.github.io/landing-page/) (versión publicada el 09/10/2026).
 
 | Comprobación | Escritorio (1366 × 768) | Móvil emulado (375 × 812) |
 |---|---|---|
@@ -5768,15 +5693,15 @@ La corrección de los enlaces, de los íconos de redes y de la vista móvil se i
 | Escribir el nombre y guardar | El paso «Prueba de persistencia» aparece en la rutina |
 | Recargar la página | El paso se conserva; la rutina pasa de 10 a 11 pasos |
 
-<p align="center"><img src="images/Chapter-V/local-demo-1-validation-error.jpg" alt="Error al guardar un paso sin nombre" width="800"></p>
+![Error al guardar un paso sin nombre](images/Chapter-V/local-demo-1-validation-error.jpg)
 
 *Caso de error: paso sin nombre.*
 
-<p align="center"><img src="images/Chapter-V/local-demo-2-saved-step.jpg" alt="Paso guardado en la rutina" width="800"></p>
+![Paso guardado en la rutina](images/Chapter-V/local-demo-2-saved-step.jpg)
 
 *Recuperación: el paso queda guardado.*
 
-<p align="center"><img src="images/Chapter-V/local-demo-3-after-reload.jpg" alt="Paso conservado tras recargar" width="800"></p>
+![Paso conservado tras recargar](images/Chapter-V/local-demo-3-after-reload.jpg)
 
 *Después de recargar la página.*
 
@@ -5799,11 +5724,11 @@ La cifra «147 pruebas sin fallos» no se cumplía en `develop`; se cumple desde
 | Frontend Web Application | [Pull Request #4 del Frontend](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/pull/4) y ajuste de idioma y metadatos, integrados en `main` y desplegados en Firebase Hosting (28/11) | Publicado: inglés por defecto, `<html lang="en">`, título y metadatos en inglés y enlace «Terms and conditions» |
 | RESTful Web Services | [Pull Request #1 del backend](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/pull/1) y documentación OpenAPI en inglés, integrados en `main` (28/11); 147 pruebas sin fallos | Publicado al actualizar el espejo desde el que despliega Render: la consulta de recomendaciones responde `401` sin cuenta y `200` con ella, y las 92 operaciones y las 10 etiquetas revisadas ya no tienen texto en español |
 
-<p align="center"><img src="images/Chapter-V/deploy-2026-11-28-web-app.jpg" alt="Web Application publicada el 28 de noviembre en inglés, con el enlace a los términos" width="800"></p>
+![Web Application publicada el 28 de noviembre en inglés, con el enlace a los términos](images/Chapter-V/deploy-2026-11-28-web-app.jpg)
 
 *Web Application publicada (28/11/2026).*
 
-<p align="center"><img src="images/Chapter-V/deploy-2026-11-28-landing.jpg" alt="Bloque de testimonios del Landing Page publicado" width="800"></p>
+![Bloque de testimonios del Landing Page publicado](images/Chapter-V/deploy-2026-11-28-landing.jpg)
 
 *Landing Page publicado (28/11/2026).*
 
@@ -5815,31 +5740,35 @@ Como el AV2 se entregó el 15/11/2026, los commits de ese día en adelante se re
 
 La colaboración del Sprint 3 se evidencia con el historial de Git de los repositorios del proyecto. Las cifras se obtuvieron de la rama `develop` de cada repositorio, sin contar merges, y se conciliaron con GitHub el 26/11/2026.
 
-<p align="center"><img src="images/Chapter-V/insigts%203%20%281%29.png" alt="Network graph del repositorio de los Web Services" width="800"></p>
+![Network graph del repositorio de los Web Services](images/Chapter-V/insigts%203%20%281%29.png)
 
 *Figura. Web Services, Network graph: ramas `feature/*`, `release/1.0.0` a `release/1.2.0`, `develop` y `main`.*
 
-<p align="center"><img src="images/Chapter-V/insigts%203%20%282%29.png" alt="Contributors del repositorio de los Web Services" width="800"></p>
+![Contributors del repositorio de los Web Services](images/Chapter-V/insigts%203%20%282%29.png)
 
 *Figura. Web Services, Contributors (rama `main`, sin merges): LeonardoLopez138 50 commits, u20241a195-cmd 32, nahiryn8 23, Dan-trax 19 y joanfpp2-ai 14.*
 
-<p align="center"><img src="images/Chapter-V/insigts%203%20%283%29.png" alt="Pulse del repositorio de los Web Services" width="800"></p>
+![Pulse del repositorio de los Web Services](images/Chapter-V/insigts%203%20%283%29.png)
 
 *Figura. Web Services, Pulse del 8 al 15 de noviembre de 2026: 5 autores y 98 commits sin merges en `main`.*
 
-<p align="center"><img src="images/Chapter-V/sprint-3/sprint-3-insights-frontend.png" alt="Contributors del repositorio de la Frontend Web Application" width="800"></p>
+![Contributors del repositorio de la Frontend Web Application](images/Chapter-V/sprint-3/sprint-3-insights-frontend.png)
 
 *Figura. Frontend Web Application, Contributors consultado el 29/11/2026 (rama `main`, últimos tres meses, sin merges; incluye commits de otros Sprints): LeonardoLopez138 66 commits, u20241a195-cmd 17, nahiryn8 16, joanfpp2-ai 10 y Dan-trax 7. En la semana del 9 de noviembre solo registra commits LeonardoLopez138.*
 
-<p align="center"><img src="images/Chapter-V/sprint-3/sprint-3-insights-landing.png" alt="Contributors del repositorio del Landing Page" width="800"></p>
+![Contributors del repositorio del Landing Page](images/Chapter-V/sprint-3/sprint-3-insights-landing.png)
 
 *Figura. Landing Page, Contributors consultado el 29/11/2026 (rama `master`, últimos tres meses, sin merges; incluye commits de otros Sprints): LeonardoLopez138 17 commits, nahiryn8 3, u20241a195-cmd 1 y joanfpp2-ai 1. Dan-trax no registra commits.*
 
 Vistas de GitHub Insights limitadas al periodo del Sprint, consultadas el 01/12/2026:
 
-<p align="center"><img src="images/Chapter-V/sprint-3/insights-frontend-periodo.jpg" alt="Frontend Web Application, 29/10 al 15/11: 26 commits de LeonardoLopez138." width="800"><br><sub>Frontend Web Application, 29/10 al 15/11: 26 commits de LeonardoLopez138.</sub></p>
+![Frontend Web Application, 29/10 al 15/11: 26 commits de LeonardoLopez138.](images/Chapter-V/sprint-3/insights-frontend-periodo.jpg)
 
-<p align="center"><img src="images/Chapter-V/sprint-3/insights-landing-periodo.jpg" alt="Landing Page, 29/10 al 16/11: 2 commits de LeonardoLopez138." width="800"><br><sub>Landing Page, 29/10 al 16/11: 2 commits de LeonardoLopez138.</sub></p>
+*Frontend Web Application, 29/10 al 15/11: 26 commits de LeonardoLopez138.*
+
+![Landing Page, 29/10 al 16/11: 2 commits de LeonardoLopez138.](images/Chapter-V/sprint-3/insights-landing-periodo.jpg)
+
+*Landing Page, 29/10 al 16/11: 2 commits de LeonardoLopez138.*
 
 ##### Repositorio de los Web Services (Nubi.Platform.Backend)
 
@@ -5858,7 +5787,7 @@ La cifra anterior de este informe (136) omitía los dos commits de Leonardo del 
 
 ##### Repositorio de la Frontend Web Application y del Landing Page
 
-La Frontend Web Application registra 26 commits sin merges desde el 4 de noviembre de 2026 (19 el 13 de noviembre y 7 el 14 de noviembre; +12974 / −18817 líneas, porque la aplicación se reconstruyó), todos de la cuenta LeonardoLopez138. Las tareas de conexión T-70 a T-75 estaban asignadas a Ruiz Villegas, Yngrid Nahir (T-70), Diaz Yurivilca, Sofia (T-71), Payano Puchuri, Joan Fabricio (T-72), Lopez Torres, Leonardo Gabriel (T-73) y Diaz Caruzo, Edgard Daniel (T-74 y T-75); en la práctica la conexión de los seis módulos con los Web Services la implementó Leonardo en una sola reconstrucción de la aplicación, de modo que las tarjetas T-70 a T-72, T-74 y T-75 conservan a sus responsables asignados pero su commit es de Leonardo. En el repositorio del Landing Page (https://github.com/ASI0729-2620-7793-Open-Source/landing-page), la rama `master` no registra commits posteriores al 8 de octubre de 2026; el 15 de noviembre Leonardo subió 2 commits a `feature/web-app-cta-and-seo`, sin integrar.
+La Frontend Web Application registra 26 commits sin merges desde el 4 de noviembre de 2026 (19 el 13 de noviembre y 7 el 14 de noviembre; +12974 / −18817 líneas, porque la aplicación se reconstruyó), todos de la cuenta LeonardoLopez138. Las tareas de conexión T-70 a T-75 estaban asignadas a Ruiz Villegas, Yngrid Nahir (T-70), Diaz Yurivilca, Sofia (T-71), Payano Puchuri, Joan Fabricio (T-72), Lopez Torres, Leonardo Gabriel (T-73) y Diaz Caruzo, Edgard Daniel (T-74 y T-75); en la práctica la conexión de los seis módulos con los Web Services la implementó Leonardo en una sola reconstrucción de la aplicación, de modo que las tarjetas T-70 a T-72, T-74 y T-75 conservan a sus responsables asignados pero su commit es de Leonardo. En el repositorio del Landing Page ([Repositorio del Landing Page](https://github.com/ASI0729-2620-7793-Open-Source/landing-page)), la rama `master` no registra commits posteriores al 8 de octubre de 2026; el 15 de noviembre Leonardo subió 2 commits a `feature/web-app-cta-and-seo`, sin integrar.
 
 ##### Repositorio del informe (Macally)
 
@@ -5992,7 +5921,9 @@ La responsabilidad asignada por tarea es la siguiente. La autoría de los cambio
 
 *Sprint Backlog 4 en Trello:* [tablero Sprint 4 - Nubi](https://trello.com/invite/b/6b0aa57e390b290ace30bca3/ATTIb1db4fc8b6244d3aa90b230aaf1623f22A933843/sprint-4-nubi), con las listas To-Do, In-Process, To-Review, To-Fix y Done.
 
-<p align="center"><img src="images/Chapter-V/sprint-4/trello.jpg" alt="Tablero del Sprint 4 el 28/11/2026: 21 tarjetas en Done y T-82 en To-Review." width="800"><br><sub>Tablero del Sprint 4 el 28/11/2026: 21 tarjetas en Done y T-82 en To-Review.</sub></p>
+![Tablero del Sprint 4 el 28/11/2026: 21 tarjetas en Done y T-82 en To-Review.](images/Chapter-V/sprint-4/trello.jpg)
+
+*Tablero del Sprint 4 el 28/11/2026: 21 tarjetas en Done y T-82 en To-Review.*
 
 El objetivo del Sprint 4 es corregir los problemas de usabilidad hallados en la validación, proteger los Web Services, integrar un servicio externo y publicar las versiones de los productos.
 
@@ -6081,71 +6012,129 @@ En el Sprint 4 se publicaron las correcciones de usabilidad, la autenticación p
 
 Capturas tomadas el 28/11/2026 al ejecutar en local la versión publicada, con la cuenta y los datos de demostración. El video de navegación del Sprint 4 está pendiente.
 
-<p align="center"><img src="images/Chapter-V/sprint-4/inicio-aviso-sos.jpg" alt="Inicio con el aviso de primer uso del botón SOS (T-87) y el menú «Help» (T-92)." width="800"><br><sub>Inicio con el aviso de primer uso del botón SOS (T-87) y el menú «Help» (T-92).</sub></p>
+![Inicio con el aviso de primer uso del botón SOS (T-87) y el menú «Help» (T-92).](images/Chapter-V/sprint-4/inicio-aviso-sos.jpg)
 
-<p align="center"><img src="images/Chapter-V/sprint-4/inicio-accesos.jpg" alt="Accesos directos a contactos de confianza y orientación, y objetivo de Nubi (T-85, T-86)." width="800"><br><sub>Accesos directos a contactos de confianza y orientación, y objetivo de Nubi (T-85, T-86).</sub></p>
+*Inicio con el aviso de primer uso del botón SOS (T-87) y el menú «Help» (T-92).*
 
-<p align="center"><img src="images/Chapter-V/sprint-4/ayuda.jpg" alt="Sección de ayuda con el Modo SOS, la Red de Apoyo y el alcance profesional (T-84, T-88, T-92)." width="800"><br><sub>Sección de ayuda con el Modo SOS, la Red de Apoyo y el alcance profesional (T-84, T-88, T-92).</sub></p>
+![Accesos directos a contactos de confianza y orientación, y objetivo de Nubi (T-85, T-86).](images/Chapter-V/sprint-4/inicio-accesos.jpg)
 
-<p align="center"><img src="images/Chapter-V/sprint-4/modo-nino-pin.jpg" alt="PIN de adulto para salir del Modo niño (T-81)." width="800"><br><sub>PIN de adulto para salir del Modo niño (T-81).</sub></p>
+*Accesos directos a contactos de confianza y orientación, y objetivo de Nubi (T-85, T-86).*
 
-<p align="center"><img src="images/Chapter-V/sprint-4/burbujas.jpg" alt="Estímulo de burbujas con colores atenuados y burbujas más grandes (T-78, T-79)." width="800"><br><sub>Estímulo de burbujas con colores atenuados y burbujas más grandes (T-78, T-79).</sub></p>
+![Sección de ayuda con el Modo SOS, la Red de Apoyo y el alcance profesional (T-84, T-88, T-92).](images/Chapter-V/sprint-4/ayuda.jpg)
 
-<p align="center"><img src="images/Chapter-V/sprint-4/pictogramas-arasaac.jpg" alt="Búsqueda de pictogramas en ARASAAC con su atribución (T-94)." width="800"><br><sub>Búsqueda de pictogramas en ARASAAC con su atribución (T-94).</sub></p>
+*Sección de ayuda con el Modo SOS, la Red de Apoyo y el alcance profesional (T-84, T-88, T-92).*
 
-<p align="center"><img src="images/Chapter-V/sprint-4/compartir-reporte.jpg" alt="Reporte con las opciones de WhatsApp, correo y copia (T-91)." width="800"><br><sub>Reporte con las opciones de WhatsApp, correo y copia (T-91).</sub></p>
+![PIN de adulto para salir del Modo niño (T-81).](images/Chapter-V/sprint-4/modo-nino-pin.jpg)
 
-<p align="center"><img src="images/Chapter-V/sprint-4/invitacion.jpg" alt="Invitación pendiente que la cuenta invitada puede aceptar (T-90)." width="800"><br><sub>Invitación pendiente que la cuenta invitada puede aceptar (T-90).</sub></p>
+*PIN de adulto para salir del Modo niño (T-81).*
+
+![Estímulo de burbujas con colores atenuados y burbujas más grandes (T-78, T-79).](images/Chapter-V/sprint-4/burbujas.jpg)
+
+*Estímulo de burbujas con colores atenuados y burbujas más grandes (T-78, T-79).*
+
+![Búsqueda de pictogramas en ARASAAC con su atribución (T-94).](images/Chapter-V/sprint-4/pictogramas-arasaac.jpg)
+
+*Búsqueda de pictogramas en ARASAAC con su atribución (T-94).*
+
+![Reporte con las opciones de WhatsApp, correo y copia (T-91).](images/Chapter-V/sprint-4/compartir-reporte.jpg)
+
+*Reporte con las opciones de WhatsApp, correo y copia (T-91).*
+
+![Invitación pendiente que la cuenta invitada puede aceptar (T-90).](images/Chapter-V/sprint-4/invitacion.jpg)
+
+*Invitación pendiente que la cuenta invitada puede aceptar (T-90).*
 
 Las capturas siguientes corresponden a las tareas T-97 a T-99 (commit 158f234 del Frontend, en local).
 
-<p align="center"><img src="images/Chapter-V/sprint-4/cinco-sentidos.jpg" alt="Ejercicio «Los cinco sentidos», uno de los tres nuevos (T-97)." width="800"><br><sub>Ejercicio «Los cinco sentidos», uno de los tres nuevos (T-97).</sub></p>
+![Ejercicio «Los cinco sentidos», uno de los tres nuevos (T-97).](images/Chapter-V/sprint-4/cinco-sentidos.jpg)
 
-<p align="center"><img src="images/Chapter-V/sprint-4/te-ayudo.jpg" alt="Pregunta de efectividad al terminar un momento de calma (T-98)." width="800"><br><sub>Pregunta de efectividad al terminar un momento de calma (T-98).</sub></p>
+*Ejercicio «Los cinco sentidos», uno de los tres nuevos (T-97).*
 
-<p align="center"><img src="images/Chapter-V/sprint-4/progreso-efectividad.jpg" alt="Progreso: cuánto ayudó cada recurso (T-98)." width="800"><br><sub>Progreso: cuánto ayudó cada recurso (T-98).</sub></p>
+![Pregunta de efectividad al terminar un momento de calma (T-98).](images/Chapter-V/sprint-4/te-ayudo.jpg)
 
-<p align="center"><img src="images/Chapter-V/sprint-4/guardar-dibujo.jpg" alt="Dibujo guardado desde el lienzo tranquilo (T-99)." width="800"><br><sub>Dibujo guardado desde el lienzo tranquilo (T-99).</sub></p>
+*Pregunta de efectividad al terminar un momento de calma (T-98).*
 
-<p align="center"><img src="images/Chapter-V/sprint-4/galeria.jpg" alt="Galería de dibujos en el perfil, con descarga y borrado (T-99)." width="800"><br><sub>Galería de dibujos en el perfil, con descarga y borrado (T-99).</sub></p>
+![Progreso: cuánto ayudó cada recurso (T-98).](images/Chapter-V/sprint-4/progreso-efectividad.jpg)
 
-**Versión desplegada en escritorio** (capturas del 01/12/2026 en https://nubi-frontend-7793.web.app, con la cuenta de demostración):
+*Progreso: cuánto ayudó cada recurso (T-98).*
 
-<p align="center"><img src="images/Chapter-V/sprint-4/web-inicio.jpg" alt="Inicio: estado de ánimo, resumen y rutina del día." width="800"><br><sub>Inicio: estado de ánimo, resumen y rutina del día.</sub></p>
+![Dibujo guardado desde el lienzo tranquilo (T-99).](images/Chapter-V/sprint-4/guardar-dibujo.jpg)
 
-<p align="center"><img src="images/Chapter-V/sprint-4/web-rutina.jpg" alt="Rutina visual." width="800"><br><sub>Rutina visual.</sub></p>
+*Dibujo guardado desde el lienzo tranquilo (T-99).*
 
-<p align="center"><img src="images/Chapter-V/sprint-4/web-calma.jpg" alt="Rincón de calma, con los ejercicios nuevos." width="800"><br><sub>Rincón de calma, con los ejercicios nuevos.</sub></p>
+![Galería de dibujos en el perfil, con descarga y borrado (T-99).](images/Chapter-V/sprint-4/galeria.jpg)
 
-<p align="center"><img src="images/Chapter-V/sprint-4/web-comunicacion.jpg" alt="Comunicación Asistida, con la explicación de «Entendí» y «No entendí» (T-80)." width="800"><br><sub>Comunicación Asistida, con la explicación de «Entendí» y «No entendí» (T-80).</sub></p>
+*Galería de dibujos en el perfil, con descarga y borrado (T-99).*
 
-<p align="center"><img src="images/Chapter-V/sprint-4/web-progreso.jpg" alt="Progreso, con «Cuánto le ayudó» (T-98)." width="800"><br><sub>Progreso, con «Cuánto le ayudó» (T-98).</sub></p>
+**Versión desplegada en escritorio** (capturas del 01/12/2026 en [Frontend Web Application](https://nubi-frontend-7793.web.app), con la cuenta de demostración):
 
-<p align="center"><img src="images/Chapter-V/sprint-4/web-red-apoyo.jpg" alt="Red de apoyo, con su explicación (T-84)." width="800"><br><sub>Red de apoyo, con su explicación (T-84).</sub></p>
+![Inicio: estado de ánimo, resumen y rutina del día.](images/Chapter-V/sprint-4/web-inicio.jpg)
 
-<p align="center"><img src="images/Chapter-V/sprint-4/web-perfil.jpg" alt="Perfil del niño, con «Sus dibujos» (T-99) y la explicación de archivar (T-83)." width="800"><br><sub>Perfil del niño, con «Sus dibujos» (T-99) y la explicación de archivar (T-83).</sub></p>
+*Inicio: estado de ánimo, resumen y rutina del día.*
 
-<p align="center"><img src="images/Chapter-V/sprint-4/web-sos.jpg" alt="Modo SOS, con su explicación (T-84)." width="800"><br><sub>Modo SOS, con su explicación (T-84).</sub></p>
+![Rutina visual.](images/Chapter-V/sprint-4/web-rutina.jpg)
 
-<p align="center"><img src="images/Chapter-V/sprint-4/web-ayuda.jpg" alt="Sección de ayuda (T-92)." width="800"><br><sub>Sección de ayuda (T-92).</sub></p>
+*Rutina visual.*
 
-<p align="center"><img src="images/Chapter-V/sprint-4/web-plan.jpg" alt="Cuenta y plan." width="800"><br><sub>Cuenta y plan.</sub></p>
+![Rincón de calma, con los ejercicios nuevos.](images/Chapter-V/sprint-4/web-calma.jpg)
+
+*Rincón de calma, con los ejercicios nuevos.*
+
+![Comunicación Asistida, con la explicación de «Entendí» y «No entendí» (T-80).](images/Chapter-V/sprint-4/web-comunicacion.jpg)
+
+*Comunicación Asistida, con la explicación de «Entendí» y «No entendí» (T-80).*
+
+![Progreso, con «Cuánto le ayudó» (T-98).](images/Chapter-V/sprint-4/web-progreso.jpg)
+
+*Progreso, con «Cuánto le ayudó» (T-98).*
+
+![Red de apoyo, con su explicación (T-84).](images/Chapter-V/sprint-4/web-red-apoyo.jpg)
+
+*Red de apoyo, con su explicación (T-84).*
+
+![Perfil del niño, con «Sus dibujos» (T-99) y la explicación de archivar (T-83).](images/Chapter-V/sprint-4/web-perfil.jpg)
+
+*Perfil del niño, con «Sus dibujos» (T-99) y la explicación de archivar (T-83).*
+
+![Modo SOS, con su explicación (T-84).](images/Chapter-V/sprint-4/web-sos.jpg)
+
+*Modo SOS, con su explicación (T-84).*
+
+![Sección de ayuda (T-92).](images/Chapter-V/sprint-4/web-ayuda.jpg)
+
+*Sección de ayuda (T-92).*
+
+![Cuenta y plan.](images/Chapter-V/sprint-4/web-plan.jpg)
+
+*Cuenta y plan.*
 
 **Versión desplegada en Mobile Web Browser** (viewport de 390 px):
 
-<p align="center"><img src="images/Chapter-IV/mobile/web-mockup-1.png" alt="Inicio, Rincón de calma y Comunicación en móvil." width="800"><br><sub>Inicio, Rincón de calma y Comunicación en móvil.</sub></p>
+![Inicio, Rincón de calma y Comunicación en móvil.](images/Chapter-IV/mobile/web-mockup-1.png)
 
-<p align="center"><img src="images/Chapter-IV/mobile/web-mockup-2.png" alt="Rutina, Modo SOS y Red de apoyo en móvil." width="800"><br><sub>Rutina, Modo SOS y Red de apoyo en móvil.</sub></p>
+*Inicio, Rincón de calma y Comunicación en móvil.*
 
-<p align="center"><img src="images/Chapter-IV/mobile/web-mockup-3.png" alt="Perfil, Progreso y Ayuda en móvil." width="800"><br><sub>Perfil, Progreso y Ayuda en móvil.</sub></p>
+![Rutina, Modo SOS y Red de apoyo en móvil.](images/Chapter-IV/mobile/web-mockup-2.png)
+
+*Rutina, Modo SOS y Red de apoyo en móvil.*
+
+![Perfil, Progreso y Ayuda en móvil.](images/Chapter-IV/mobile/web-mockup-3.png)
+
+*Perfil, Progreso y Ayuda en móvil.*
 
 **Landing Page desplegado:**
 
-<p align="center"><img src="images/Chapter-V/sprint-4/landing-hero.jpg" alt="Portada del Landing Page." width="800"><br><sub>Portada del Landing Page.</sub></p>
+![Portada del Landing Page.](images/Chapter-V/sprint-4/landing-hero.jpg)
 
-<p align="center"><img src="images/Chapter-V/sprint-4/landing-planes.jpg" alt="Planes del Landing Page." width="800"><br><sub>Planes del Landing Page.</sub></p>
+*Portada del Landing Page.*
 
-<p align="center"><img src="images/Chapter-IV/mobile/landing-mockup-1.png" alt="Landing Page en móvil: portada, Modo SOS y planes." width="800"><br><sub>Landing Page en móvil: portada, Modo SOS y planes.</sub></p>
+![Planes del Landing Page.](images/Chapter-V/sprint-4/landing-planes.jpg)
+
+*Planes del Landing Page.*
+
+![Landing Page en móvil: portada, Modo SOS y planes.](images/Chapter-IV/mobile/landing-mockup-1.png)
+
+*Landing Page en móvil: portada, Modo SOS y planes.*
 
 **Video de navegación.**
 
@@ -6154,9 +6143,11 @@ Las capturas siguientes corresponden a las tareas T-97 a T-99 (commit 158f234 de
 | Archivo en Microsoft Stream | `Desktop 2026.11.15 - 21.32.19.05.mp4` |
 | Grabación | 15/11/2026, 21:32 |
 | Duración | 3:53 |
-| URL en Microsoft Stream | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a649_upc_edu_pe/IQAsLqtlTyxPRrcJLIkkbJAGAVXsJY7Vrii7Yesk4ZiHNcU?e=qy29z9 |
+| URL en Microsoft Stream | [Ver video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a649_upc_edu_pe/IQAsLqtlTyxPRrcJLIkkbJAGAVXsJY7Vrii7Yesk4ZiHNcU?e=qy29z9) |
 
-<p align="center"><img src="images/Chapter-V/sprint-4/video-navegacion-fotograma.png" alt="Fotograma del video de navegación: vista «Mi día» (0:13)." width="800"><br><sub>Fotograma del video de navegación: vista «Mi día» (0:13).</sub></p>
+![Fotograma del video de navegación: vista «Mi día» (0:13).](images/Chapter-V/sprint-4/video-navegacion-fotograma.png)
+
+*Fotograma del video de navegación: vista «Mi día» (0:13).*
 
 El video de navegación del Sprint 4 es el mismo del Sprint 3 (sección 5.2.3.5).
 
@@ -6180,7 +6171,9 @@ El [Swagger UI publicado](https://nubi-platform-backend.onrender.com/swagger-ui/
 
 **Servicio externo.** El formulario de nuevo pictograma consulta el API público de ARASAAC (`GET https://api.arasaac.org/v1/pictograms/{idioma}/search/{palabra}`) y guarda la dirección de la imagen elegida. Solo se envía la palabra buscada y la pantalla muestra la atribución: pictogramas de Sergio Palao, ARASAAC, Gobierno de Aragón, licencia CC BY-NC-SA. Según sus [condiciones de uso](https://arasaac.org/terms-of-use) (consultadas el 28/11/2026), la licencia excluye el uso en productos con fines comerciales: antes de comercializar Nubi con planes de pago hace falta una autorización o reemplazar este servicio.
 
-<p align="center"><img src="images/Chapter-V/sprint-4/swagger-produccion.jpg" alt="Swagger UI publicado con autorización por token" width="800"><br><sub>Swagger UI publicado, con el botón de autorización.</sub></p>
+![Swagger UI publicado con autorización por token](images/Chapter-V/sprint-4/swagger-produccion.jpg)
+
+*Swagger UI publicado, con el botón de autorización.*
 
 **Repositorio:** [Nubi.Platform.Backend](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend). **Commits relacionados con la documentación:** [5d8ab8c](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/5d8ab8c) y [79b0b49](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/79b0b49).
 
@@ -6199,17 +6192,21 @@ El [Swagger UI publicado](https://nubi-platform-backend.onrender.com/swagger-ui/
 | `POST /api/v1/profiles/{profileId}/drawings` | `{"imageData":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJA..."}` | `201` `{"id":2,"profileId":3,"imageData":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJA...","createdAt":"2026-12-01T08:34:37.711864200Z"}` | Guarda un dibujo PNG o JPEG. |
 | `DELETE /api/v1/profiles/{profileId}/drawings/{drawingId}` | Sin cuerpo | `204` Sin cuerpo | Borra un dibujo sin devolver datos. |
 
-<p align="center"><img src="images/Chapter-V/swagger-local/dibujos.jpg" alt="Swagger UI local: galería de dibujos de un perfil." width="800"><br><sub>Swagger UI local: galería de dibujos de un perfil.</sub></p>
+![Swagger UI local: galería de dibujos de un perfil.](images/Chapter-V/swagger-local/dibujos.jpg)
 
-<p align="center"><img src="images/Chapter-V/swagger-local/invitaciones.jpg" alt="Swagger UI local: invitaciones pendientes (la cuenta de la captura no tiene ninguna)." width="800"><br><sub>Swagger UI local: invitaciones pendientes (la cuenta de la captura no tiene ninguna).</sub></p>
+*Swagger UI local: galería de dibujos de un perfil.*
+
+![Swagger UI local: invitaciones pendientes (la cuenta de la captura no tiene ninguna).](images/Chapter-V/swagger-local/invitaciones.jpg)
+
+*Swagger UI local: invitaciones pendientes (la cuenta de la captura no tiene ninguna).*
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
 | Producto | Plataforma | Versión publicada | URL |
 |---|---|---|---|
-| Frontend Web Application | Firebase Hosting | `main` [158f234](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/158f234) | https://nubi-frontend-7793.web.app |
-| RESTful Web Services | Render | `main` [7a89e88](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/7a89e88) | https://nubi-platform-backend.onrender.com |
-| Landing Page | GitHub Pages | `master` [d38307e](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/d38307e) | https://asi0729-2620-7793-open-source.github.io/landing-page/ |
+| Frontend Web Application | Firebase Hosting | `main` [158f234](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commit/158f234) | [Frontend Web Application](https://nubi-frontend-7793.web.app) |
+| RESTful Web Services | Render | `main` [7a89e88](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/7a89e88) | [RESTful Web Services](https://nubi-platform-backend.onrender.com) |
+| Landing Page | GitHub Pages | `master` [d38307e](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/d38307e) | [Landing Page](https://asi0729-2620-7793-open-source.github.io/landing-page/) |
 
 Solicitudes de solo lectura sin token, el 28/11/2026 a las 07:13:
 
@@ -6236,21 +6233,31 @@ Tras el último despliegue, el 28/11/2026 a las 17:16: `/api/v1/profiles/1/drawi
 
 Capturas consultadas el 01/12/2026:
 
-<p align="center"><img src="images/Chapter-V/sprint-4/deploy-github-deployments.jpg" alt="Despliegues del Landing Page en GitHub Pages; el activo corresponde a la integración en master." width="800"><br><sub>Despliegues del Landing Page en GitHub Pages; el activo corresponde a la integración en master.</sub></p>
+![Despliegues del Landing Page en GitHub Pages; el activo corresponde a la integración en master.](images/Chapter-V/sprint-4/deploy-github-deployments.jpg)
 
-<p align="center"><img src="images/Chapter-V/sprint-4/deploy-firebase-hosting.jpg" alt="Firebase Hosting: versiones publicadas el 28/11/2026 (las cuentas de correo se ocultaron)." width="800"><br><sub>Firebase Hosting: versiones publicadas el 28/11/2026 (las cuentas de correo se ocultaron).</sub></p>
+*Despliegues del Landing Page en GitHub Pages; el activo corresponde a la integración en master.*
+
+![Firebase Hosting: versiones publicadas el 28/11/2026 (las cuentas de correo se ocultaron).](images/Chapter-V/sprint-4/deploy-firebase-hosting.jpg)
+
+*Firebase Hosting: versiones publicadas el 28/11/2026 (las cuentas de correo se ocultaron).*
 
 **Release [v1.0.0](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/releases/tag/v1.0.0) del Landing Page.** El 01/12/2026 se creó la rama [`release/1.0.0`](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/tree/release/1.0.0) desde `develop`, se etiquetó con `v1.0.0` la versión publicada en `master` ([d38307e](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/d38307e)) y se publicó el release en GitHub. Ambas ramas tenían el mismo contenido, por lo que no se agregó ningún commit ni cambió el sitio desplegado.
 
-<p align="center"><img src="images/Chapter-V/sprint-4/release-landing-v1.0.0.jpg" alt="Release v1.0.0 del Landing Page en GitHub." width="800"><br><sub>Release v1.0.0 del Landing Page en GitHub.</sub></p>
+![Release v1.0.0 del Landing Page en GitHub.](images/Chapter-V/sprint-4/release-landing-v1.0.0.jpg)
+
+*Release v1.0.0 del Landing Page en GitHub.*
 
 **Web Services en Render.** El servicio `nubi-platform-backend` es un servicio web con Docker en el plan gratuito. Se despliega de forma automática desde la rama `main` del repositorio espejo y su último despliegue es el commit `7a89e88` (estado Live). El panel muestra cinco despliegues: dos de las versiones `1.1.0` y `1.2.0` y tres del 28/11/2026.
 
-<p align="center"><img src="images/Chapter-V/sprint-4/render-deploys.png" alt="Render: despliegues del servicio nubi-platform-backend." width="800"><br><sub>Render: despliegues del servicio nubi-platform-backend.</sub></p>
+![Render: despliegues del servicio nubi-platform-backend.](images/Chapter-V/sprint-4/render-deploys.png)
+
+*Render: despliegues del servicio nubi-platform-backend.*
 
 **Variables de entorno.** Al 01/12/2026 el servicio definía `SPRING_PROFILES_ACTIVE` y `NUBI_DEMO_ENABLED` (Render oculta sus valores), sin `NUBI_TOKEN_SECRET` ni una variable de conexión a una base de datos. Las variables de Brevo y `NUBI_TOKEN_SECRET` se agregaron el 02/12/2026.
 
-<p align="center"><img src="images/Chapter-V/sprint-4/render-environment.jpg" alt="Render: variables de entorno del servicio (valores ocultos)." width="800"><br><sub>Render: variables de entorno del servicio (valores ocultos).</sub></p>
+![Render: variables de entorno del servicio (valores ocultos).](images/Chapter-V/sprint-4/render-environment.jpg)
+
+*Render: variables de entorno del servicio (valores ocultos).*
 
 **Correos de invitación con Brevo.** El 02/12/2026 se integró en `main` de los Web Services el envío de correos mediante la API de Brevo y se publicó en Render. Al invitar a un cuidador (`POST /api/v1/profiles/{profileId}/caregivers` o `POST /api/v1/invitations/{profileId}`), el adaptador `BrevoEmailAdapter` envía un correo con el enlace de registro de la cuenta afiliada: `{frontend}/registro?perfil=…&rol=…&correo=…`. El envío es de mejor esfuerzo: si falta la API key, la invitación se guarda y solo se registra un aviso en el log.
 
@@ -6285,13 +6292,21 @@ El Sprint no muestra una colaboración equilibrada: los commits de los productos
 
 GitHub Insights desde el 15/11/2026, consultado el 01/12/2026. Las barras superiores son semanales e incluyen la semana anterior al corte; las cifras por integrante cuentan desde el 15/11.
 
-<p align="center"><img src="images/Chapter-V/sprint-4/insights-tb2-frontend.jpg" alt="Frontend Web Application: 5 commits de LeonardoLopez138." width="800"><br><sub>Frontend Web Application: 5 commits de LeonardoLopez138.</sub></p>
+![Frontend Web Application: 5 commits de LeonardoLopez138.](images/Chapter-V/sprint-4/insights-tb2-frontend.jpg)
 
-<p align="center"><img src="images/Chapter-V/sprint-4/insights-tb2-backend.jpg" alt="Web Services: 5 commits de LeonardoLopez138." width="800"><br><sub>Web Services: 5 commits de LeonardoLopez138.</sub></p>
+*Frontend Web Application: 5 commits de LeonardoLopez138.*
 
-<p align="center"><img src="images/Chapter-V/sprint-4/insights-tb2-landing.jpg" alt="Landing Page: 5 commits de LeonardoLopez138." width="800"><br><sub>Landing Page: 5 commits de LeonardoLopez138.</sub></p>
+![Web Services: 5 commits de LeonardoLopez138.](images/Chapter-V/sprint-4/insights-tb2-backend.jpg)
 
-<p align="center"><img src="images/Chapter-V/sprint-4/insights-tb2-informe.jpg" alt="Informe: 23 commits de LeonardoLopez138 y 6 de u20241a195-cmd." width="800"><br><sub>Informe: 23 commits de LeonardoLopez138 y 6 de u20241a195-cmd.</sub></p>
+*Web Services: 5 commits de LeonardoLopez138.*
+
+![Landing Page: 5 commits de LeonardoLopez138.](images/Chapter-V/sprint-4/insights-tb2-landing.jpg)
+
+*Landing Page: 5 commits de LeonardoLopez138.*
+
+![Informe: 23 commits de LeonardoLopez138 y 6 de u20241a195-cmd.](images/Chapter-V/sprint-4/insights-tb2-informe.jpg)
+
+*Informe: 23 commits de LeonardoLopez138 y 6 de u20241a195-cmd.*
 
 **Commits del repositorio del informe desde el 15/11/2026:**
 
@@ -6329,21 +6344,33 @@ GitHub Insights desde el 15/11/2026, consultado el 01/12/2026. Las barras superi
 
 GitHub Insights de cada producto, consultado el 28/11/2026 (rama principal, últimos tres meses, sin merges). Las cifras acumulan todos los Sprints; GitHub suma en `LeonardoLopez138` los commits hechos con el nombre `Deiko-138`.
 
-<p align="center"><img src="images/Chapter-V/sprint-4/insights-backend.jpg" alt="Web Services: LeonardoLopez138 54 commits, u20241a195-cmd 32, nahiryn8 23 y Dan-trax 19 entre los visibles." width="800"><br><sub>Web Services: LeonardoLopez138 54 commits, u20241a195-cmd 32, nahiryn8 23 y Dan-trax 19 entre los visibles.</sub></p>
+![Web Services: LeonardoLopez138 54 commits, u20241a195-cmd 32, nahiryn8 23 y Dan-trax 19 entre los visibles.](images/Chapter-V/sprint-4/insights-backend.jpg)
 
-<p align="center"><img src="images/Chapter-V/sprint-4/insights-frontend.jpg" alt="Frontend Web Application: LeonardoLopez138 65 commits, u20241a195-cmd 17, nahiryn8 16 y joanfpp2-ai 10 entre los visibles." width="800"><br><sub>Frontend Web Application: LeonardoLopez138 65 commits, u20241a195-cmd 17, nahiryn8 16 y joanfpp2-ai 10 entre los visibles.</sub></p>
+*Web Services: LeonardoLopez138 54 commits, u20241a195-cmd 32, nahiryn8 23 y Dan-trax 19 entre los visibles.*
 
-<p align="center"><img src="images/Chapter-V/sprint-4/insights-landing.jpg" alt="Landing Page: LeonardoLopez138 17 commits, nahiryn8 3, u20241a195-cmd 1 y joanfpp2-ai 1." width="800"><br><sub>Landing Page: LeonardoLopez138 17 commits, nahiryn8 3, u20241a195-cmd 1 y joanfpp2-ai 1.</sub></p>
+![Frontend Web Application: LeonardoLopez138 65 commits, u20241a195-cmd 17, nahiryn8 16 y joanfpp2-ai 10 entre los visibles.](images/Chapter-V/sprint-4/insights-frontend.jpg)
+
+*Frontend Web Application: LeonardoLopez138 65 commits, u20241a195-cmd 17, nahiryn8 16 y joanfpp2-ai 10 entre los visibles.*
+
+![Landing Page: LeonardoLopez138 17 commits, nahiryn8 3, u20241a195-cmd 1 y joanfpp2-ai 1.](images/Chapter-V/sprint-4/insights-landing.jpg)
+
+*Landing Page: LeonardoLopez138 17 commits, nahiryn8 3, u20241a195-cmd 1 y joanfpp2-ai 1.*
 
 No había Pull Requests abiertos en los cuatro repositorios al 01/12/2026.
 
 Historial de commits del 28/11/2026 en la rama estable de cada producto (consultado el 01/12/2026):
 
-<p align="center"><img src="images/Chapter-V/sprint-4/commits-frontend.jpg" alt="Frontend Web Application." width="800"><br><sub>Frontend Web Application.</sub></p>
+![Frontend Web Application.](images/Chapter-V/sprint-4/commits-frontend.jpg)
 
-<p align="center"><img src="images/Chapter-V/sprint-4/commits-backend.jpg" alt="RESTful Web Services." width="800"><br><sub>RESTful Web Services.</sub></p>
+*Frontend Web Application.*
 
-<p align="center"><img src="images/Chapter-V/sprint-4/commits-landing.jpg" alt="Landing Page." width="800"><br><sub>Landing Page.</sub></p>
+![RESTful Web Services.](images/Chapter-V/sprint-4/commits-backend.jpg)
+
+*RESTful Web Services.*
+
+![Landing Page.](images/Chapter-V/sprint-4/commits-landing.jpg)
+
+*Landing Page.*
 
 ##### Aporte acumulado de cada integrante en la organización de GitHub
 
@@ -6493,7 +6520,7 @@ El proceso de validación para cada segmento se compone de tres momentos: (1) la
 
 ### 5.3.2. Registro de Entrevistas
 
-**Validation Interviews Link:** https://l1nq.com/j0ayo4q
+**[Validation Interviews](https://l1nq.com/j0ayo4q)**
 
 A continuación se registran las entrevistas de validación realizadas por segmento. Para cada entrevista se consigna el nombre y apellidos del participante, su edad, su distrito de residencia, un screenshot de un cuadro del video, el enlace al video alojado en Microsoft Stream, indicando el timing donde inicia la entrevista y su duración, y un resumen descriptivo de las principales apreciaciones del entrevistado respecto a las tareas asignadas. De acuerdo con lo planificado por el equipo, se realizan 3 entrevistas por segmento.
 
@@ -6547,7 +6574,7 @@ A continuación se registran las entrevistas de validación realizadas por segme
     <tr>
       <td style="padding: 7px 14px; border: 1px solid #cfd8dc;">
         <strong>Link de la entrevista:</strong>
-        <a href="https://sl1nk.com/afwspd9">https://sl1nk.com/afwspd9</a>
+        <a href="https://sl1nk.com/afwspd9">Ver video de la entrevista</a>
       </td>
     </tr>
   </table>
@@ -6615,7 +6642,7 @@ A continuación se registran las entrevistas de validación realizadas por segme
     <tr>
       <td style="padding: 7px 14px; border: 1px solid #cfd8dc;">
         <strong>Link de la entrevista:</strong>
-        <a href="https://sl1nk.com/8hkzzhv">https://sl1nk.com/8hkzzhv</a>
+        <a href="https://sl1nk.com/8hkzzhv">Ver video de la entrevista</a>
       </td>
     </tr>
   </table>
@@ -6683,7 +6710,7 @@ A continuación se registran las entrevistas de validación realizadas por segme
     <tr>
       <td style="padding: 7px 14px; border: 1px solid #cfd8dc;">
         <strong>Link de la entrevista:</strong>
-        <a href="https://l1nq.com/j0ayo4q">https://l1nq.com/j0ayo4q</a>
+        <a href="https://l1nq.com/j0ayo4q">Ver video de la entrevista</a>
       </td>
     </tr>
   </table>
@@ -6753,7 +6780,7 @@ A continuación se registran las entrevistas de validación realizadas por segme
     <tr>
       <td style="padding: 7px 14px; border: 1px solid #cfd8dc;">
         <strong>Link de la entrevista:</strong>
-        <a href="https://l1nq.com/9b4k53f">https://l1nq.com/9b4k53f</a>
+        <a href="https://l1nq.com/9b4k53f">Ver video de la entrevista</a>
       </td>
     </tr>
   </table>
@@ -6821,7 +6848,7 @@ A continuación se registran las entrevistas de validación realizadas por segme
     <tr>
       <td style="padding: 7px 14px; border: 1px solid #cfd8dc;">
         <strong>Link de la entrevista:</strong>
-        <a href="https://l1nq.com/ufha8sm">https://l1nq.com/ufha8sm</a>
+        <a href="https://l1nq.com/ufha8sm">Ver video de la entrevista</a>
       </td>
     </tr>
   </table>
@@ -6889,7 +6916,7 @@ A continuación se registran las entrevistas de validación realizadas por segme
     <tr>
       <td style="padding: 7px 14px; border: 1px solid #cfd8dc;">
         <strong>Link de la entrevista:</strong>
-        <a href="https://l1nq.com/j0ayo4q">https://l1nq.com/j0ayo4q</a>
+        <a href="https://l1nq.com/j0ayo4q">Ver video de la entrevista</a>
       </td>
     </tr>
   </table>
@@ -6984,8 +7011,8 @@ Después de las sesiones de validación, el equipo evalúa la experiencia de Nub
 
 | Producto | Enlace |
 |---|---|
-| Nubi, Landing Page | https://asi0729-2620-7793-open-source.github.io/landing-page/ |
-| Nubi, Frontend Web Application | https://nubi-frontend-7793.web.app |
+| Nubi, Landing Page | [Nubi, Landing Page](https://asi0729-2620-7793-open-source.github.io/landing-page/) |
+| Nubi, Frontend Web Application | [Nubi, Frontend Web Application](https://nubi-frontend-7793.web.app) |
 
 #### Tareas a evaluar
 
@@ -7094,7 +7121,7 @@ Cada ficha describe un problema de la tabla resumen, con su captura de pantalla 
 
 **Captura de pantalla:**
 
-<p align="center"><img src="images/Chapter-V/heuristics-problem-1.png" alt="Escena de burbujas flotantes del Rincón de calma" width="700"></p>
+![Escena de burbujas flotantes del Rincón de calma](images/Chapter-V/heuristics-problem-1.png)
 
 *Escena de burbujas flotantes del Rincón de calma (versión del 14 de noviembre de 2026, que usa tonos suaves).*
 
@@ -7110,11 +7137,11 @@ Cada ficha describe un problema de la tabla resumen, con su captura de pantalla 
 
 **Captura de pantalla:**
 
-<p align="center"><img src="images/Chapter-V/heuristics-problem-2.png" alt="Círculo «Respira» de la sesión de burbujas" width="700"></p>
+![Círculo «Respira» de la sesión de burbujas](images/Chapter-V/heuristics-problem-2.png)
 
 *Sesión de burbujas flotantes, con el círculo «Respira» marcado.*
 
-<p align="center"><img src="images/Chapter-V/heuristics-problem-2b.png" alt="Sesión «Respiración del globo» para comparar el tamaño del globo." width="700"></p>
+![Sesión «Respiración del globo» para comparar el tamaño del globo.](images/Chapter-V/heuristics-problem-2b.png)
 
 *Sesión «Respiración del globo» para comparar el tamaño del globo.*
 
@@ -7130,7 +7157,7 @@ Cada ficha describe un problema de la tabla resumen, con su captura de pantalla 
 
 **Captura de pantalla:**
 
-<p align="center"><img src="images/Chapter-V/heuristics-problem-3.png" alt="Botones Entendí y No entendí del tablero" width="700"></p>
+![Botones Entendí y No entendí del tablero](images/Chapter-V/heuristics-problem-3.png)
 
 *Panel «Por atender» de Comunicación, con los botones «Entendí» y «No entendí» marcados.*
 
@@ -7146,7 +7173,7 @@ Cada ficha describe un problema de la tabla resumen, con su captura de pantalla 
 
 **Captura de pantalla:**
 
-<p align="center"><img src="images/Chapter-V/heuristics-problem-4.png" alt="Botón Adultos del modo niño" width="700"></p>
+![Botón Adultos del modo niño](images/Chapter-V/heuristics-problem-4.png)
 
 *Modo niño, con el botón «Adultos» marcado.*
 
@@ -7162,7 +7189,7 @@ Cada ficha describe un problema de la tabla resumen, con su captura de pantalla 
 
 **Captura de pantalla:**
 
-<p align="center"><img src="images/Chapter-V/heuristics-problem-5.png" alt="Rutina visual con el botón de editar" width="700"></p>
+![Rutina visual con el botón de editar](images/Chapter-V/heuristics-problem-5.png)
 
 *Rutina visual, con el botón de editar un paso marcado. En la versión del 14 de noviembre este botón abre el diálogo «Editar paso» en la misma pantalla, por lo que no se reprodujo el salto al perfil del niño.*
 
@@ -7178,7 +7205,7 @@ Cada ficha describe un problema de la tabla resumen, con su captura de pantalla 
 
 **Captura de pantalla:**
 
-<p align="center"><img src="images/Chapter-V/heuristics-problem-6.png" alt="Opción Archivar del perfil del niño" width="700"></p>
+![Opción Archivar del perfil del niño](images/Chapter-V/heuristics-problem-6.png)
 
 *Perfil del niño, con la opción «Archivar» marcada.*
 
@@ -7194,11 +7221,11 @@ Cada ficha describe un problema de la tabla resumen, con su captura de pantalla 
 
 **Captura de pantalla:**
 
-<p align="center"><img src="images/Chapter-V/heuristics-problem-7.png" alt="Pantalla del Modo SOS" width="700"></p>
+![Pantalla del Modo SOS](images/Chapter-V/heuristics-problem-7.png)
 
 *Pantalla del Modo SOS.*
 
-<p align="center"><img src="images/Chapter-V/heuristics-problem-7b.png" alt="Pantalla de Red de Apoyo y Seguimiento." width="700"></p>
+![Pantalla de Red de Apoyo y Seguimiento.](images/Chapter-V/heuristics-problem-7b.png)
 
 *Pantalla de Red de Apoyo y Seguimiento.*
 
@@ -7214,7 +7241,7 @@ Cada ficha describe un problema de la tabla resumen, con su captura de pantalla 
 
 **Captura de pantalla:**
 
-<p align="center"><img src="images/Chapter-V/heuristics-problem-8.png" alt="Menú lateral de Inicio" width="700"></p>
+![Menú lateral de Inicio](images/Chapter-V/heuristics-problem-8.png)
 
 *Inicio, con el menú lateral de navegación marcado.*
 
@@ -7230,7 +7257,7 @@ Cada ficha describe un problema de la tabla resumen, con su captura de pantalla 
 
 **Captura de pantalla:**
 
-<p align="center"><img src="images/Chapter-V/heuristics-problem-9.png" alt="Hero del Landing Page" width="700"></p>
+![Hero del Landing Page](images/Chapter-V/heuristics-problem-9.png)
 
 *Hero del Landing Page.*
 
@@ -7246,7 +7273,7 @@ Cada ficha describe un problema de la tabla resumen, con su captura de pantalla 
 
 **Captura de pantalla:**
 
-<p align="center"><img src="images/Chapter-V/heuristics-problem-10.png" alt="Botón Modo SOS del menú lateral" width="700"></p>
+![Botón Modo SOS del menú lateral](images/Chapter-V/heuristics-problem-10.png)
 
 *Inicio, con el botón «Modo SOS» del menú lateral marcado.*
 
@@ -7262,7 +7289,7 @@ Cada ficha describe un problema de la tabla resumen, con su captura de pantalla 
 
 **Captura de pantalla:**
 
-<p align="center"><img src="images/Chapter-V/heuristics-problem-11.png" alt="Red de Apoyo y Seguimiento" width="700"></p>
+![Red de Apoyo y Seguimiento](images/Chapter-V/heuristics-problem-11.png)
 
 *Red de Apoyo y Seguimiento, con el texto sobre reportes para el terapeuta y el acceso a cuidadores y contactos marcados.*
 
@@ -7285,7 +7312,7 @@ Este segundo formato revisa directamente la aplicación publicada, en lugar de l
 
 ##### Aplicación inspeccionada
 
-Nubi: https://nubi-frontend-7793.web.app/
+Nubi: [Frontend Web Application](https://nubi-frontend-7793.web.app/)
 
 ##### Tareas inspeccionadas
 
@@ -7327,7 +7354,7 @@ Los hallazgos se ordenan según la heurística de Nielsen que violan.
 
 **Captura de pantalla:**
 
-<p align="center"><img src="images/Chapter-V/Evidencia_1_heuristicas.png" alt="Evidencia del problema en la Web Application" width="700"></p>
+![Evidencia del problema en la Web Application](images/Chapter-V/Evidencia_1_heuristicas.png)
 
 **Recomendación:** Mostrar un estado de carga explícito en el arranque y en cualquier petición que supere un umbral (p. ej. 3–5 s): spinner con mensaje *"Preparando tu espacio, esto puede tardar hasta un minuto…"*. Considerar un keep-alive periódico (ping cada 10–15 min) o un servicio con instancias siempre activas para eliminar la espera.
 
@@ -7343,7 +7370,7 @@ Los hallazgos se ordenan según la heurística de Nielsen que violan.
 
 **Captura de pantalla:**
 
-<p align="center"><img src="images/Chapter-V/Evidencia_2_heuristicas.png" alt="Evidencia del problema en la Web Application" width="700"></p>
+![Evidencia del problema en la Web Application](images/Chapter-V/Evidencia_2_heuristicas.png)
 
 **Recomendación:** Crear la vista "Invitaciones pendientes" (por ejemplo, alerta en `/inicio` o sección en `/perfil`) que liste las invitaciones con estado `PENDING` y exponga un botón "Aceptar invitación" que invoque `acceptInvitation()`. Mientras tanto, eliminar o habilitar el método para no mantener código sin uso que engañe al revisor.
 
@@ -7359,7 +7386,7 @@ Los hallazgos se ordenan según la heurística de Nielsen que violan.
 
 **Captura de pantalla:**
 
-<p align="center"><img src="images/Chapter-V/Evidencia_3_heuristicas.png" alt="Evidencia del problema en la Web Application" width="700"></p>
+![Evidencia del problema en la Web Application](images/Chapter-V/Evidencia_3_heuristicas.png)
 
 **Recomendación:** Ofrecer acciones directas: botón "Compartir por WhatsApp" (`https://wa.me/?text=…`), "Compartir por correo" (`mailto:?subject=&body=`) y "Descargar PDF". Mantener "Copiar" como opción secundaria, y registrar la fecha real de compartido en el reporte para que el estado sea verificable.
 
@@ -7375,7 +7402,7 @@ Los hallazgos se ordenan según la heurística de Nielsen que violan.
 
 **Captura de pantalla:**
 
-<p align="center"><img src="images/Chapter-V/Evidencia_4_heuristicas.png" alt="Evidencia del problema en la Web Application" width="700"></p>
+![Evidencia del problema en la Web Application](images/Chapter-V/Evidencia_4_heuristicas.png)
 
 **Recomendación:** Agregar un ítem "Ayuda" en el menú con: (a) glosario ilustrado de conceptos clave, (b) guías cortas paso a paso por tarea ("¿Cómo creo una rutina?"), y (c) ayuda contextual (tooltips) en los flujos críticos (SOS, registro, invitación de cuidadores). Priorizar que el contenido sea consultable en momentos de estrés: mensajes cortos, con pictogramas y accesibles desde cualquier pantalla.
 
@@ -7460,11 +7487,11 @@ En ese muestreo no se observan las escenas de testimonios ni de planes de la est
 | Título | `upc-pre-202620-1asi0729-7793-macally-about-the-product-sprint-3` |
 | Formato | mp4                                                               |
 | Duración | 3:53                                                              |     
-| URL en Microsoft Stream | https://sl1nk.com/mu0ny5n                                         |
-| URL en YouTube (incrustado en el Landing Page) | https://www.youtube.com/watch?v=utaBaLFhlOQ (duración 4:16) |
+| URL en Microsoft Stream | [Ver video en Microsoft Stream](https://sl1nk.com/mu0ny5n)                                         |
+| URL en YouTube (incrustado en el Landing Page) | [Ver video en YouTube](https://www.youtube.com/watch?v=utaBaLFhlOQ) (duración 4:16) |
 | Responsable | Leonardo Lopez                                                    |
 
-<p align="center"><img src="images/Chapter-V/abouth%20the%20product.png" alt="Captura de pantalla del video About-the-Product" width="800"></p>
+![Captura de pantalla del video About-the-Product](images/Chapter-V/abouth%20the%20product.png)
 
 ![Abouth the super product.png](images/Chapter-V/Abouth%20the%20super%20product.png)
 
@@ -7476,7 +7503,7 @@ La versión final del video About-the-Product se publicó en YouTube. Se revisó
 |---|---|
 | Título | About the Product - NUBI |
 | Plataforma | YouTube |
-| URL | https://youtu.be/HCR0_OSVIfQ |
+| URL | [Ver video en YouTube](https://youtu.be/HCR0_OSVIfQ) |
 | Duración | 3:14 |
 
 | Minutos (aprox.) | Contenido |
@@ -7588,7 +7615,7 @@ El equipo de Macally está formado por cinco estudiantes que desarrollan Nubi, u
 | Título | `upc-pre-202620-1asi0729-7793-macally-about-the-team-sprint-3`                                                                                                                                                                                                                                                       |
 | Formato | mp4                                                                                                                                                                                                                                                                                                                  |
 | Duración | 8:51                                                                                                                                                                                                                                                                                                                 |
-| URL en Microsoft Stream | https://sl1nk.com/penfp1q                                                                                                                                                                                                                                                                                            |
+| URL en Microsoft Stream | [Ver video en Microsoft Stream](https://sl1nk.com/penfp1q)                                                                                                                                                                                                                                                                                            |
 | Contenido | Escenas de sesiones de trabajo del equipo, narración del proceso, retrospectiva del grupo y el testimonio de cada integrante sobre sus actividades y los outcomes alcanzados. La duración sugerida es de 10 minutos: 5 de retrospectiva del grupo y 1 por cada uno de los cinco testimonios (Anexo C del enunciado). |
 
 ![img.png](images/Chapter-V/img.png)
@@ -7605,85 +7632,85 @@ El equipo de Macally está formado por cinco estudiantes que desarrollan Nubi, u
 | 00:04:20 | Testimonio 4: Yngrid Ruiz (nombre rotulado en el video) |
 | 00:05:57 | Testimonio 5 |
 
-En esta versión no se observan las escenas de trabajo ni la retrospectiva del grupo. **Versión en YouTube.** El video «About the team» está publicado en YouTube (https://youtu.be/dgvrsCgmUmw, canal Deiko138, 720p, duración 6:51, revisado el 01/12/2026 con fotogramas y sin audio). Sus secuencias coinciden con las de la tabla anterior: portada y cinco testimonios, sin escenas de trabajo ni retrospectiva. El Landing Page reproduce un archivo `videos/About the team.mp4`, no la versión de YouTube.
+En esta versión no se observan las escenas de trabajo ni la retrospectiva del grupo. **Versión en YouTube.** El video «About the team» está publicado en YouTube ([video en YouTube](https://youtu.be/dgvrsCgmUmw), canal Deiko138, 720p, duración 6:51, revisado el 01/12/2026 con fotogramas y sin audio). Sus secuencias coinciden con las de la tabla anterior: portada y cinco testimonios, sin escenas de trabajo ni retrospectiva. El Landing Page reproduce un archivo `videos/About the team.mp4`, no la versión de YouTube.
 
 <div style="page-break-before: always;"></div>
 
 # Bibliografía
 
-ACM/IEEE-CS Joint Task Force on Software Engineering Ethics and Professional Practices. (1999). *Software Engineering Code of Ethics and Professional Practice* (Versión 5.2). https://ethics.acm.org/code-of-ethics/software-engineering-code/
+ACM/IEEE-CS Joint Task Force on Software Engineering Ethics and Professional Practices. (1999). *Software Engineering Code of Ethics and Professional Practice* (Versión 5.2). [Ver fuente](https://ethics.acm.org/code-of-ethics/software-engineering-code/)
 
-American Psychiatric Association. (2022). *Diagnostic and statistical manual of mental disorders* (5.ª ed., texto rev.). https://doi.org/10.1176/appi.books.9780890425787
+American Psychiatric Association. (2022). *Diagnostic and statistical manual of mental disorders* (5.ª ed., texto rev.). [Ver fuente](https://doi.org/10.1176/appi.books.9780890425787)
 
-Brandolini, A. (2021). *Introducing EventStorming*. Leanpub. https://leanpub.com/introducing_eventstorming
+Brandolini, A. (2021). *Introducing EventStorming*. Leanpub. [Ver fuente](https://leanpub.com/introducing_eventstorming)
 
-Brown, S. (s. f.). *The C4 model for visualising software architecture*. https://c4model.com/
+Brown, S. (s. f.). *The C4 model for visualising software architecture*. [Ver fuente](https://c4model.com/)
 
-Colegio de Ingenieros del Perú. (s. f.). *Código de ética*. https://www.cip.org.pe/
+Colegio de Ingenieros del Perú. (s. f.). *Código de ética*. [Ver fuente](https://www.cip.org.pe/)
 
-Congreso de la República del Perú. (2011). *Ley N.° 29733: Ley de protección de datos personales*. https://cdn.www.gob.pe/uploads/document/file/272360/Ley%20N%C2%BA%2029733.pdf.pdf?v=1618338779
+Congreso de la República del Perú. (2011). *Ley N.° 29733: Ley de protección de datos personales*. [Ver fuente](https://cdn.www.gob.pe/uploads/document/file/272360/Ley%20N%C2%BA%2029733.pdf.pdf?v=1618338779)
 
-Congreso de la República del Perú. (2014). *Ley N.° 30150: Ley de protección de las personas con trastorno del espectro autista (TEA)*. https://www.gob.pe/institucion/minsa/normas-legales/197052-30150
+Congreso de la República del Perú. (2014). *Ley N.° 30150: Ley de protección de las personas con trastorno del espectro autista (TEA)*. [Ver fuente](https://www.gob.pe/institucion/minsa/normas-legales/197052-30150)
 
-Conventional Commits. (s. f.). *Conventional Commits 1.0.0*. https://www.conventionalcommits.org/
+Conventional Commits. (s. f.). *Conventional Commits 1.0.0*. [Ver fuente](https://www.conventionalcommits.org/)
 
-Driessen, V. (2010). *A successful Git branching model*. https://nvie.com/posts/a-successful-git-branching-model/
+Driessen, V. (2010). *A successful Git branching model*. [Ver fuente](https://nvie.com/posts/a-successful-git-branching-model/)
 
 Evans, E. (2003). *Domain-driven design: Tackling complexity in the heart of software*. Addison-Wesley.
 
-Gobierno de Aragón. (s. f.). *Condiciones de uso*. ARASAAC. https://arasaac.org/terms-of-use
+Gobierno de Aragón. (s. f.). *Condiciones de uso*. ARASAAC. [Ver fuente](https://arasaac.org/terms-of-use)
 
-Google. (s. f.). *Angular coding style guide*. https://angular.dev/style-guide
+Google. (s. f.). *Angular coding style guide*. [Ver fuente](https://angular.dev/style-guide)
 
-Google. (s. f.). *Angular Material*. https://material.angular.dev/
+Google. (s. f.). *Angular Material*. [Ver fuente](https://material.angular.dev/)
 
-Google. (s. f.). *Google HTML/CSS style guide*. https://google.github.io/styleguide/htmlcssguide.html
+Google. (s. f.). *Google HTML/CSS style guide*. [Ver fuente](https://google.github.io/styleguide/htmlcssguide.html)
 
-Google. (s. f.). *Google Java style guide*. https://google.github.io/styleguide/javaguide.html
+Google. (s. f.). *Google Java style guide*. [Ver fuente](https://google.github.io/styleguide/javaguide.html)
 
-Google. (s. f.). *Google TypeScript style guide*. https://google.github.io/styleguide/tsguide.html
+Google. (s. f.). *Google TypeScript style guide*. [Ver fuente](https://google.github.io/styleguide/tsguide.html)
 
 Gothelf, J., y Seiden, J. (2021). *Lean UX: Creating great products with agile teams* (3.ª ed.). O'Reilly Media.
 
-Iadarola, S., Levato, L., Harrison, B., Smith, T., Lecavalier, L., Johnson, C., Swiezy, N., Bearss, K., y Scahill, L. (2018). Teaching parents behavioral strategies for autism spectrum disorder (ASD): Effects on stress, strain, and competence. *Journal of Autism and Developmental Disorders, 48*(4), 1031–1040. https://doi.org/10.1007/s10803-017-3339-2
+Iadarola, S., Levato, L., Harrison, B., Smith, T., Lecavalier, L., Johnson, C., Swiezy, N., Bearss, K., y Scahill, L. (2018). Teaching parents behavioral strategies for autism spectrum disorder (ASD): Effects on stress, strain, and competence. *Journal of Autism and Developmental Disorders, 48*(4), 1031–1040. [Ver fuente](https://doi.org/10.1007/s10803-017-3339-2)
 
-Infobae. (2024, 2 de abril). *Más de 77.000 casos de autismo atendidos en Perú en el 2023 por el Ministerio de Salud*. https://www.infobae.com/america/agencias/2024/04/02/mas-de-77000-casos-de-autismo-atendidos-en-peru-en-el-2023-por-el-ministerio-de-salud/
+Infobae. (2024, 2 de abril). *Más de 77.000 casos de autismo atendidos en Perú en el 2023 por el Ministerio de Salud*. [Ver fuente](https://www.infobae.com/america/agencias/2024/04/02/mas-de-77000-casos-de-autismo-atendidos-en-peru-en-el-2023-por-el-ministerio-de-salud/)
 
-Instituto Nacional de Estadística e Informática. (2025). *Estadísticas de las tecnologías de información y comunicación en los hogares: Abril-mayo-junio 2025* [Informe técnico]. https://www.inei.gob.pe/media/MenuRecursivo/boletines/informetecnico_tics_iit25.pdf
+Instituto Nacional de Estadística e Informática. (2025). *Estadísticas de las tecnologías de información y comunicación en los hogares: Abril-mayo-junio 2025* [Informe técnico]. [Ver fuente](https://www.inei.gob.pe/media/MenuRecursivo/boletines/informetecnico_tics_iit25.pdf)
 
-Microsoft. (2016). *Inclusive design toolkit*. https://inclusive.microsoft.design/
+Microsoft. (2016). *Inclusive design toolkit*. [Ver fuente](https://inclusive.microsoft.design/)
 
-Nielsen, J. (1994a). *10 usability heuristics for user interface design*. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
+Nielsen, J. (1994a). *10 usability heuristics for user interface design*. Nielsen Norman Group. [Ver fuente](https://www.nngroup.com/articles/ten-usability-heuristics/)
 
-Nielsen, J. (1994b). *Severity ratings for usability problems*. Nielsen Norman Group. https://www.nngroup.com/articles/how-to-rate-the-severity-of-usability-problems/
+Nielsen, J. (1994b). *Severity ratings for usability problems*. Nielsen Norman Group. [Ver fuente](https://www.nngroup.com/articles/how-to-rate-the-severity-of-usability-problems/)
 
-Nottingham, M., Wilde, E., y Dalal, S. (2023). *Problem details for HTTP APIs* (RFC 9457). Internet Engineering Task Force. https://www.rfc-editor.org/rfc/rfc9457
+Nottingham, M., Wilde, E., y Dalal, S. (2023). *Problem details for HTTP APIs* (RFC 9457). Internet Engineering Task Force. [Ver fuente](https://www.rfc-editor.org/rfc/rfc9457)
 
-OpenAPI Initiative. (2021). *OpenAPI Specification v3.1.0*. https://spec.openapis.org/oas/v3.1.0
+OpenAPI Initiative. (2021). *OpenAPI Specification v3.1.0*. [Ver fuente](https://spec.openapis.org/oas/v3.1.0)
 
-Oracle. (s. f.). *MySQL 8.0 reference manual*. https://dev.mysql.com/doc/refman/8.0/en/
+Oracle. (s. f.). *MySQL 8.0 reference manual*. [Ver fuente](https://dev.mysql.com/doc/refman/8.0/en/)
 
-Organización Mundial de la Salud. (2025). *Autismo* [Ficha descriptiva]. https://www.who.int/es/news-room/fact-sheets/detail/autism-spectrum-disorders
+Organización Mundial de la Salud. (2025). *Autismo* [Ficha descriptiva]. [Ver fuente](https://www.who.int/es/news-room/fact-sheets/detail/autism-spectrum-disorders)
 
-Preston-Werner, T. (s. f.). *Semantic Versioning 2.0.0*. https://semver.org/
+Preston-Werner, T. (s. f.). *Semantic Versioning 2.0.0*. [Ver fuente](https://semver.org/)
 
-Progressa Lean. (s. f.). *5W+2H: Técnica de análisis de problemas*. https://www.progressalean.com/5w2h-tecnica-de-analisis-de-problemas/
+Progressa Lean. (s. f.). *5W+2H: Técnica de análisis de problemas*. [Ver fuente](https://www.progressalean.com/5w2h-tecnica-de-analisis-de-problemas/)
 
 Rosenfeld, L., Morville, P., y Arango, J. (2015). *Information architecture: For the web and beyond* (4.ª ed.). O'Reilly Media.
 
-Shaw, K. A., Williams, S., Patrick, M. E., Valencia-Prado, M., Durkin, M. S., Howerton, E. M., Ladd-Acosta, C. M., Pas, E. T., Bakian, A. V., Bartholomew, P., Nieves-Muñoz, N., Sidwell, K., Alford, A., Bilder, D. A., DiRienzo, M., Fitzgerald, R. T., Furnier, S. M., Hudson, A. E., Pokoski, O. M., . . . Maenner, M. J. (2025). Prevalence and early identification of autism spectrum disorder among children aged 4 and 8 years — Autism and Developmental Disabilities Monitoring Network, 16 sites, United States, 2022. *MMWR Surveillance Summaries, 74*(2), 1–22. https://doi.org/10.15585/mmwr.ss7402a1
+Shaw, K. A., Williams, S., Patrick, M. E., Valencia-Prado, M., Durkin, M. S., Howerton, E. M., Ladd-Acosta, C. M., Pas, E. T., Bakian, A. V., Bartholomew, P., Nieves-Muñoz, N., Sidwell, K., Alford, A., Bilder, D. A., DiRienzo, M., Fitzgerald, R. T., Furnier, S. M., Hudson, A. E., Pokoski, O. M., . . . Maenner, M. J. (2025). Prevalence and early identification of autism spectrum disorder among children aged 4 and 8 years — Autism and Developmental Disabilities Monitoring Network, 16 sites, United States, 2022. *MMWR Surveillance Summaries, 74*(2), 1–22. [Ver fuente](https://doi.org/10.15585/mmwr.ss7402a1)
 
-Spring. (s. f.). *Spring Boot reference documentation*. https://docs.spring.io/spring-boot/
+Spring. (s. f.). *Spring Boot reference documentation*. [Ver fuente](https://docs.spring.io/spring-boot/)
 
-springdoc. (s. f.). *springdoc-openapi*. https://springdoc.org/
+springdoc. (s. f.). *springdoc-openapi*. [Ver fuente](https://springdoc.org/)
 
-TVPerú. (2024, 2 de abril). *Día Mundial de Concienciación del Autismo: Conoce la cifra de personas con TEA en el Perú*. https://www.tvperu.gob.pe/novedades/tvperu/dia-mundial-de-concienciacion-del-autismo-conoce-la-cifra-de-personas-con-tea-en-el-peru
+TVPerú. (2024, 2 de abril). *Día Mundial de Concienciación del Autismo: Conoce la cifra de personas con TEA en el Perú*. [Ver fuente](https://www.tvperu.gob.pe/novedades/tvperu/dia-mundial-de-concienciacion-del-autismo-conoce-la-cifra-de-personas-con-tea-en-el-peru)
 
-Wang, T., Ma, Y., Du, X., Li, C., Peng, Z., Wang, Y., y Zhou, H. (2024). Digital interventions for autism spectrum disorders: A systematic review and meta-analysis. *Pediatric Investigation, 8*(3), 224–236. https://doi.org/10.1002/ped4.12417
+Wang, T., Ma, Y., Du, X., Li, C., Peng, Z., Wang, Y., y Zhou, H. (2024). Digital interventions for autism spectrum disorders: A systematic review and meta-analysis. *Pediatric Investigation, 8*(3), 224–236. [Ver fuente](https://doi.org/10.1002/ped4.12417)
 
-World Wide Web Consortium. (2018). *Web Content Accessibility Guidelines (WCAG) 2.1*. https://www.w3.org/TR/WCAG21/
+World Wide Web Consortium. (2018). *Web Content Accessibility Guidelines (WCAG) 2.1*. [Ver fuente](https://www.w3.org/TR/WCAG21/)
 
-Xu, F., Gage, N., Zeng, S., Zhang, M., Iun, A., O'Riordan, M., y Kim, E. (2026). The use of digital interventions for children and adolescents with autism spectrum disorder—A meta-analysis. *Journal of Autism and Developmental Disorders, 56*(2), 499–515. https://doi.org/10.1007/s10803-024-06563-4
+Xu, F., Gage, N., Zeng, S., Zhang, M., Iun, A., O'Riordan, M., y Kim, E. (2026). The use of digital interventions for children and adolescents with autism spectrum disorder—A meta-analysis. *Journal of Autism and Developmental Disorders, 56*(2), 499–515. [Ver fuente](https://doi.org/10.1007/s10803-024-06563-4)
 
 <div style="page-break-before: always;"></div>
 
@@ -7693,19 +7720,19 @@ Xu, F., Gage, N., Zeng, S., Zhang, M., Iun, A., O'Riordan, M., y Kim, E. (2026).
 
 | Entrega | Título | Enlace (Microsoft Stream) |
 |---|---|---|
-| AV1 | upc-pre-202620-1asi0729-7793-macally-expo-av1 | https://l1nq.com/ifai3vh |
-| TB1 | upc-pre-202620-1asi0729-7793-macally-expo-tb1 | https://sl1nk.com/hlvh67w |
-| AV2 | upc-pre-202620-1asi0729-7793-macally-expo-av2 | https://l1nq.com/2mn7pnv |
-| AV2 (Sprint 3) | upc-pre-202620-1asi0729-7793-macally-product-navigation-sprint-3 | https://sl1nk.com/mu0ny5n |
-| AV2 | upc-pre-202620-1asi0729-7793-macally-validation-sprint-3 | https://l1nq.com/j0ayo4q |
-| AV2 | upc-pre-202620-1asi0729-7793-macally-about-the-product-sprint-3 | https://sl1nk.com/mu0ny5n |
-| AV2 | upc-pre-202620-1asi0729-7793-macally-about-the-team-sprint-3 | https://sl1nk.com/penfp1q |
-| AV2 | About-the-Product en YouTube | https://www.youtube.com/watch?v=utaBaLFhlOQ |
-| AV2 | About-the-Team incrustado en el Landing Page | https://asi0729-2620-7793-open-source.github.io/landing-page/ |
-| TB2 | About-the-Team en YouTube | https://youtu.be/dgvrsCgmUmw |
+| AV1 | upc-pre-202620-1asi0729-7793-macally-expo-av1 | [Video de exposición AV1](https://l1nq.com/ifai3vh) |
+| TB1 | upc-pre-202620-1asi0729-7793-macally-expo-tb1 | [Video de exposición TB1](https://sl1nk.com/hlvh67w) |
+| AV2 | upc-pre-202620-1asi0729-7793-macally-expo-av2 | [Video de exposición AV2](https://l1nq.com/2mn7pnv) |
+| AV2 (Sprint 3) | upc-pre-202620-1asi0729-7793-macally-product-navigation-sprint-3 | [Video de navegación del Sprint 3](https://sl1nk.com/mu0ny5n) |
+| AV2 | upc-pre-202620-1asi0729-7793-macally-validation-sprint-3 | [Video de entrevistas de validación](https://l1nq.com/j0ayo4q) |
+| AV2 | upc-pre-202620-1asi0729-7793-macally-about-the-product-sprint-3 | [Video About-the-Product (Sprint 3)](https://sl1nk.com/mu0ny5n) |
+| AV2 | upc-pre-202620-1asi0729-7793-macally-about-the-team-sprint-3 | [Video About-the-Team (Sprint 3)](https://sl1nk.com/penfp1q) |
+| AV2 | About-the-Product en YouTube | [Video About-the-Product en YouTube](https://www.youtube.com/watch?v=utaBaLFhlOQ) |
+| AV2 | About-the-Team incrustado en el Landing Page | [Video About-the-Team incrustado en el Landing Page](https://asi0729-2620-7793-open-source.github.io/landing-page/) |
+| TB2 | About-the-Team en YouTube | [Video About-the-Team en YouTube](https://youtu.be/dgvrsCgmUmw) |
 | TB2 | upc-pre-202620-1asi0729-7793-macally-expo-tb2 | No entregado |
-| TB2 (Sprint 4) | upc-pre-202620-1asi0729-7793-macally-product-navigation-sprint-4 (mismo video del Sprint 3) | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a649_upc_edu_pe/IQAsLqtlTyxPRrcJLIkkbJAGAVXsJY7Vrii7Yesk4ZiHNcU?e=qy29z9 |
-| TB2 | About the Product - NUBI (versión final, YouTube) | https://youtu.be/HCR0_OSVIfQ |
+| TB2 (Sprint 4) | upc-pre-202620-1asi0729-7793-macally-product-navigation-sprint-4 (mismo video del Sprint 3) | [Video de navegación del Sprint 4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a649_upc_edu_pe/IQAsLqtlTyxPRrcJLIkkbJAGAVXsJY7Vrii7Yesk4ZiHNcU?e=qy29z9) |
+| TB2 | About the Product - NUBI (versión final, YouTube) | [Video About the Product - NUBI](https://youtu.be/HCR0_OSVIfQ) |
 | TB2 | upc-pre-202620-1asi0729-7793-macally-about-the-team-sprint-4 | No entregado |
 
 <div style="page-break-before: always;"></div>
@@ -7714,26 +7741,26 @@ Xu, F., Gage, N., Zeng, S., Zhang, M., Iun, A., O'Riordan, M., y Kim, E. (2026).
 
 | Artefacto | Herramienta | Enlace |
 |---|---|---|
-| Landing Page desplegado | GitHub Pages | https://asi0729-2620-7793-open-source.github.io/landing-page/ |
-| Repositorio del Landing Page | GitHub | https://github.com/ASI0729-2620-7793-Open-Source/landing-page |
-| Frontend Web Application desplegada | Firebase Hosting | https://nubi-frontend-7793.web.app (enlace corto anterior: https://tinyurl.com/2xu8w6kb) |
-| Repositorio de la Frontend Web Application | GitHub | https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend |
-| API simulada (json-server) desplegada, reemplazada en el Sprint 3 | Render | https://nubi-api-x7sz.onrender.com/api |
-| Repositorio del Informe del Proyecto | GitHub | https://github.com/ASI0729-2620-7793-Open-Source/Macally |
-| Wireframes, Mock-ups y Prototipos | Figma | https://www.figma.com/design/WGr7DojMDH0m122pRirLJw/NUBI |
+| Landing Page desplegado | GitHub Pages | [Landing Page desplegado](https://asi0729-2620-7793-open-source.github.io/landing-page/) |
+| Repositorio del Landing Page | GitHub | [Repositorio del Landing Page](https://github.com/ASI0729-2620-7793-Open-Source/landing-page) |
+| Frontend Web Application desplegada | Firebase Hosting | [Frontend Web Application desplegada](https://nubi-frontend-7793.web.app) (enlace corto anterior: [enlace corto](https://tinyurl.com/2xu8w6kb)) |
+| Repositorio de la Frontend Web Application | GitHub | [Repositorio de la Frontend Web Application](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend) |
+| API simulada (json-server) desplegada, reemplazada en el Sprint 3 | Render | [API simulada (json-server) desplegada, reemplazada en el Sprint 3](https://nubi-api-x7sz.onrender.com/api) |
+| Repositorio del Informe del Proyecto | GitHub | [Repositorio del Informe del Proyecto](https://github.com/ASI0729-2620-7793-Open-Source/Macally) |
+| Wireframes, Mock-ups y Prototipos | Figma | [Wireframes, Mock-ups y Prototipos](https://www.figma.com/design/WGr7DojMDH0m122pRirLJw/NUBI) |
 | User Personas, User Journey Maps, Empathy Maps e Impact Map | UXPressia | Sin enlace publicado; imágenes en [`images/Chapter-II`](images/Chapter-II) y [`images/Chapter-III`](images/Chapter-III) |
-| Product Backlog y Sprint Backlog | Trello | https://trello.com/invite/b/6a925979f57ffeff764561f2/ATTI06bb5078c424824a45a5c057b3d5eb8dDAC5961D/product-backlog |
+| Product Backlog y Sprint Backlog | Trello | [Product Backlog y Sprint Backlog](https://trello.com/invite/b/6a925979f57ffeff764561f2/ATTI06bb5078c424824a45a5c057b3d5eb8dDAC5961D/product-backlog) |
 | Wireflows y User Flows | Imágenes en el repositorio | [Wireflows y User Flow general](https://github.com/ASI0729-2620-7793-Open-Source/Macally/tree/develop/images/Chapter-IV) y [User Flows por objetivo](https://github.com/ASI0729-2620-7793-Open-Source/Macally/tree/develop/images/Chapter-IV/userflows) |
 | Big Picture y Design-Level Event Storming | Imágenes en el repositorio | [Big Picture](https://github.com/ASI0729-2620-7793-Open-Source/Macally/tree/develop/images/Chapter-II), [Design-Level](https://github.com/ASI0729-2620-7793-Open-Source/Macally/tree/develop/images/Chapter-IV) e [IAM y Rutina Visual](https://github.com/ASI0729-2620-7793-Open-Source/Macally/tree/develop/images/Chapter-IV/event-storming) |
 | Diagramas C4, de clases y de base de datos | Imágenes en el repositorio del informe | Carpeta [`images/Chapter-IV`](images/Chapter-IV) |
-| Release v1.0.0 del Landing Page | GitHub | https://github.com/ASI0729-2620-7793-Open-Source/landing-page/releases/tag/v1.0.0 |
-| Sprint Backlog 1 | Trello | https://tinyurl.com/25y7b883 |
-| Sprint Backlog 2 | Trello | https://tinyurl.com/2afdpsnp |
-| Repositorio de los RESTful Web Services | GitHub | https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend |
-| RESTful Web Services desplegados | Render (Docker, plan gratuito) | https://nubi-platform-backend.onrender.com |
-| Documentación OpenAPI (Swagger UI) | Web Services desplegados | https://nubi-platform-backend.onrender.com/swagger-ui/index.html |
+| Release v1.0.0 del Landing Page | GitHub | [Release v1.0.0 del Landing Page](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/releases/tag/v1.0.0) |
+| Sprint Backlog 1 | Trello | [Sprint Backlog 1](https://tinyurl.com/25y7b883) |
+| Sprint Backlog 2 | Trello | [Sprint Backlog 2](https://tinyurl.com/2afdpsnp) |
+| Repositorio de los RESTful Web Services | GitHub | [Repositorio de los RESTful Web Services](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend) |
+| RESTful Web Services desplegados | Render (Docker, plan gratuito) | [RESTful Web Services desplegados](https://nubi-platform-backend.onrender.com) |
+| Documentación OpenAPI (Swagger UI) | Web Services desplegados | [Documentación OpenAPI (Swagger UI)](https://nubi-platform-backend.onrender.com/swagger-ui/index.html) |
 | Contrato de la API de Perfil y Personalización | Repositorio de los Web Services (rama `develop`) | `docs/api-perfil-personalizacion.md` |
-| Sprint Backlog 3 | Trello | https://trello.com/b/HCIZ8lA6/sprint-3-nubi |
-| Video About-the-Product | Microsoft Stream | https://sl1nk.com/mu0ny5n |
-| Sprint Backlog 4 | Trello | https://trello.com/invite/b/6b0aa57e390b290ace30bca3/ATTIb1db4fc8b6244d3aa90b230aaf1623f22A933843/sprint-4-nubi |
-| Servicio externo de pictogramas (condiciones de uso) | ARASAAC | https://arasaac.org/terms-of-use |
+| Sprint Backlog 3 | Trello | [Sprint Backlog 3](https://trello.com/b/HCIZ8lA6/sprint-3-nubi) |
+| Video About-the-Product | Microsoft Stream | [Video About-the-Product](https://sl1nk.com/mu0ny5n) |
+| Sprint Backlog 4 | Trello | [Sprint Backlog 4](https://trello.com/invite/b/6b0aa57e390b290ace30bca3/ATTIb1db4fc8b6244d3aa90b230aaf1623f22A933843/sprint-4-nubi) |
+| Servicio externo de pictogramas (condiciones de uso) | ARASAAC | [Servicio externo de pictogramas (condiciones de uso)](https://arasaac.org/terms-of-use) |
