@@ -102,6 +102,7 @@
 | TB2-10  | 01/12/2026 | Lopez Torres, Leonardo Gabriel | Product Backlog con las 64 historias en Trello (3.3), inicios de las entrevistas en el video consolidado (2.2.2) y cuadro del video del prototipo móvil (4.5). |
 | TB2-11  | 02/12/2026 | Lopez Torres, Leonardo Gabriel | Videos de exposición de AV1, TB1 y AV2 (Anexo A), video de navegación de los Sprints 3 y 4 (5.2.3.5 y 5.2.4.5), video About-the-Product final en YouTube (5.4) y video About-the-Team en YouTube. |
 | TB2-12  | 02/12/2026 | Lopez Torres, Leonardo Gabriel | Integración de correos de invitación con Brevo: variables de entorno en Render, verificación del remitente y prueba (5.1.4 y 5.2.4.7). |
+| TB2-13  | 02/12/2026 | Lopez Torres, Leonardo Gabriel | Verificación de los Web Services desplegados con las invitaciones por correo (5.2.4.7) y enlaces con texto e imágenes en sintaxis Markdown en el informe unido. |
 
 </div>
 
@@ -6274,6 +6275,18 @@ La configuración se lee de variables de entorno, que se definen en Render en **
 Brevo solo envía desde remitentes verificados, por lo que la cuenta `u20241g022@upc.edu.pe` se confirma desde su bandeja antes del primer envío. La prueba consiste en ingresar a la Frontend Web Application, invitar a un cuidador desde **Red de apoyo** con un correo propio y comprobar que llega el mensaje de NUBI con el enlace de registro. Si no llega, los logs de Render indican la causa: `401` si la API key es incorrecta o un rechazo del remitente si no está verificado. La API key se compartió entre los integrantes por chat, por lo que se generará una nueva en Brevo (**SMTP & API → API Keys**) y se reemplazará en Render.
 
 Las integraciones con PayPal (cambio de plan) y Gotenberg (reportes en PDF) están implementadas, pero no se configuraron en este despliegue; sin sus variables, el resto de los Web Services funciona sin cambios.
+
+**Verificación del 02/12/2026.** El despliegue activo corresponde a `main` [b036961](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/b036961) (`chore(release): merge develop into main`), que incluye las invitaciones por correo. Sobre ese commit, las 157 pruebas automáticas pasan sin fallos ni errores, y el contrato OpenAPI publica 107 operaciones en 82 rutas.
+
+| Prueba sobre el despliegue | Resultado |
+|---|---|
+| Swagger UI, contrato OpenAPI y catálogos públicos | `200` |
+| Rutas protegidas sin token o con un token inválido | `401` |
+| Ingreso con la cuenta de demostración | `200`, devuelve el token |
+| Perfil, cuidadores, tablero CAA, rutina, recursos de calma, sesiones, dibujos, suscripción e invitaciones con token | `200` |
+| Perfil de otra cuenta | `404` |
+| Invitación de un cuidador (`POST /api/v1/invitations/1`) | `201`, invitación `PENDING` con vencimiento a los 7 días |
+| Estado de los reportes PDF | `gotenberg: false`, porque Gotenberg no está configurado |
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
