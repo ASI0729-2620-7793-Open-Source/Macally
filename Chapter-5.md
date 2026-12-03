@@ -361,7 +361,7 @@ Los Web Services desplegados deben proporcionar soporte a los principales domini
 
 La URL base correspondiente a los RESTful Web Services será:
 
-Los Web Services se publican en **Render** como un servicio Docker del plan gratuito, a partir de un espejo del repositorio (`LeonardoLopez138/nubi-platform-backend`, remoto `render`). Se activa el perfil de Spring `render` (`SPRING_PROFILES_ACTIVE=render`), que usa una base de datos **H2 en memoria en modo MySQL**: los datos de demostración se reinician cuando el servicio se reinicia y el plan gratuito tarda cerca de un minuto en despertar tras un periodo sin uso. Para una base de datos persistente el repositorio incluye el script `docs/deploy/azure-mysql-setup.sql` y las variables `DB_URL`, `DB_USERNAME` y `DB_PASSWORD`.
+Los Web Services se publican en **Render** como un servicio Docker del plan gratuito, a partir de un espejo del repositorio (`LeonardoLopez138/nubi-platform-backend`, remoto `render`). Se activa el perfil de Spring `render` (`SPRING_PROFILES_ACTIVE=render`), que usa una base de datos **H2 en memoria en modo MySQL**: los datos de demostración se reinician cuando el servicio se reinicia y el plan gratuito tarda cerca de un minuto en despertar tras un periodo sin uso. Para una base de datos persistente el repositorio incluye el script `docs/deploy/azure-mysql-setup.sql` y las variables `DB_URL`, `DB_USERNAME` y `DB_PASSWORD`. Las credenciales de los servicios externos (Brevo para los correos, PayPal para los pagos y Gotenberg para los reportes en PDF) también se definen como variables de entorno en Render; la configuración de Brevo se detalla en la sección 5.2.4.7.
 
 **RESTful Web Services URL:** https://nubi-platform-backend.onrender.com
 
@@ -1154,7 +1154,6 @@ De las 27 tareas del Sprint Backlog 3, 24 están en Done, 1 en In-Process (T-04)
 | T-64 | Acceso sin token | El escenario E2 de TS-05 se cumple desde el Sprint 4 (sección 5.2.4) |
 | T-52 | Publicar el release del Landing Page | [v1.0.0](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/releases/tag/v1.0.0) sobre `master` ([d38307e](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commit/d38307e)), publicada el 01/12/2026 |
 
-
 | Pictograma sonido                                                                                                                                                                                                                                                                                                       |      |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------|
 | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a649_upc_edu_pe/IQAsLqtlTyxPRrcJLIkkbJAGASJ3mOIEXLDpiWHipN5iFDM?e=0wBTIS&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D | ---  |
@@ -1470,23 +1469,15 @@ Vistas del **Landing Page**. Capturas del 01/12/2026 de la versión publicada, q
 
 **Video de navegación del Sprint 3** (`upc-pre-202620-1asi0729-7793-macally-product-navigation-sprint-3`): https://sl1nk.com/mu0ny5n (duración 3:53). Es la misma demostración del video About-the-Product; el recorrido por minutos está en la sección [5.4](#54-video-about-the-product).
 
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · 5.2.3.5 Execution Evidence for Sprint Review**
-
-- Falta el **video de navegación del Sprint 3** con el recorrido del Landing Page y de la Web Application (3 a 5 minutos por aplicación), con su captura y su enlace en Microsoft Stream.
-
 | Dato | Detalle |
 |---|---|
 | Título | `upc-pre-202620-1asi0729-7793-macally-product-navigation-sprint-3` |
-| Formato | mp4 |
-| Duración | **[POR COMPLETAR]** |
-| URL en Microsoft Stream | **[POR COMPLETAR]** |
-| Captura del video | **[POR COMPLETAR]** |
+| Archivo en Microsoft Stream | `Desktop 2026.11.15 - 21.32.19.05.mp4` |
+| Grabación | 15/11/2026, 21:32 |
+| Duración | 3:53 |
+| URL en Microsoft Stream | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a649_upc_edu_pe/IQAsLqtlTyxPRrcJLIkkbJAGAVXsJY7Vrii7Yesk4ZiHNcU?e=qy29z9 |
 
-- El enlace actual (`sl1nk.com/mu0ny5n`) es el del video About-the-Product: debe reemplazarse por el video propio de navegación.
-
-</div>
+<p align="center"><img src="images/Chapter-V/sprint-4/video-navegacion-fotograma.png" alt="Fotograma del video de navegación: vista «Mi día» (0:13)." width="800"><br><sub>Fotograma del video de navegación: vista «Mi día» (0:13).</sub></p>
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
@@ -2199,7 +2190,6 @@ La cifra «147 pruebas sin fallos» no se cumplía en `develop`; se cumple desde
 
 El 28/11/2026 la primera petición a los Web Services tras la inactividad tardó 126 s, y durante ese tiempo la Web Application quedó en blanco para una sesión ya iniciada. Esto confirma el problema B-1 de la evaluación heurística (5.3.3).
 
-
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
 Como el AV2 se entregó el 15/11/2026, los commits de ese día en adelante se registran también en la entrega TB2 (sección 5.2.4.8).
@@ -2315,14 +2305,6 @@ El repositorio del curso de Java ([-java-fundamentals-course-Macally](https://gi
 | Payano Puchuri, Joan Fabricio (`joanfpp2-ai`) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commits/develop/?author=joanfpp2-ai) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commits/develop/?author=joanfpp2-ai) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/-java-fundamentals-course-Macally/commits/main/?author=joanfpp2-ai) |
 | Ruiz Villegas, Yngrid Nahir (`nahiryn8`) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commits/develop/?author=nahiryn8) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commits/develop/?author=nahiryn8) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/-java-fundamentals-course-Macally/commits/main/?author=nahiryn8) |
 | Diaz Caruzo, Edgard Daniel (`Dan-trax`) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commits/develop/?author=Dan-trax) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commits/develop/?author=Dan-trax) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/-java-fundamentals-course-Macally/commits/main/?author=Dan-trax) |
-
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · 5.2.3.8 Team Collaboration Insights during Sprint**
-
-- En el periodo del Sprint 3, la Web Application y el Landing Page registran commits de un solo integrante. El aporte de los otros integrantes a esos productos consta en el Sprint 2 (tabla de la sección 5.2.4.8), no en este periodo.
-
-</div>
 
 ### 5.2.4. Sprint 4
 
@@ -2557,14 +2539,7 @@ Las capturas siguientes corresponden a las tareas T-97 a T-99 (commit 158f234 de
 
 <p align="center"><img src="images/Chapter-V/sprint-4/video-navegacion-fotograma.png" alt="Fotograma del video de navegación: vista «Mi día» (0:13)." width="800"><br><sub>Fotograma del video de navegación: vista «Mi día» (0:13).</sub></p>
 
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · 5.2.4.5 Execution Evidence for Sprint Review**
-
-- El video se grabó el 15/11/2026, antes de las correcciones del 28/11/2026, por lo que no muestra la ayuda, el PIN del Modo niño, los pictogramas de ARASAAC, los ejercicios nuevos, la efectividad ni la galería de dibujos.
-- Falta un video que muestre esos cambios, con el título `upc-pre-202620-1asi0729-7793-macally-product-navigation-sprint-4`.
-
-</div>
+El video de navegación del Sprint 4 es el mismo del Sprint 3 (sección 5.2.3.5).
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
@@ -2609,15 +2584,6 @@ El [Swagger UI publicado](https://nubi-platform-backend.onrender.com/swagger-ui/
 
 <p align="center"><img src="images/Chapter-V/swagger-local/invitaciones.jpg" alt="Swagger UI local: invitaciones pendientes (la cuenta de la captura no tiene ninguna)." width="800"><br><sub>Swagger UI local: invitaciones pendientes (la cuenta de la captura no tiene ninguna).</sub></p>
 
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · 5.2.4.6 Services Documentation Evidence for Sprint Review**
-
-- El contrato OpenAPI declara `200` en operaciones que responden `201` (registro y dibujos) o `204` (borrado de dibujos).
-- Las operaciones de invitaciones y cuidadores aparecen bajo `profile-controller`, sin resumen, y todavía piden la cabecera `X-Account-Id`.
-
-</div>
-
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
 | Producto | Plataforma | Versión publicada | URL |
@@ -2639,7 +2605,7 @@ Solicitudes de solo lectura sin token, el 28/11/2026 a las 07:13:
 
 Tras el último despliegue, el 28/11/2026 a las 17:16: `/api/v1/profiles/1/drawings` y `/api/v1/calming-resources?profileId=1` respondieron `401` sin token; el catálogo respondió `200` con once recursos; el contrato OpenAPI publicó 97 operaciones.
 
-**Limitaciones.** La base de datos del despliegue sigue en memoria (H2). El servicio no tiene definida la variable `NUBI_TOKEN_SECRET` en este registro, por lo que un reinicio invalida los tokens y la aplicación vuelve a pedir el ingreso. La API comprueba que la cuenta acompañe al perfil, pero no distingue permisos entre cuidador y terapeuta. El PIN del Modo niño se guarda solo en el dispositivo.
+**Limitaciones.** La base de datos del despliegue sigue en memoria (H2). Hasta el 01/12/2026 el servicio no tenía definida la variable `NUBI_TOKEN_SECRET`, por lo que un reinicio invalidaba los tokens y la aplicación volvía a pedir el ingreso; se agregó el 02/12/2026 (ver «Correos de invitación con Brevo»). La API comprueba que la cuenta acompañe al perfil, pero no distingue permisos entre cuidador y terapeuta. El PIN del Modo niño se guarda solo en el dispositivo.
 
 **Pasos realizados en el Sprint 4.** Cada cambio se desarrolló en una rama `feature/*`, se integró en `develop` y de allí en la rama estable (commits de la sección 5.2.4.4).
 
@@ -2663,18 +2629,25 @@ Capturas consultadas el 01/12/2026:
 
 <p align="center"><img src="images/Chapter-V/sprint-4/render-deploys.png" alt="Render: despliegues del servicio nubi-platform-backend." width="800"><br><sub>Render: despliegues del servicio nubi-platform-backend.</sub></p>
 
-**Variables de entorno.** El servicio define `SPRING_PROFILES_ACTIVE` y `NUBI_DEMO_ENABLED` (Render oculta sus valores). No define `NUBI_TOKEN_SECRET` ni una variable de conexión a una base de datos.
+**Variables de entorno.** Al 01/12/2026 el servicio definía `SPRING_PROFILES_ACTIVE` y `NUBI_DEMO_ENABLED` (Render oculta sus valores), sin `NUBI_TOKEN_SECRET` ni una variable de conexión a una base de datos. Las variables de Brevo y `NUBI_TOKEN_SECRET` se agregaron el 02/12/2026.
 
 <p align="center"><img src="images/Chapter-V/sprint-4/render-environment.jpg" alt="Render: variables de entorno del servicio (valores ocultos)." width="800"><br><sub>Render: variables de entorno del servicio (valores ocultos).</sub></p>
 
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
+**Correos de invitación con Brevo.** El 02/12/2026 se integró en `main` de los Web Services el envío de correos mediante la API de Brevo y se publicó en Render. Al invitar a un cuidador (`POST /api/v1/profiles/{profileId}/caregivers` o `POST /api/v1/invitations/{profileId}`), el adaptador `BrevoEmailAdapter` envía un correo con el enlace de registro de la cuenta afiliada: `{frontend}/registro?perfil=…&rol=…&correo=…`. El envío es de mejor esfuerzo: si falta la API key, la invitación se guarda y solo se registra un aviso en el log.
 
-**🟩 FALTA · 5.2.4.7 Software Deployment Evidence for Sprint Review**
+La configuración se lee de variables de entorno, que se definen en Render en **Environment → Edit → Add Environment Variable** y se aplican con **Save, rebuild, and deploy**. El 02/12/2026 se agregaron al servicio las cinco variables de la tabla, junto a `SPRING_PROFILES_ACTIVE` y `NUBI_DEMO_ENABLED`, con lo que el despliegue ya define `NUBI_TOKEN_SECRET`. Los valores secretos no se guardan en el repositorio ni en este informe.
 
-- Falta definir `NUBI_TOKEN_SECRET` en Render: sin ella, un reinicio invalida los tokens.
-- Falta una base de datos persistente: el servicio usa H2 en memoria.
+| Variable | Valor en producción | Uso |
+|---|---|---|
+| `NUBI_BREVO_API_KEY` | API key de Brevo (`xkeysib-…`, secreta) | Autenticación con la API de Brevo |
+| `NUBI_BREVO_SENDER_EMAIL` | `u20241g022@upc.edu.pe` | Remitente, verificado en Brevo (**Senders**) |
+| `NUBI_BREVO_SENDER_NAME` | `NUBI` | Nombre que aparece en la bandeja |
+| `NUBI_FRONTEND_BASE_URL` | `https://nubi-frontend-7793.web.app` | Base de los enlaces de registro del correo |
+| `NUBI_TOKEN_SECRET` | Texto aleatorio largo (secreto) | Firma de los tokens; evita que un reinicio cierre las sesiones |
 
-</div>
+Brevo solo envía desde remitentes verificados, por lo que la cuenta `u20241g022@upc.edu.pe` se confirma desde su bandeja antes del primer envío. La prueba consiste en ingresar a la Frontend Web Application, invitar a un cuidador desde **Red de apoyo** con un correo propio y comprobar que llega el mensaje de NUBI con el enlace de registro. Si no llega, los logs de Render indican la causa: `401` si la API key es incorrecta o un rechazo del remitente si no está verificado. La API key se compartió entre los integrantes por chat, por lo que se generará una nueva en Brevo (**SMTP & API → API Keys**) y se reemplazará en Render.
+
+Las integraciones con PayPal (cambio de plan) y Gotenberg (reportes en PDF) están implementadas, pero no se configuraron en este despliegue; sin sus variables, el resto de los Web Services funciona sin cambios.
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
@@ -2806,14 +2779,6 @@ Commits de cada integrante en los cuatro repositorios de Nubi:
 | Payano Puchuri, Joan Fabricio (`joanfpp2-ai`) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commits/main/?author=joanfpp2-ai) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commits/develop/?author=joanfpp2-ai) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commits/develop/?author=joanfpp2-ai) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commits/develop/?author=joanfpp2-ai) |
 | Ruiz Villegas, Yngrid Nahir (`nahiryn8`) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commits/main/?author=nahiryn8) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commits/develop/?author=nahiryn8) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commits/develop/?author=nahiryn8) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commits/develop/?author=nahiryn8) |
 | Diaz Caruzo, Edgard Daniel (`Dan-trax`) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi---Frontend/commits/main/?author=Dan-trax) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commits/develop/?author=Dan-trax) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/landing-page/commits/develop/?author=Dan-trax) | [commits](https://github.com/ASI0729-2620-7793-Open-Source/Macally/commits/develop/?author=Dan-trax) |
-
-<div style="border: 3px solid #2e7d32; border-radius: 6px; background-color: #f1f8e9; color: #1b1b1b; padding: 10px 16px; margin: 18px 0;">
-
-**🟩 FALTA · 5.2.4.8 Team Collaboration Insights during Sprint**
-
-- Desde el 15/11/2026 solo Lopez Torres (los cuatro repositorios) y Diaz Yurivilca (el informe) registran commits. El aporte de los otros tres integrantes en ese periodo no consta en GitHub: cada uno debe publicar sus commits desde su cuenta.
-
-</div>
 
 ## 5.3. Validation Interviews
 
@@ -3883,3 +3848,24 @@ En ese muestreo no se observan las escenas de testimonios ni de planes de la est
 <p align="center"><img src="images/Chapter-V/abouth%20the%20product.png" alt="Captura de pantalla del video About-the-Product" width="800"></p>
 
 ![Abouth the super product.png](images/Chapter-V/Abouth%20the%20super%20product.png)
+
+#### Versión final (Sprint 4)
+
+La versión final del video About-the-Product se publicó en YouTube. Se revisó el 02/12/2026 con fotogramas y sin audio, por lo que los tiempos son aproximados.
+
+| Dato | Detalle |
+|---|---|
+| Título | About the Product - NUBI |
+| Plataforma | YouTube |
+| URL | https://youtu.be/HCR0_OSVIfQ |
+| Duración | 3:14 |
+
+| Minutos (aprox.) | Contenido |
+|---|---|
+| 0:00 – 0:10 | El problema: el entorno saturado y la sobrecarga |
+| 0:15 – 0:30 | Landing Page: propuesta de valor, segmentos y equipo |
+| 0:34 – 1:50 | Web Application: registro, perfil, Inicio, Modo SOS, Rincón de calma con «¿Te ayudó?», pictogramas, rutina y Red de apoyo |
+| 1:52 – 2:57 | Dos testimonios ante cámara |
+| 3:04 | Planes Standard, Premium e Instituciones |
+| 3:10 | Cierre con el logo de Nubi |
+

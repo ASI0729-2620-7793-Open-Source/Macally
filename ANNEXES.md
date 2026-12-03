@@ -4,18 +4,19 @@
 
 | Entrega | Título | Enlace (Microsoft Stream) |
 |---|---|---|
-| AV1 | upc-pre-202620-1asi0729-7793-macally-expo-av1 | https://sl1nk.com/xqxzeuh |
-| TB1 | upc-pre-202620-1asi0729-7793-macally-expo-tb1 | No entregado |
-| AV2 | upc-pre-202620-1asi0729-7793-macally-expo-av2 | No entregado |
+| AV1 | upc-pre-202620-1asi0729-7793-macally-expo-av1 | https://l1nq.com/ifai3vh |
+| TB1 | upc-pre-202620-1asi0729-7793-macally-expo-tb1 | https://sl1nk.com/hlvh67w |
+| AV2 | upc-pre-202620-1asi0729-7793-macally-expo-av2 | https://l1nq.com/2mn7pnv |
 | AV2 (Sprint 3) | upc-pre-202620-1asi0729-7793-macally-product-navigation-sprint-3 | https://sl1nk.com/mu0ny5n |
 | AV2 | upc-pre-202620-1asi0729-7793-macally-validation-sprint-3 | https://l1nq.com/j0ayo4q |
 | AV2 | upc-pre-202620-1asi0729-7793-macally-about-the-product-sprint-3 | https://sl1nk.com/mu0ny5n |
 | AV2 | upc-pre-202620-1asi0729-7793-macally-about-the-team-sprint-3 | https://sl1nk.com/penfp1q |
 | AV2 | About-the-Product en YouTube | https://www.youtube.com/watch?v=utaBaLFhlOQ |
 | AV2 | About-the-Team incrustado en el Landing Page | https://asi0729-2620-7793-open-source.github.io/landing-page/ |
+| TB2 | About-the-Team en YouTube | https://youtu.be/dgvrsCgmUmw |
 | TB2 | upc-pre-202620-1asi0729-7793-macally-expo-tb2 | No entregado |
-| TB2 (Sprint 4) | upc-pre-202620-1asi0729-7793-macally-product-navigation-sprint-4 | No entregado |
-| TB2 | upc-pre-202620-1asi0729-7793-macally-about-the-product-sprint-4 | No entregado |
+| TB2 (Sprint 4) | upc-pre-202620-1asi0729-7793-macally-product-navigation-sprint-4 (mismo video del Sprint 3) | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a649_upc_edu_pe/IQAsLqtlTyxPRrcJLIkkbJAGAVXsJY7Vrii7Yesk4ZiHNcU?e=qy29z9 |
+| TB2 | About the Product - NUBI (versión final, YouTube) | https://youtu.be/HCR0_OSVIfQ |
 | TB2 | upc-pre-202620-1asi0729-7793-macally-about-the-team-sprint-4 | No entregado |
 
 <div style="page-break-before: always;"></div>
