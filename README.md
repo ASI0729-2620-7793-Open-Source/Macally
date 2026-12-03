@@ -100,6 +100,7 @@
 | TB2-10  | 01/12/2026 | Lopez Torres, Leonardo Gabriel | Product Backlog con las 64 historias en Trello (3.3), inicios de las entrevistas en el video consolidado (2.2.2) y cuadro del video del prototipo móvil (4.5). |
 | TB2-11  | 02/12/2026 | Lopez Torres, Leonardo Gabriel | Videos de exposición de AV1, TB1 y AV2 (Anexo A), video de navegación de los Sprints 3 y 4 (5.2.3.5 y 5.2.4.5), video About-the-Product final en YouTube (5.4) y video About-the-Team en YouTube. |
 | TB2-12  | 02/12/2026 | Lopez Torres, Leonardo Gabriel | Integración de correos de invitación con Brevo: variables de entorno en Render, verificación del remitente y prueba (5.1.4 y 5.2.4.7). |
+| TB2-13  | 02/12/2026 | Lopez Torres, Leonardo Gabriel | Verificación de los Web Services desplegados con las invitaciones por correo (5.2.4.7) y enlaces con texto e imágenes en sintaxis Markdown en el informe unido. |
 
 </div>
 

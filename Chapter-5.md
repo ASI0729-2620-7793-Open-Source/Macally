@@ -2649,6 +2649,18 @@ Brevo solo envía desde remitentes verificados, por lo que la cuenta `u20241g022
 
 Las integraciones con PayPal (cambio de plan) y Gotenberg (reportes en PDF) están implementadas, pero no se configuraron en este despliegue; sin sus variables, el resto de los Web Services funciona sin cambios.
 
+**Verificación del 02/12/2026.** El despliegue activo corresponde a `main` [b036961](https://github.com/ASI0729-2620-7793-Open-Source/Nubi.Platform.Backend/commit/b036961) (`chore(release): merge develop into main`), que incluye las invitaciones por correo. Sobre ese commit, las 157 pruebas automáticas pasan sin fallos ni errores, y el contrato OpenAPI publica 107 operaciones en 82 rutas.
+
+| Prueba sobre el despliegue | Resultado |
+|---|---|
+| Swagger UI, contrato OpenAPI y catálogos públicos | `200` |
+| Rutas protegidas sin token o con un token inválido | `401` |
+| Ingreso con la cuenta de demostración | `200`, devuelve el token |
+| Perfil, cuidadores, tablero CAA, rutina, recursos de calma, sesiones, dibujos, suscripción e invitaciones con token | `200` |
+| Perfil de otra cuenta | `404` |
+| Invitación de un cuidador (`POST /api/v1/invitations/1`) | `201`, invitación `PENDING` con vencimiento a los 7 días |
+| Estado de los reportes PDF | `gotenberg: false`, porque Gotenberg no está configurado |
+
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
 Commits sin merges desde el 15/11/2026 en todas las ramas, obtenidos del historial de Git el 01/12/2026 (líneas agregadas y eliminadas entre paréntesis):
